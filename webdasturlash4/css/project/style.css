@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+
+body {
+    /* turli xil rangdagi orqai fon */
+    /* background: linear-gradient(45deg,blue,red); */
+
+
+    /* background-repeat: no-repeat;
+    background-position: center; */
+
+    /* rasmni toldirb beradi */
+    /* background-size: cover; */
+    /* background-position: top; */
+
+}
+
+.wrapper{
+    background-image: url('./bg.png');
+    background-size: cover;
+    height: 90vh;
+    background-position: bottom;
+
+    /*  orqa fonni qotirib qoyish*/
+    background-attachment: fixed;
+}
+
+
+.container {
+    margin: 10px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px silver;
+
+    overflow: hidden;
+}
+
+.box {
+    background-color: rgb(60, 118, 252);
+    padding: 30px;
+}
+
+.box img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 2px solid white;
+    padding: 5px;
+
+    margin: 0 auto;
+    display: block;
+}
+
+.box1 {
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.box1 p {
+    font-size: 20px;
+    color: gray;
+    margin: 16px 0;
+}
+
+.box1 button {
+    padding: 10px 30px;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(60, 118, 252);
+    border-radius: 10px;
+    border: none;
+}

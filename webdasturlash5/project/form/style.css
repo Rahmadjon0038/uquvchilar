@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('https://www.shutterstock.com/shutterstock/videos/3800382493/thumb/1.jpg?ip=x480');
+    background-size: cover;
+}
+
+form {
+    padding: 20px;
+    border: 1px solid rgb(186, 186, 186);
+
+    width: 300px;
+    border-radius: 6px;
+
+    margin: 100px auto;
+
+    background: rgba(120, 119, 119, 0.4);
+}
+
+form h1 {
+    text-align: center;
+    color: white;
+}
+
+form input {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+
+    outline: none;
+    background: transparent;
+    color: white;
+    border: 1px solid rgb(186, 186, 186);
+
+}
+
+::placeholder{
+    color: rgb(191, 185, 185);
+}
+form button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+
+
+
+}
+
+form p {
+    margin-top: 16px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+
+}

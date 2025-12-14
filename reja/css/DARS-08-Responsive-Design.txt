@@ -1,0 +1,1162 @@
+===============================================
+        8-DARS: RESPONSIVE WEB DESIGN
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Responsive design printsiplarini o'rgatish
+- Media queries dan foydalanish
+- Mobile-first approach ni tanishtirish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Grid va Flexbox takrori
+   - Layout challenges
+
+2. RESPONSIVE DESIGN KIRISH (15 daqiqa)
+   - Responsive design nima
+   - Mobile-first vs Desktop-first
+   - Viewport meta tag
+
+3. MEDIA QUERIES (25 daqiqa)
+   - Media queries syntax
+   - Breakpoints
+   - Media types va features
+
+4. RESPONSIVE TECHNIQUES (25 daqiqa)
+   - Flexible grids
+   - Flexible images
+   - Typography scaling
+   - Navigation patterns
+
+5. AMALIY MASHQ (15 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+RESPONSIVE DESIGN NIMA?
+======================
+Responsive Web Design - web sahifa har xil qurilma va ekran o'lchamlariga
+moslashib, optimal foydalanuvchi tajribasi yaratish yondashuvi.
+
+RESPONSIVE DESIGN ASOSLARI:
+==========================
+1. FLUID GRIDS - moslashuvchan grid tizimi
+2. FLEXIBLE IMAGES - o'lchamini o'zgartiradigan rasmlar
+3. MEDIA QUERIES - turli ekranlar uchun CSS qoidalari
+
+RESPONSIVE DESIGN AFZALLIKLARI:
+==============================
+- Yagona kod base
+- SEO friendly
+- Cost effective
+- Future-proof
+- Better user experience
+- Google Mobile-First indexing
+
+VIEWPORT META TAG:
+=================
+Mobile qurilmalar uchun muhim!
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+XUSUSIYATLAR:
+- width=device-width: ekran kengligiga mosla
+- initial-scale=1.0: zoom darajasi
+- maximum-scale, minimum-scale: zoom chegaralari
+- user-scalable=no: zoom ni o'chirish (tavsiya etilmaydi)
+
+MOBILE-FIRST vs DESKTOP-FIRST:
+==============================
+
+MOBILE-FIRST APPROACH:
+----------------------
+- Kichik ekranlardan boshlanadi
+- Progressive enhancement
+- Better performance
+- SEO friendly
+- Default CSS mobile uchun yoziladi
+
+/* Mobile styles (default) */
+.container {
+    width: 100%;
+    padding: 1rem;
+}
+
+/* Tablet styles */
+@media (min-width: 768px) {
+    .container {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1200px;
+        padding: 2rem;
+    }
+}
+
+DESKTOP-FIRST APPROACH:
+----------------------
+- Katta ekranlardan boshlanadi
+- Graceful degradation
+- Ko'pincha legacy approach
+
+/* Desktop styles (default) */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Tablet styles */
+@media (max-width: 1023px) {
+    .container {
+        max-width: 750px;
+        padding: 1.5rem;
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 767px) {
+    .container {
+        width: 100%;
+        padding: 1rem;
+    }
+}
+
+MEDIA QUERIES:
+=============
+
+SYNTAX:
+------
+@media media-type and (condition) and (condition) {
+    /* CSS rules */
+}
+
+MEDIA TYPES:
+-----------
+- all: hamma qurilmalar (default)
+- screen: computer, tablet, phone screens
+- print: printer uchun
+- speech: screen readers
+
+@media screen and (max-width: 768px) {
+    /* Screen va 768px dan kichik */
+}
+
+@media print {
+    /* Print styles */
+    .no-print { display: none; }
+}
+
+MEDIA FEATURES:
+==============
+
+WIDTH VA HEIGHT:
+---------------
+min-width, max-width, width
+min-height, max-height, height
+
+@media (min-width: 768px) { /* 768px dan katta */ }
+@media (max-width: 767px) { /* 767px dan kichik */ }
+@media (width: 768px) { /* Aniq 768px */ }
+
+DEVICE FEATURES:
+---------------
+min-device-width, max-device-width
+device-width, device-height
+
+@media (max-device-width: 480px) {
+    /* Mobile devices */
+}
+
+ORIENTATION:
+-----------
+@media (orientation: portrait) {
+    /* Vertikal orientation */
+}
+
+@media (orientation: landscape) {
+    /* Gorizontal orientation */
+}
+
+RESOLUTION:
+----------
+@media (min-resolution: 2dppx) {
+    /* High-DPI displays (Retina) */
+}
+
+@media (-webkit-min-device-pixel-ratio: 2) {
+    /* Webkit Retina displays */
+}
+
+LOGICAL OPERATORS:
+=================
+
+AND:
+---
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    /* Tablet range */
+}
+
+OR (comma):
+----------
+@media (max-width: 767px), (orientation: portrait) {
+    /* Mobile yoki portrait */
+}
+
+NOT:
+---
+@media not screen and (max-width: 767px) {
+    /* Not mobile screen */
+}
+
+ONLY:
+----
+@media only screen and (max-width: 767px) {
+    /* Faqat screen media type */
+}
+
+COMMON BREAKPOINTS:
+==================
+
+POPULAR BREAKPOINTS:
+-------------------
+/* Extra small devices (phones) */
+@media (max-width: 575.98px) { }
+
+/* Small devices (landscape phones, tablets) */
+@media (min-width: 576px) and (max-width: 767.98px) { }
+
+/* Medium devices (tablets) */
+@media (min-width: 768px) and (max-width: 991.98px) { }
+
+/* Large devices (desktops) */
+@media (min-width: 992px) and (max-width: 1199.98px) { }
+
+/* Extra large devices (large desktops) */
+@media (min-width: 1200px) { }
+
+BOOTSTRAP BREAKPOINTS:
+---------------------
+/* Extra small (xs) */
+/* No media query for xs since it's the default */
+
+/* Small (sm) */
+@media (min-width: 576px) { }
+
+/* Medium (md) */
+@media (min-width: 768px) { }
+
+/* Large (lg) */
+@media (min-width: 992px) { }
+
+/* Extra large (xl) */
+@media (min-width: 1200px) { }
+
+/* Extra extra large (xxl) */
+@media (min-width: 1400px) { }
+
+RESPONSIVE TECHNIQUES:
+=====================
+
+1. FLEXIBLE CONTAINERS:
+-----------------------
+/* Fluid containers */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Responsive padding */
+.section {
+    padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .section {
+        padding: 4rem 2rem;
+    }
+}
+
+2. FLEXIBLE IMAGES:
+------------------
+/* Basic responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive background images */
+.hero {
+    background-image: url('hero-mobile.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        background-image: url('hero-tablet.jpg');
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        background-image: url('hero-desktop.jpg');
+    }
+}
+
+/* Picture element for art direction */
+<picture>
+    <source media="(min-width: 1024px)" srcset="large.jpg">
+    <source media="(min-width: 768px)" srcset="medium.jpg">
+    <img src="small.jpg" alt="Responsive image">
+</picture>
+
+3. RESPONSIVE TYPOGRAPHY:
+------------------------
+/* Base typography */
+body {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+/* Responsive typography */
+@media (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
+/* Fluid typography (CSS clamp) */
+h1 {
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+body {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+4. RESPONSIVE GRID SYSTEMS:
+--------------------------
+/* CSS Grid responsive */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Auto-responsive grid */
+.auto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+/* Flexbox responsive */
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .flex-container {
+        flex-direction: row;
+        gap: 2rem;
+    }
+}
+
+5. RESPONSIVE NAVIGATION:
+------------------------
+/* Mobile-first navigation */
+.nav {
+    display: flex;
+    flex-direction: column;
+    background: #333;
+}
+
+.nav-toggle {
+    display: block;
+    background: #555;
+    color: white;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: none;
+    flex-direction: column;
+}
+
+.nav-menu.active {
+    display: flex;
+}
+
+.nav-item {
+    padding: 1rem;
+    border-bottom: 1px solid #555;
+}
+
+/* Desktop navigation */
+@media (min-width: 768px) {
+    .nav {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .nav-toggle {
+        display: none;
+    }
+    
+    .nav-menu {
+        display: flex;
+        flex-direction: row;
+    }
+    
+    .nav-item {
+        border-bottom: none;
+        padding: 0 1rem;
+    }
+}
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Responsive Website
+--------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <div class="nav-brand">
+                    <h1>ResponsiveSite</h1>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item">Bosh sahifa</a>
+                    <a href="#" class="nav-item">Haqida</a>
+                    <a href="#" class="nav-item">Xizmatlar</a>
+                    <a href="#" class="nav-item">Aloqa</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Responsive Web Design</h1>
+                <p class="hero-subtitle">Barcha qurilmalarda mukammal ko'rinish</p>
+                <button class="btn btn-primary">Batafsil</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Xususiyatlar</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Barcha mobile qurilmalarda mukammal ishlaydi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Desktop Ready</h3>
+                    <p>Katta ekranlarda ham chiroyli ko'rinadi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Loading</h3>
+                    <p>Tez yuklash va optimal performance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Modern Design</h3>
+                    <p>Zamonaviy va chiroyli dizayn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="content-main">
+                    <h2>Asosiy Content</h2>
+                    <p>Bu yerda asosiy content joylashadi. Mobile da to'liq kenglikni egallaydi, desktop da sidebar bilan birga ko'rinadi.</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <aside class="content-sidebar">
+                    <h3>Sidebar</h3>
+                    <ul>
+                        <li>Recent posts</li>
+                        <li>Categories</li>
+                        <li>Archives</li>
+                        <li>Tags</li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=1" alt="Gallery 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=2" alt="Gallery 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=3" alt="Gallery 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=4" alt="Gallery 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=5" alt="Gallery 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/400/300?random=6" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kompaniya</h3>
+                    <ul>
+                        <li><a href="#">Haqimizda</a></li>
+                        <li><a href="#">Jamoa</a></li>
+                        <li><a href="#">Karyera</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Xizmatlar</h3>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Development</a></li>
+                        <li><a href="#">SEO</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Aloqa</h3>
+                    <ul>
+                        <li>Tel: +998 90 123 45 67</li>
+                        <li>Email: info@example.com</li>
+                        <li>Manzil: Toshkent, O'zbekiston</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ResponsiveSite. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+CSS (responsive.css):
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Header */
+.header {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.nav-brand h1 {
+    color: #2c3e50;
+    font-size: 1.5rem;
+}
+
+.nav-toggle {
+    display: flex;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background: #333;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+.nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-direction: column;
+}
+
+.nav-menu.active {
+    display: flex;
+}
+
+.nav-item {
+    padding: 1rem;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.3s;
+}
+
+.nav-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    animation: fadeInUp 1s ease 0.2s both;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1s ease 0.4s both;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* Features Section */
+.features {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+/* Content Section */
+.content {
+    padding: 4rem 0;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.content-main h2 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.content-main p {
+    margin-bottom: 1rem;
+    color: #666;
+}
+
+.content-sidebar {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.content-sidebar h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.content-sidebar ul {
+    list-style: none;
+}
+
+.content-sidebar li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Gallery Section */
+.gallery {
+    padding: 4rem 0;
+    background: #f8f9fa;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: #3498db;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #3498db;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #34495e;
+    color: #bdc3c7;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Small Devices (576px and up) */
+@media (min-width: 576px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Medium Devices (768px and up) */
+@media (min-width: 768px) {
+    .container {
+        padding: 0 2rem;
+    }
+    
+    .nav-toggle {
+        display: none;
+    }
+    
+    .nav-menu {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        background: none;
+        box-shadow: none;
+    }
+    
+    .nav-item {
+        padding: 0 1rem;
+        border-bottom: none;
+    }
+    
+    .hero {
+        padding: 6rem 0;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .content-grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Hover effects only on larger screens */
+    .nav-item:hover {
+        color: #3498db;
+    }
+}
+
+/* Large Devices (992px and up) */
+@media (min-width: 992px) {
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero {
+        padding: 8rem 0;
+    }
+    
+    .hero-title {
+        font-size: 3.5rem;
+    }
+}
+
+/* Extra Large Devices (1200px and up) */
+@media (min-width: 1200px) {
+    .container {
+        padding: 0 3rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .nav-toggle,
+    .hero,
+    .footer {
+        display: none;
+    }
+    
+    .container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+}
+
+JavaScript (script.js):
+// Mobile Navigation Toggle
+document.addEventListener('DOMContentLoaded', function() {
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    
+    navToggle.addEventListener('click', function() {
+        navMenu.classList.toggle('active');
+        
+        // Animate hamburger
+        const spans = navToggle.querySelectorAll('span');
+        spans.forEach((span, index) => {
+            span.style.transform = navMenu.classList.contains('active') 
+                ? `rotate(${index === 1 ? 45 : -45}deg) translate(${index === 0 ? '5px, 5px' : index === 2 ? '-5px, -5px' : '0'})`
+                : 'none';
+        });
+    });
+    
+    // Close menu when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+            navMenu.classList.remove('active');
+        }
+    });
+});
+
+ADVANCED RESPONSIVE TECHNIQUES:
+==============================
+
+1. CONTAINER QUERIES (Kelajakda):
+---------------------------------
+@container (min-width: 500px) {
+    .card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+2. CLAMP() FUNCTION:
+-------------------
+/* Fluid typography */
+h1 {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+.container {
+    width: clamp(300px, 90%, 1200px);
+}
+
+3. CSS CUSTOM PROPERTIES:
+------------------------
+:root {
+    --container-padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    :root {
+        --container-padding: 2rem;
+    }
+}
+
+.container {
+    padding: 0 var(--container-padding);
+}
+
+UYGA VAZIFA:
+===========
+"E-commerce Website" yarating:
+
+TALABLAR:
+1. Mobile-first approach
+2. Responsive navigation
+3. Product grid (1, 2, 3, 4 columns)
+4. Flexible hero section
+5. Responsive forms
+6. Touch-friendly buttons
+7. Optimized images
+
+TESTING:
+========
+1. Chrome DevTools Responsive Mode
+2. Browser Resize Testing
+3. Real Device Testing
+4. Network Speed Testing
+
+PERFORMANCE:
+============
+1. Optimize images
+2. Minimize CSS
+3. Use CDN
+4. Lazy loading
+5. Reduce HTTP requests
+
+ACCESSIBILITY:
+==============
+1. Focus indicators
+2. ARIA labels
+3. Color contrast
+4. Text scaling
+5. Keyboard navigation
+
+NAZORAT SAVOLLARI:
+=================
+1. Mobile-first va Desktop-first ning farqi?
+2. Viewport meta tag nima uchun kerak?
+3. Media queries syntax qanday?
+4. Em vs Rem vs Px qachon ishlatiladi?
+5. Responsive images uchun qanday usullar bor?
+
+KEYINGI DARS:
+=============
+CSS Animations va Transitions
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- Responsive Web Design Fundamentals (Google)
+- Mobile Web Development (MDN)
+- Bootstrap Documentation
+- CSS-Tricks Responsive Design articles

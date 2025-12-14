@@ -1,0 +1,760 @@
+===============================================
+        5-DARS: POSITIONING VA LAYOUT ASOSLARI
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS positioning sistemasini tushuntirish
+- Static, relative, absolute, fixed, sticky positioning
+- Z-index va layering kontseptsiyasi
+- Float va clear (legacy layout)
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Box Model takrori
+   - Display properties
+
+2. POSITIONING TURLARI (35 daqiqa)
+   - Static positioning (default)
+   - Relative positioning
+   - Absolute positioning
+   - Fixed positioning
+   - Sticky positioning
+
+3. Z-INDEX VA LAYERING (20 daqiqa)
+   - Stacking context
+   - Z-index properties
+   - Layering best practices
+
+4. FLOAT VA CLEAR (15 daqiqa)
+   - Float legacy system
+   - Clearfix techniques
+
+5. AMALIY MASHQ (10 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+CSS POSITIONING:
+===============
+
+POSITION PROPERTY:
+-----------------
+position: static;    /* Default - normal flow */
+position: relative;  /* Normal flow + offset imkoniyati */
+position: absolute;  /* Document flow dan chiqadi */
+position: fixed;     /* Viewport ga nisbatan */
+position: sticky;    /* Relative + fixed kombinatsiya */
+
+OFFSET PROPERTIES:
+top: 20px;      /* Yuqoridan 20px */
+right: 10px;    /* O'ngdan 10px */
+bottom: 30px;   /* Pastdan 30px */
+left: 15px;     /* Chapdan 15px */
+
+1. STATIC POSITIONING:
+---------------------
+/* Default positioning - hech qanday maxsus joylashish yo'q */
+.static-element {
+    position: static;
+    /* top, right, bottom, left ishlamaydi */
+}
+
+XUSUSIYATLARI:
+- Normal document flow da
+- Offset properties (top, right, bottom, left) ishlamaydi
+- Z-index ishlamaydi
+- Default holatdir
+
+2. RELATIVE POSITIONING:
+-----------------------
+.relative-element {
+    position: relative;
+    top: 20px;        /* Yuqoriga 20px */
+    left: 30px;       /* Chapga 30px */
+}
+
+XUSUSIYATLARI:
+- Normal flow da joy egallaydi
+- Offset properties bilan joylashuvini o'zgartirish mumkin
+- Boshqa elementlar uning asl joyini ko'radi
+- Absolute positioned child lar uchun reference point
+- Z-index ishlaydi
+
+MISOL:
+<div class="container">
+    <div class="box normal">Normal</div>
+    <div class="box relative">Relative</div>
+    <div class="box normal">Normal</div>
+</div>
+
+.relative {
+    position: relative;
+    top: 10px;
+    left: 20px;
+    background-color: red;
+}
+
+3. ABSOLUTE POSITIONING:
+-----------------------
+.absolute-element {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+}
+
+XUSUSIYATLARI:
+- Document flow dan butunlay chiqadi
+- Positioned ancestor ga nisbatan joylashadi
+- Agar positioned ancestor yo'q bo'lsa, <html> ga nisbatan
+- Boshqa elementlar uni ko'rmaydi
+- Z-index ishlaydi
+
+POSITIONED ANCESTOR:
+Position qiymati static dan boshqa bo'lgan ota-element.
+
+MISOL:
+<div class="relative-parent">
+    <div class="absolute-child">Absolute</div>
+</div>
+
+.relative-parent {
+    position: relative;  /* Reference point */
+    width: 300px;
+    height: 200px;
+    border: 2px solid blue;
+}
+
+.absolute-child {
+    position: absolute;
+    top: 20px;          /* Parent ning yuqorisidan 20px */
+    right: 30px;        /* Parent ning o'ngidan 30px */
+    background-color: yellow;
+}
+
+4. FIXED POSITIONING:
+--------------------
+.fixed-element {
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+XUSUSIYATLARI:
+- Viewport ga nisbatan joylashadi
+- Scroll qilganda ham joyida qoladi
+- Document flow dan chiqadi
+- Header, navigation, modal lar uchun ishlatiladi
+- Z-index ishlaydi
+
+MISOL - Fixed Header:
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #333;
+    color: white;
+    z-index: 1000;
+}
+
+/* Fixed header uchun body padding */
+body {
+    padding-top: 60px;
+}
+
+5. STICKY POSITIONING:
+---------------------
+.sticky-element {
+    position: sticky;
+    top: 20px;
+}
+
+XUSUSIYATLARI:
+- Relative kabi ishlaydi, lekin scroll da "yopishadi"
+- Parent container chegarasida ishlaydi
+- Threshold qiymat kerak (top, bottom, left, right)
+- Modern browser larda qo'llab-quvvatlanadi
+
+MISOL - Sticky Navigation:
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+Z-INDEX VA LAYERING:
+===================
+
+Z-INDEX PROPERTY:
+z-index: auto;      /* Default */
+z-index: 1;         /* Birinchi layer */
+z-index: 100;       /* Yuqori layer */
+z-index: -1;        /* Pastki layer */
+
+STACKING CONTEXT:
+Z-index faqat bir xil stacking context ichida ishlaydi.
+
+STACKING CONTEXT YARATADIGAN XUSUSIYATLAR:
+- position: relative/absolute/fixed/sticky + z-index
+- opacity < 1
+- transform (transform foydalanish)
+- filter properties
+- isolation: isolate
+
+STACKING ORDER (pastdan yuqoriga):
+1. Root element background
+2. Positioned elements (z-index: negative)
+3. Non-positioned block elements
+4. Non-positioned float elements
+5. Non-positioned inline elements
+6. Positioned elements (z-index: auto yoki 0)
+7. Positioned elements (z-index: positive)
+
+MISOL:
+.layer1 {
+    position: relative;
+    z-index: 1;
+    background-color: red;
+}
+
+.layer2 {
+    position: relative;
+    z-index: 2;
+    background-color: blue;
+}
+
+.layer3 {
+    position: relative;
+    z-index: 3;
+    background-color: green;
+}
+
+FLOAT VA CLEAR (Legacy):
+=======================
+
+FLOAT PROPERTY:
+float: none;    /* Default */
+float: left;    /* Chapga */
+float: right;   /* O'ngga */
+
+FLOAT XUSUSIYATLARI:
+- Element document flow dan qisman chiqadi
+- Boshqa content float element atrofida o'raladi
+- Display: block bo'lib qoladi
+- Width: auto emas, content ga moslanadi
+
+CLEAR PROPERTY:
+clear: none;    /* Default */
+clear: left;    /* Chap float lar ostida */
+clear: right;   /* O'ng float lar ostida */
+clear: both;    /* Barcha float lar ostida */
+
+CLEARFIX TECHNIQUE:
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+FLOAT MUAMMOLARI:
+- Parent element height collapse
+- Layout complexity
+- Responsive design qiyinliklari
+
+ZAMONAVIY ALTERNATIVALAR:
+- Flexbox
+- CSS Grid
+- Display: flow-root
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Positioning showcase
+----------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positioning</title>
+    <link rel="stylesheet" href="positioning.css">
+</head>
+<body>
+    <div class="fixed-header">
+        <h1>Fixed Header</h1>
+        <nav>
+            <a href="#section1">Section 1</a>
+            <a href="#section2">Section 2</a>
+            <a href="#section3">Section 3</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <section id="section1" class="section">
+            <h2>Relative Positioning</h2>
+            <div class="demo-box">
+                <div class="box normal">Normal 1</div>
+                <div class="box relative">Relative</div>
+                <div class="box normal">Normal 2</div>
+            </div>
+        </section>
+
+        <section id="section2" class="section">
+            <h2>Absolute Positioning</h2>
+            <div class="relative-parent">
+                <p>Bu relative positioned parent element.</p>
+                <div class="absolute-child top-right">Top Right</div>
+                <div class="absolute-child bottom-left">Bottom Left</div>
+                <div class="absolute-child center">Center</div>
+            </div>
+        </section>
+
+        <section id="section3" class="section">
+            <h2>Sticky Positioning</h2>
+            <div class="sticky-container">
+                <div class="sticky-nav">
+                    <p>Bu sticky navigation</p>
+                </div>
+                <div class="content">
+                    <p>Lorem ipsum dolor sit amet...</p>
+                    <!-- Ko'p matn -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Z-index layering</h2>
+            <div class="layering-demo">
+                <div class="layer layer1">Layer 1 (z-index: 1)</div>
+                <div class="layer layer2">Layer 2 (z-index: 2)</div>
+                <div class="layer layer3">Layer 3 (z-index: 3)</div>
+            </div>
+        </section>
+    </div>
+
+    <div class="floating-button">
+        <button>Float Button</button>
+    </div>
+
+    <!-- Modal example -->
+    <div class="modal-overlay">
+        <div class="modal">
+            <h3>Modal Dialog</h3>
+            <p>Bu modal dialog misoli.</p>
+            <button class="close-btn">Yopish</button>
+        </div>
+    </div>
+</body>
+</html>
+
+CSS (positioning.css):
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 80px; /* Fixed header uchun */
+}
+
+/* Fixed Header */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.fixed-header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.fixed-header nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.section {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+/* Relative positioning demo */
+.demo-box {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.normal {
+    background-color: #95a5a6;
+}
+
+.relative {
+    position: relative;
+    top: -20px;
+    left: 20px;
+    background-color: #e74c3c;
+    z-index: 2;
+}
+
+/* Absolute positioning demo */
+.relative-parent {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    background-color: #ecf0f1;
+    border: 2px solid #3498db;
+    padding: 1rem;
+    margin: 2rem 0;
+}
+
+.absolute-child {
+    position: absolute;
+    width: 80px;
+    height: 60px;
+    background-color: #f39c12;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.bottom-left {
+    bottom: 10px;
+    left: 10px;
+    background-color: #2ecc71;
+}
+
+.center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #9b59b6;
+}
+
+/* Sticky positioning */
+.sticky-container {
+    height: 500px;
+    overflow-y: auto;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #34495e;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    z-index: 10;
+}
+
+.content {
+    padding: 2rem;
+    height: 800px; /* Scroll uchun */
+}
+
+/* Z-index layering */
+.layering-demo {
+    position: relative;
+    height: 200px;
+    margin: 2rem 0;
+}
+
+.layer {
+    position: absolute;
+    width: 150px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.layer1 {
+    background-color: #e74c3c;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+
+.layer2 {
+    background-color: #2ecc71;
+    top: 40px;
+    left: 60px;
+    z-index: 2;
+}
+
+.layer3 {
+    background-color: #3498db;
+    top: 60px;
+    left: 100px;
+    z-index: 3;
+}
+
+/* Floating button */
+.floating-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+}
+
+.floating-button button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3);
+    transition: all 0.3s ease;
+}
+
+.floating-button button:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(46, 204, 113, 0.4);
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none; /* JavaScript bilan ko'rsatiladi */
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+.close-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .demo-box {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .relative-parent {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .floating-button {
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+MASHQ 2: Layout components
+-------------------------
+/* Navigation menu with positioning */
+.navbar {
+    position: relative;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Tooltip */
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+UYGA VAZIFA:
+===========
+"Admin Dashboard" yarating:
+
+TALABLAR:
+1. Layout struktura:
+   - Fixed header (logo + user menu)
+   - Fixed sidebar (navigation)
+   - Main content area
+   - Floating action button
+
+2. Positioning dan foydalaning:
+   - Fixed header va sidebar
+   - Sticky section headers
+   - Absolute positioned badges
+   - Modal overlay
+
+3. Interactive elements:
+   - Dropdown menu (absolute positioning)
+   - Tooltip (::after pseudo-element)
+   - Floating notifications
+   - Sidebar toggle
+
+4. Z-index management:
+   - Header: z-index 100
+   - Sidebar: z-index 90
+   - Modal: z-index 1000
+   - Tooltips: z-index 999
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Z-index ishlamasligi (position yo'q)
+2. Absolute element uchun positioned parent yo'q
+3. Fixed elements uchun body padding qo'ymaslik
+4. Stacking context ni noto'g'ri tushunish
+5. Overflow hidden va absolute positioning
+
+FOYDALI MASLAHATLAR:
+===================
+1. Positioned ancestor kerak absolute uchun
+2. Z-index faqat positioned elements da ishlaydi
+3. Fixed header uchun body/main padding qo'ying
+4. Sticky positioning uchun threshold kerak
+5. Modal lar uchun yuqori z-index ishlatng
+
+CSS POSITIONING BEST PRACTICES:
+==============================
+1. Static - default, maxsus holatlar uchun o'zgartirilmaydi
+2. Relative - absolute children uchun reference, kichik offset lar
+3. Absolute - modal, dropdown, tooltip, overlay lar
+4. Fixed - header, footer, floating elements
+5. Sticky - navigation, sidebar headers
+
+NAZORAT SAVOLLARI:
+=================
+1. Positioning turlarining farqi nimada?
+2. Stacking context nima va qanday yaratiladi?
+3. Absolute positioned element qayerga nisbatan joylashadi?
+4. Fixed va absolute ning asosiy farqi?
+5. Z-index qachon ishlamaydi?
+
+KEYINGI DARS:
+=============
+Flexbox Layout - modern CSS layout system
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- CSS Positioning guide
+- Z-index stacking visualization tools
+- Position playground: CSS positioning sandbox

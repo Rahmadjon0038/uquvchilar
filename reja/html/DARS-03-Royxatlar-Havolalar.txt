@@ -1,0 +1,275 @@
+===============================================
+        3-DARS: RO'YXATLAR VA HAVOLALAR
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Tartibli va tartibsiz ro'yxatlar yaratishni o'rgatish
+- Ichma-ich ro'yxatlar bilan ishlashni o'rgatish
+- Havolalar yaratish va turlarini o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Matn formatlash elementlari
+   - Sarlavhalar ierarxiyasi
+
+2. RO'YXATLAR (35 daqiqa)
+   - Tartibsiz ro'yxatlar (ul/li)
+   - Tartibli ro'yxatlar (ol/li)
+   - Ichma-ich ro'yxatlar
+   - Ta'rif ro'yxatlari (dl/dt/dd)
+
+3. HAVOLALAR (35 daqiqa)
+   - Tashqi havolalar
+   - Ichki havolalar (ankor)
+   - Elektron pochta havolalari
+   - Telefon havolalari
+
+4. AMALIY MASHQ (10 daqiqa)
+   - Navigation menu yaratish
+
+NAZARIY MATERIAL:
+================
+
+RO'YXATLAR TURLARI:
+==================
+
+1. TARTIBSIZ RO'YXAT (Unordered List):
+------------------------------------
+<ul>
+    <li>Birinchi element</li>
+    <li>Ikkinchi element</li>
+    <li>Uchinchi element</li>
+</ul>
+
+Natija:
+• Birinchi element
+• Ikkinchi element  
+• Uchinchi element
+
+2. TARTIBLI RO'YXAT (Ordered List):
+---------------------------------
+<ol>
+    <li>Birinchi qadam</li>
+    <li>Ikkinchi qadam</li>
+    <li>Uchinchi qadam</li>
+</ol>
+
+Natija:
+1. Birinchi qadam
+2. Ikkinchi qadam
+3. Uchinchi qadam
+
+TARTIBLI RO'YXAT TURLARI:
+------------------------
+<ol type="1">  - Raqamlar (1, 2, 3...)
+<ol type="A">  - Katta harflar (A, B, C...)
+<ol type="a">  - Kichik harflar (a, b, c...)
+<ol type="I">  - Rim raqamlari (I, II, III...)
+<ol type="i">  - Kichik rim raqamlari (i, ii, iii...)
+
+BOSHLANISH NUQTASINI O'ZGARTIRISH:
+<ol start="5">  - 5 dan boshlab raqamlash
+
+3. ICHMA-ICH RO'YXATLAR:
+-----------------------
+<ul>
+    <li>Mevalar
+        <ul>
+            <li>Olma</li>
+            <li>Banan</li>
+            <li>Apelsin</li>
+        </ul>
+    </li>
+    <li>Sabzavotlar
+        <ul>
+            <li>Kartoshka</li>
+            <li>Piyoz</li>
+            <li>Sabzi</li>
+        </ul>
+    </li>
+</ul>
+
+4. TA'RIF RO'YXATI (Description List):
+------------------------------------
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language - veb sahifalar yaratish tili</dd>
+    
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets - sahifani bezash tili</dd>
+    
+    <dt>JavaScript</dt>
+    <dd>Dinamik funksionallik qo'shish uchun dasturlash tili</dd>
+</dl>
+
+HAVOLALAR (LINKS):
+=================
+
+1. TASHQI HAVOLALAR:
+-------------------
+<a href="https://www.google.com">Google ga o'tish</a>
+<a href="https://www.google.com" target="_blank">Yangi oynada ochish</a>
+
+TARGET ATRIBUTLARI:
+- _self  - Joriy oynada ochish (standart)
+- _blank - Yangi oynada ochish
+- _parent - Yuqori frame da ochish
+- _top   - Eng yuqori oynada ochish
+
+2. ICHKI HAVOLALAR (ANKOR):
+--------------------------
+<a href="#section1">1-bo'limga o'tish</a>
+<a href="#section2">2-bo'limga o'tish</a>
+
+<h2 id="section1">1-bo'lim</h2>
+<p>Bu birinchi bo'lim...</p>
+
+<h2 id="section2">2-bo'lim</h2>
+<p>Bu ikkinchi bo'lim...</p>
+
+3. ELEKTRON POCHTA HAVOLALARI:
+-----------------------------
+<a href="mailto:example@email.com">Email yuborish</a>
+<a href="mailto:example@email.com?subject=Savol&body=Salom">Email yuborish</a>
+
+4. TELEFON HAVOLALARI:
+---------------------
+<a href="tel:+998901234567">Qo'ng'iroq qilish</a>
+
+5. FAYL YUKLAB OLISH:
+--------------------
+<a href="file.pdf" download>PDF faylni yuklab olish</a>
+<a href="image.jpg" download="mening-rasmim.jpg">Rasmni yuklab olish</a>
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Xarid ro'yxati
+-----------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Xarid ro'yxati</title>
+</head>
+<body>
+    <h1>Haftalik xarid ro'yxati</h1>
+    
+    <h2>Oziq-ovqat mahsulotlari</h2>
+    <ul>
+        <li>Non</li>
+        <li>Sut</li>
+        <li>Tuxum</li>
+        <li>Mevalar
+            <ul>
+                <li>Olma</li>
+                <li>Banan</li>
+                <li>Apelsin</li>
+            </ul>
+        </li>
+    </ul>
+    
+    <h2>Uy-ro'zg'or buyumlari</h2>
+    <ol>
+        <li>Kir yuvish kukuni</li>
+        <li>Idish yuvish vositasi</li>
+        <li>Qog'oz sochiq</li>
+    </ol>
+</body>
+</html>
+
+MASHQ 2: Navigation menu
+-----------------------
+<nav>
+    <ul>
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+    </ul>
+</nav>
+
+MASHQ 3: Foydali havolalar
+-------------------------
+<h2>Foydali veb-saytlar</h2>
+<ul>
+    <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+    <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+    <li><a href="https://validator.w3.org" target="_blank">HTML Validator</a></li>
+</ul>
+
+<h2>Aloqa</h2>
+<ul>
+    <li><a href="mailto:info@example.com">Email orqali</a></li>
+    <li><a href="tel:+998901234567">Telefon orqali</a></li>
+</ul>
+
+MASHQ 4: Ichki navigation
+------------------------
+<h1>Maqola mundarijasi</h1>
+<ul>
+    <li><a href="#introduction">Kirish</a></li>
+    <li><a href="#chapter1">1-bob: Asoslar</a></li>
+    <li><a href="#chapter2">2-bob: Amaliyot</a></li>
+    <li><a href="#conclusion">Xulosa</a></li>
+</ul>
+
+<h2 id="introduction">Kirish</h2>
+<p>Bu maqolaning kirish qismi...</p>
+
+<h2 id="chapter1">1-bob: Asoslar</h2>
+<p>Bu birinchi bob...</p>
+
+<h2 id="chapter2">2-bob: Amaliyot</h2>
+<p>Bu ikkinchi bob...</p>
+
+<h2 id="conclusion">Xulosa</h2>
+<p>Maqola xulosasi...</p>
+
+UYGA VAZIFA:
+===========
+"Mening sevimli kitoblarim" sahifasini yarating:
+
+1. Asosiy sarlavha
+2. Mundarija (ichki havolalar bilan)
+3. 3 ta bo'lim:
+   - Badiiy adabiyot (5 ta kitob ro'yxati)
+   - Ilmiy kitoblar (5 ta kitob ro'yxati)  
+   - Texnik kitoblar (5 ta kitob ro'yxati)
+4. Har bo'limda:
+   - Kitob nomlari (tartibsiz ro'yxat)
+   - Mualliflar nomi
+5. Sahifa oxirida:
+   - Kitob do'konlari havolalari
+   - Email va telefon aloqa
+
+KENG TARQALGAN XATOLAR:
+======================
+1. <li> ni <ul> yoki <ol> dan tashqarida ishlatish
+2. Ichma-ich ro'yxatlarda yopish tartibini buzish
+3. href atributida # ni unutish (ichki havolalarda)
+4. id atributini takrorlash
+5. target="_blank" dan keyin rel="noopener" ni unutish (xavfsizlik)
+
+NAZORAT SAVOLLARI:
+=================
+1. <ul> va <ol> ning farqi nimada?
+2. Ichma-ich ro'yxat qanday yaratiladi?
+3. Sahifa ichidagi bo'limga havola qanday qilinadi?
+4. target="_blank" nima uchun ishlatiladi?
+5. <dl>, <dt>, <dd> elementlari nima uchun kerak?
+
+KEYINGI DARS:
+=============
+Rasmlar va multimediya - img, audio, video elementlari
+
+FOYDALI MASLAHATLAR:
+===================
+1. Ro'yxatlarda mantiqiy tartibni saqlang
+2. Havolalarda tushunarli matn ishlating
+3. Tashqi havolalar uchun target="_blank" qo'shing
+4. Ichki navigation uchun smooth scrolling qo'llang (CSS bilan)
+5. Email va telefon havolalarini mobil qurilmalar uchun optimallashtiring

@@ -1,0 +1,525 @@
+===============================================
+        10-DARS: LOYIHA YARATISH VA TAKRORLASH
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- O'rganilgan barcha bilimlarni amalda qo'llash
+- To'liq funksional veb-sayt yaratish
+- HTML kursini yakunlash va baholash
+
+DARS REJASI:
+============
+
+1. KURS TAKRORI (20 daqiqa)
+   - HTML asoslaridan semantik elementlargacha
+   - Muhim tushunchalar takrori
+
+2. LOYIHA TALABLARI (10 daqiqa)
+   - Loyiha maqsadi va texnik talablar
+   - Baholash mezonlari
+
+3. LOYIHA YARATISH (50 daqiqa)
+   - Loyihani bosqichma-bosqich yaratish
+   - Maslahat va yo'naltirish
+
+4. YAKUNIY BAHOLASH (10 daqiqa)
+   - Loyihalarni ko'rib chiqish
+   - Keyingi qadamlar
+
+KURS TAKRORI:
+============
+
+1-DARS: HTML ASOSLARI
+--------------------
+✓ HTML nima va qanday ishlaydi
+✓ DOCTYPE va asosiy struktura
+✓ Tag va elementlar
+✓ Atributlar
+
+2-DARS: MATN ELEMENTLARI
+-----------------------
+✓ Sarlavhalar (h1-h6)
+✓ Paragraflar va matn formatlash
+✓ Strong, em, mark elementlari
+✓ Maxsus belgilar
+
+3-DARS: RO'YXATLAR VA HAVOLALAR
+------------------------------
+✓ Ul, ol, li elementlari
+✓ Ichma-ich ro'yxatlar
+✓ A elementi va havola turlari
+✓ Navigation yaratish
+
+4-DARS: RASMLAR VA MULTIMEDIYA
+-----------------------------
+✓ Img elementi va atributlari
+✓ Figure va figcaption
+✓ Audio va video elementlari
+✓ Responsive images
+
+5-DARS: JADVALLAR
+----------------
+✓ Table, tr, td, th elementlari
+✓ Thead, tbody, tfoot
+✓ Colspan va rowspan
+✓ Jadval bezash
+
+6-7 DARSLAR: HTML FORMALARI
+--------------------------
+✓ Form elementi va input turlari
+✓ Label va validatsiya
+✓ Checkbox, radio, select
+✓ Fieldset va legend
+
+8-DARS: SEMANTIK ELEMENTLAR
+--------------------------
+✓ Header, nav, main, section
+✓ Article, aside, footer
+✓ HTML5 zamonaviy yondashuv
+
+9-DARS: RESPONSIVE VA META
+-------------------------
+✓ Meta taglar va SEO
+✓ Viewport va responsive design
+✓ Social media optimizatsiya
+
+LOYIHA TALABLARI:
+================
+
+LOYIHA MAVZUSI: "IT Kurslar Markazi" veb-sayti
+
+ASOSIY SAHIFALAR:
+1. Bosh sahifa (index.html)
+2. Kurslar (courses.html)
+3. Biz haqimizda (about.html)
+4. Ro'yxatdan o'tish (register.html)
+5. Aloqa (contact.html)
+
+TEXNIK TALABLAR:
+===============
+
+MAJBURIY ELEMENTLAR:
+-------------------
+1. To'g'ri HTML5 struktura
+2. Semantik elementlardan foydalanish
+3. Responsive meta taglar
+4. SEO optimizatsiya
+5. Accessible kod yozish
+
+SAHIFA TARKIBI:
+--------------
+✓ DOCTYPE html
+✓ Lang atributi
+✓ Meta charset UTF-8
+✓ Viewport meta tag
+✓ Title va description
+✓ Favicon
+✓ Header with navigation
+✓ Main content
+✓ Footer
+
+FOYDALANILISHI KERAK BO'LGAN ELEMENTLAR:
+--------------------------------------
+✓ Semantik elementlar (header, nav, main, section, article, aside, footer)
+✓ Sarlavhalar ierarxiyasi (h1-h6)
+✓ Paragraflar va matn formatlash
+✓ Ro'yxatlar (ul/ol/li)
+✓ Havolalar va navigatsiya
+✓ Rasmlar va multimediya
+✓ Jadval (kamida bitta sahifada)
+✓ Form (ro'yxatdan o'tish va aloqa)
+✓ Meta taglar (SEO va social media)
+
+BAHOLASH MEZONLARI:
+==================
+
+TEXNIK JIHATLAR (40 ball):
+-------------------------
+- HTML5 validligi (10 ball)
+- Semantik elementlar (10 ball)
+- Meta taglar va SEO (10 ball)
+- Responsive approach (10 ball)
+
+MAZMUN VA DIZAYN (30 ball):
+--------------------------
+- Mantiqiy struktura (10 ball)
+- Mazmunning sifati (10 ball)
+- Navigatsiya qulayligi (10 ball)
+
+TEXNIK XUSUSIYATLAR (30 ball):
+-----------------------------
+- Forma validatsiyasi (10 ball)
+- Accessibility (10 ball)
+- Performance (10 ball)
+
+LOYIHA NAMUNASI:
+===============
+
+INDEX.HTML NAMUNA:
+------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <!-- Meta taglar -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eng yaxshi IT kurslar markazi. HTML, CSS, JavaScript, Python va boshqa dasturlash tillarini o'rganing.">
+    <meta name="keywords" content="IT kurslar, dasturlash o'rganish, HTML, CSS, JavaScript">
+    <meta name="author" content="IT Academy">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="IT Kurslar Markazi - Professional dasturlash kurslari">
+    <meta property="og:description" content="Zamonaviy IT ko'nikmalarini egallang. Tajribali o'qituvchilar bilan amaliy loyihalar.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://itacademy.uz">
+    
+    <title>IT Academy - Professional dasturlash kurslari</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <style>
+        /* CSS kodlar bu yerda */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+        
+        nav a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Hero section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 0;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #ff5252;
+        }
+        
+        /* Courses section */
+        .courses {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .course-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .course-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .course-content {
+            padding: 1.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="courses.html">Kurslar</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                    <li><a href="register.html">Ro'yxatdan o'tish</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>IT Kurslar Markaziga Xush Kelibsiz!</h1>
+                <p>Zamonaviy dasturlash ko'nikmalarini egallang va IT sohasida muvaffaqiyatli karyera boshlang</p>
+                <a href="courses.html" class="btn">Kurslarni ko'rish</a>
+            </div>
+        </section>
+
+        <section class="courses">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 1rem;">Bizning Kurslarimiz</h2>
+                <p style="text-align: center; color: #666; margin-bottom: 2rem;">Professional o'qituvchilar bilan zamonaviy texnologiyalarni o'rganing</p>
+                
+                <div class="courses-grid">
+                    <article class="course-card">
+                        <img src="images/html-css.jpg" alt="HTML va CSS kursi">
+                        <div class="course-content">
+                            <h3>HTML va CSS Asoslari</h3>
+                            <p>Veb-sahifalar yaratishning asoslarini o'rganing. HTML tuzilmasi va CSS dizayni bilan tanishing.</p>
+                            <div style="margin-top: 1rem;">
+                                <span style="background: #e3f2fd; color: #1976d2; padding: 0.25rem 0.5rem; border-radius: 3px; font-size: 0.9rem;">Boshlang'ich</span>
+                                <span style="float: right; font-weight: bold; color: #4caf50;">200,000 so'm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <img src="images/javascript.jpg" alt="JavaScript kursi">
+                        <div class="course-content">
+                            <h3>JavaScript Dasturlash</h3>
+                            <p>Interaktiv veb-sahifalar yaratish uchun JavaScript dasturlash tilini o'rganing.</p>
+                            <div style="margin-top: 1rem;">
+                                <span style="background: #fff3e0; color: #f57c00; padding: 0.25rem 0.5rem; border-radius: 3px; font-size: 0.9rem;">O'rta</span>
+                                <span style="float: right; font-weight: bold; color: #4caf50;">350,000 so'm</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <img src="images/python.jpg" alt="Python kursi">
+                        <div class="course-content">
+                            <h3>Python Dasturlash</h3>
+                            <p>Eng mashhur dasturlash tillaridan biri bo'lgan Python ni o'rganing.</p>
+                            <div style="margin-top: 1rem;">
+                                <span style="background: #e8f5e8; color: #388e3c; padding: 0.25rem 0.5rem; border-radius: 3px; font-size: 0.9rem;">Ilg'or</span>
+                                <span style="float: right; font-weight: bold; color: #4caf50;">400,000 so'm</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 4rem 0; text-align: center;">
+            <div class="container">
+                <h2>Nega bizni tanlashingiz kerak?</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div>
+                        <h3>📚 Sifatli ta'lim</h3>
+                        <p>Tajribali ustozlar va zamonaviy dasturlar bilan o'qiting</p>
+                    </div>
+                    <div>
+                        <h3>🎯 Amaliy loyihalar</h3>
+                        <p>Haqiqiy loyihalar ustida ishlab, portfolio yarating</p>
+                    </div>
+                    <div>
+                        <h3>🤝 Ish joyi yordam</h3>
+                        <p>Kurs tugagach ish topishda yordam beramiz</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 IT Academy. Barcha huquqlar himoyalangan.</p>
+            <p>Manzil: Toshkent sh., Chilonzor tumani, Bunyodkor ko'chasi, 1-uy</p>
+            <p>Telefon: <a href="tel:+998712345678" style="color: #ccc;">+998 71 234 56 78</a></p>
+            <p>Email: <a href="mailto:info@itacademy.uz" style="color: #ccc;">info@itacademy.uz</a></p>
+        </div>
+    </footer>
+</body>
+</html>
+
+BOSQICHMA-BOSQICH LOYIHA YARATISH:
+=================================
+
+1-BOSQICH: REJALASHTIRISH (10 daqiqa)
+------------------------------------
+- Sahifalar ro'yxatini yarating
+- Har sahifadagi asosiy elementlarni belgilang
+- Navigatsiya strukturasini loyihalang
+
+2-BOSQICH: ASOSIY STRUKTURA (15 daqiqa)
+--------------------------------------
+- Barcha HTML fayllari yarating
+- DOCTYPE va asosiy meta taglarni qo'shing
+- Header va footer ni barcha sahifalarda bir xil qiling
+
+3-BOSQICH: MAZMUN QOSHISH (20 daqiqa)
+------------------------------------
+- Har sahifaga mos kontent qo'shing
+- Rasmlar va multimediya qo'shing
+- Forma va jadval yarating
+
+4-BOSQICH: RESPONSIV QILISH (10 daqiqa)
+--------------------------------------
+- CSS media queries qo'shing
+- Mobil qurilmalar uchun optimizatsiya qiling
+
+5-BOSQICH: TESTLASH VA TEKSHIRISH (5 daqiqa)
+-------------------------------------------
+- HTML validator dan foydalaning
+- Barcha havolalarni tekshiring
+- Responsive dizaynni sinab ko'ring
+
+LOYIHA TEKSHIRISH RO'YXATI:
+==========================
+
+HTML STRUKTURA:
+☐ DOCTYPE html mavjud
+☐ Lang atributi qo'yilgan
+☐ Meta charset UTF-8
+☐ Viewport meta tag
+☐ Title har sahifada bor
+☐ Semantik elementlar ishlatilgan
+
+MAZMUN:
+☐ Sarlavhalar ierarxiyasi to'g'ri
+☐ Alt atributlar rasmlar uchun
+☐ Form validatsiyasi mavjud
+☐ Barcha havolalar ishlaydi
+
+SEO va ACCESSIBILITY:
+☐ Meta description
+☐ Heading struktura mantiqiy
+☐ Link matnlari tushunarli
+☐ Form label lari to'g'ri
+
+RESPONSIVE:
+☐ Mobil qurilmalarda to'g'ri ko'rinadi
+☐ Tablet o'lchamida yaxshi
+☐ Desktop da mukammal
+
+KEYINGI QADAMLAR:
+================
+
+HTML TUGATGANDAN KEYIN:
+1. CSS ni chuqur o'rganing
+2. JavaScript o'rganishni boshlang
+3. Git va GitHub ishlatishni o'rganing
+4. Responsive frameworks (Bootstrap) o'rganing
+5. Backend texnologiyalar bilan tanishing
+
+FOYDALI RESURSLAR:
+=================
+- MDN Web Docs
+- W3Schools
+- Can I Use
+- HTML5 Validator
+- Google PageSpeed Insights
+
+YAKUNIY BAHOLASH:
+================
+Har talaba o'z loyihasini taqdim etadi va quyidagilar bo'yicha baholanadi:
+- Texnik yetuklik
+- Kreativlik va dizayn
+- Kod sifati
+- Presentation qobiliyati
+
+MUVAFFAQIYAT MEZONLARI:
+======================
+- 80-100 ball: A'lo (Mukammal)
+- 70-79 ball: Yaxshi
+- 60-69 ball: Qoniqarli
+- 60 dan past: Qayta topshirish kerak
+
+KURSNI YAKUNLASH:
+================
+Tabriklaymiz! Siz HTML kursini muvaffaqiyatli tugatdingiz.
+Endi siz:
+✓ HTML hujjatlarini yarata olasiz
+✓ Semantik kod yoza olasiz
+✓ Responsive sahifalar yarata olasiz
+✓ Formalr va jadvallar bilan ishlay olasiz
+✓ SEO asoslarini bilasiz
+
+Keyingisi: CSS va JavaScript o'rganishni boshlang!

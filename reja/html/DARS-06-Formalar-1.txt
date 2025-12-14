@@ -1,0 +1,337 @@
+===============================================
+        6-DARS: HTML FORMALARI - 1 QISM
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- HTML forma elementlari bilan tanishish
+- Input turlari va atributlarini o'rganish
+- Oddiy forma yaratishni o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Jadvallar yaratish
+
+2. FORMA ASOSLARI (25 daqiqa)
+   - Form elementi va asosiy atributlari
+   - Input elementining turlari
+   - Label va placeholder
+
+3. MATN KIRITISH ELEMENTLARI (35 daqiqa)
+   - Text, email, password inputlari
+   - Textarea elementi
+   - Validatsiya atributlari
+
+4. AMALIY MASHQ (20 daqiqa)
+   - Ro'yxatdan o'tish formasi yaratish
+
+NAZARIY MATERIAL:
+================
+
+FORMA NIMA?
+===========
+HTML forma - foydalanuvchidan ma'lumot olish uchun ishlatiladigan interaktiv element.
+Formalarda turli xil input maydonlari, tugmalar va boshqa boshqaruv elementlari bo'ladi.
+
+ASOSIY FORMA STRUKTURASI:
+========================
+<form action="submit.php" method="POST">
+    <!-- Forma elementlari bu yerda -->
+    <input type="submit" value="Yuborish">
+</form>
+
+FORM ATRIBUTLARI:
+----------------
+- action  - Ma'lumotlar qayerga yuboriladi
+- method  - Yuborish usuli (GET yoki POST)
+- enctype - Ma'lumot kodlash turi
+- target  - Qaysi oynada ochiladi
+- autocomplete - Avtomatik to'ldirish
+
+INPUT ELEMENTINING TURLARI:
+==========================
+
+1. MATN KIRITISH:
+----------------
+<input type="text" name="ism" placeholder="Ismingizni kiriting">
+
+2. EMAIL MANZIL:
+---------------
+<input type="email" name="email" placeholder="email@example.com">
+
+3. PAROL:
+--------
+<input type="password" name="parol" placeholder="Parolingiz">
+
+4. RAQAM:
+--------
+<input type="number" name="yosh" min="1" max="100">
+
+5. TELEFON:
+----------
+<input type="tel" name="telefon" placeholder="+998901234567">
+
+6. URL MANZIL:
+-------------
+<input type="url" name="website" placeholder="https://example.com">
+
+7. SANA:
+-------
+<input type="date" name="tugulgan_sana">
+
+8. VAQT:
+-------
+<input type="time" name="vaqt">
+
+9. RANG:
+-------
+<input type="color" name="sevimli_rang">
+
+10. FAYL YUKLASH:
+----------------
+<input type="file" name="rasm" accept="image/*">
+
+LABEL ELEMENTI:
+==============
+Label - input elementi uchun yorliq (nom) beradi:
+
+<label for="ism">Ismingiz:</label>
+<input type="text" id="ism" name="ism">
+
+YOKI:
+
+<label>
+    Ismingiz:
+    <input type="text" name="ism">
+</label>
+
+TEXTAREA ELEMENTI:
+=================
+Ko'p qatorli matn kiritish uchun:
+
+<textarea name="izoh" rows="4" cols="50" placeholder="Izohingizni yozing"></textarea>
+
+INPUT ATRIBUTLARI:
+=================
+
+ASOSIY ATRIBUTLAR:
+-----------------
+- name        - Forma yuborilganda kalit nomi
+- id          - Elementning identifikatori
+- value       - Boshlang'ich qiymat
+- placeholder - Ko'rsatma matni
+- required    - Majburiy maydon
+- disabled    - O'chirilgan (ishlatib bo'lmaydi)
+- readonly    - Faqat o'qish uchun
+
+VALIDATSIYA ATRIBUTLARI:
+-----------------------
+- required    - Majburiy maydon
+- min, max    - Minimal/maksimal qiymat
+- minlength, maxlength - Matn uzunligi
+- pattern     - Regular expression
+- step        - Qadam (raqamlar uchun)
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Oddiy aloqa formasi
+---------------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Aloqa formasi</title>
+    <style>
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Biz bilan aloqa</h1>
+    
+    <form action="#" method="POST">
+        <label for="ism">Ismingiz *</label>
+        <input type="text" id="ism" name="ism" required placeholder="To'liq ismingizni kiriting">
+        
+        <label for="email">Email manzilingiz *</label>
+        <input type="email" id="email" name="email" required placeholder="example@email.com">
+        
+        <label for="telefon">Telefon raqamingiz</label>
+        <input type="tel" id="telefon" name="telefon" placeholder="+998901234567">
+        
+        <label for="mavzu">Xabar mavzusi *</label>
+        <input type="text" id="mavzu" name="mavzu" required placeholder="Xabar mavzusini kiriting">
+        
+        <label for="xabar">Xabaringiz *</label>
+        <textarea id="xabar" name="xabar" rows="5" required placeholder="Xabaringizni bu yerga yozing..."></textarea>
+        
+        <input type="submit" value="Xabarni yuborish">
+    </form>
+</body>
+</html>
+
+MASHQ 2: Ro'yxatdan o'tish formasi
+---------------------------------
+<form action="register.php" method="POST">
+    <h2>Ro'yxatdan o'tish</h2>
+    
+    <label for="foydalanuvchi">Foydalanuvchi nomi *</label>
+    <input type="text" id="foydalanuvchi" name="username" required 
+           minlength="3" maxlength="20" placeholder="Foydalanuvchi nomingiz">
+    
+    <label for="email">Email *</label>
+    <input type="email" id="email" name="email" required>
+    
+    <label for="parol">Parol *</label>
+    <input type="password" id="parol" name="password" required 
+           minlength="8" placeholder="Kamida 8 belgili parol">
+    
+    <label for="parol_takror">Parolni takrorlang *</label>
+    <input type="password" id="parol_takror" name="password_confirm" required>
+    
+    <label for="yosh">Yoshingiz</label>
+    <input type="number" id="yosh" name="age" min="13" max="120">
+    
+    <label for="tugulgan_sana">Tug'ilgan sanangiz</label>
+    <input type="date" id="tugulgan_sana" name="birth_date">
+    
+    <label for="website">Shaxsiy veb-saytingiz</label>
+    <input type="url" id="website" name="website" placeholder="https://example.com">
+    
+    <input type="submit" value="Ro'yxatdan o'tish">
+</form>
+
+MASHQ 3: Ish uchun ariza formasi
+-------------------------------
+<form action="job_application.php" method="POST" enctype="multipart/form-data">
+    <h2>Ish uchun ariza</h2>
+    
+    <fieldset>
+        <legend>Shaxsiy ma'lumotlar</legend>
+        
+        <label for="ism">To'liq ismingiz *</label>
+        <input type="text" id="ism" name="full_name" required>
+        
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="telefon">Telefon *</label>
+        <input type="tel" id="telefon" name="phone" required 
+               pattern="[+][0-9]{12}" placeholder="+998901234567">
+    </fieldset>
+    
+    <fieldset>
+        <legend>Professional ma'lumotlar</legend>
+        
+        <label for="lavozim">Qidirayotgan lavozim *</label>
+        <input type="text" id="lavozim" name="position" required>
+        
+        <label for="tajriba">Ish tajribasi (yil) *</label>
+        <input type="number" id="tajriba" name="experience" required min="0" max="50">
+        
+        <label for="maosh">Kutilayotgan maosh (so'm)</label>
+        <input type="number" id="maosh" name="salary" min="0" step="100000">
+    </fieldset>
+    
+    <fieldset>
+        <legend>Qo'shimcha ma'lumotlar</legend>
+        
+        <label for="cv">CV faylingiz (PDF) *</label>
+        <input type="file" id="cv" name="cv_file" accept=".pdf" required>
+        
+        <label for="qoshimcha">Qo'shimcha ma'lumotlar</label>
+        <textarea id="qoshimcha" name="additional_info" rows="4" 
+                  placeholder="O'zingiz haqingizda qo'shimcha ma'lumot..."></textarea>
+    </fieldset>
+    
+    <input type="submit" value="Arizani yuborish">
+</form>
+
+UYGA VAZIFA:
+===========
+"Kutubxona a'zosi bo'lish" formasi yarating:
+
+TALABLAR:
+1. Shaxsiy ma'lumotlar bo'limi:
+   - To'liq ism (majburiy, 3-50 belgi)
+   - Tug'ilgan sana (majburiy)
+   - Email (majburiy)
+   - Telefon (majburiy, pattern bilan)
+
+2. Manzil ma'lumotlari:
+   - Ko'cha manzili (majburiy)
+   - Shahar (majburiy)
+   - Pochta indeksi (5 raqam)
+
+3. Qo'shimcha:
+   - Sevimli kitob janri (matn)
+   - Necha kitob o'qishligi kerak (raqam, 1-100)
+   - Qo'shimcha izohlar (textarea)
+
+4. Dizayn talablari:
+   - Fieldset va legend ishlatish
+   - CSS bilan chiroyli bezash
+   - Responsive dizayn
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Label elementi bilan input ni bog'lamaslik
+2. Name atributini unutish
+3. Required validation ni noto'g'ri qo'llash
+4. Email type o'rniga text ishlatish
+5. Form action ni bo'sh qoldirish
+
+FOYDALI MASLAHATLAR:
+===================
+1. Har doim label ishlatang
+2. Placeholder va label ni birga qo'ying
+3. Validation atributlaridan foydalaning
+4. Required maydonlarni * bilan belgilang
+5. CSS bilan user experience ni yaxshilang
+
+NAZORAT SAVOLLARI:
+=================
+1. Form elementining asosiy atributlari qaysilar?
+2. Label elementi nima uchun muhim?
+3. Input type="email" va type="text" ning farqi nimada?
+4. Required atributi qanday ishlaydi?
+5. Textarea va input ning farqi nimada?
+
+KEYINGI DARS:
+=============
+HTML formalari - 2 qism: checkbox, radio, select elementlari
+
+QOSHIMCHA RESURSLAR:
+===================
+- HTML5 form validation
+- CSS form styling techniques  
+- JavaScript form handling

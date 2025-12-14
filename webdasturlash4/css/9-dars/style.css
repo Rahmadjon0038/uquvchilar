@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+img{
+    width: 400px;
+    height: 300px;
+    /* bu oddiy rasmni sifatini sozlaydi */
+    object-fit: cover;  
+
+    object-position: top;
+}
+
+.container{
+    background-color: green;
+    margin: 20px;
+    padding: 10px;
+
+    display: flex;
+    gap: 10px;
+}
+
+
+
+.container2{
+    background-color: antiquewhite;
+    margin: 20px;
+    padding: 20px;
+    /* flex bersag elementlar avotmatik inline ga otib qoladi */
+    display: flex;
+    gap: 30px;
+
+    /* justify-content: center; */
+
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    justify-content: space-evenly;
+
+}
+.card{
+    background:linear-gradient(45deg,red,blue);
+    padding: 40px;
+    color: white;
+    border-radius: 8px;
+}

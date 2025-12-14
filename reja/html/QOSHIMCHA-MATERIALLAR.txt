@@ -1,0 +1,223 @@
+===============================================
+     HTML KURSINI O'QITISH UCHUN QO'SHIMCHA MATERIALLAR
+===============================================
+
+KURS TUZILMASI:
+==============
+✅ HTML-QOLLANMA-UMUMIY.txt - Kursning umumiy ma'lumotlari
+✅ DARS-01-HTML-Kirish.txt - HTML ga kirish va asosiy tuzilma
+✅ DARS-02-Matn-Elementlari.txt - Matn elementlari va formatlash
+✅ DARS-03-Royxatlar-Havolalar.txt - Ro'yxatlar va havolalar
+✅ DARS-04-Rasmlar-Multimediya.txt - Rasmlar va multimediya
+✅ DARS-05-Jadvallar.txt - Jadvallar yaratish
+✅ DARS-06-Formalar-1.txt - HTML formalari - 1 qism
+✅ DARS-07-Formalar-2.txt - HTML formalari - 2 qism
+✅ DARS-08-Semantik-Elementlar.txt - HTML5 semantik elementlari
+✅ DARS-09-Responsive-Meta.txt - Responsive HTML va meta taglar
+✅ DARS-10-Loyiha-Yakunlash.txt - Loyiha yaratish va takrorlash
+
+O'QITUVCHI UCHUN MASLAHATLAR:
+============================
+
+DARSNI BOSHLASHDAN OLDIN:
+------------------------
+1. Oldingi dars materialini takrorlang
+2. Amaliy mashqlar uchun kerakli fayllarni tayyorlang
+3. Proyektor va internetni tekshiring
+4. Talabalar soniga qarab vaqtni rejalashtiring
+
+HAR BIR DARS UCHUN:
+------------------
+1. Nazariy qismni 40% vaqtga
+2. Amaliy mashqlarni 50% vaqtga
+3. Savol-javobni 10% vaqtga ajrating
+
+TALABALAR BILAN ISHLASH:
+-----------------------
+1. Har 15 daqiqada savol bering
+2. Amaliy mashqlarda yordamlashing
+3. Xatolarni jamoat oldida tuzatmang
+4. Muvaffaqiyatlarni taqdirlang
+
+QOSHIMCHA TOPSHIRIQLAR:
+======================
+
+KUNLIK UYGA VAZIFALAR:
+---------------------
+1-dars: Shaxsiy tanishish sahifasi
+2-dars: Sevimli kitob haqida maqola
+3-dars: Xarid ro'yxati va navigation menu
+4-dars: Rasm galereyasi
+5-dars: Dars jadvali
+6-dars: Ro'yxatdan o'tish formasi
+7-dars: Anketa formasi
+8-dars: Portfolio sahifasi
+9-dars: Responsive blog
+10-dars: Yakuniy loyiha
+
+HAFTALIK LOYIHALAR:
+------------------
+1-hafta: Shaxsiy blog
+2-hafta: Restoran menyu sahifasi
+3-hafta: To'liq korporativ sayt
+
+BAHOLASH USULLARI:
+=================
+
+KUNLIK BAHOLASH:
+---------------
+- Darsda ishtirok: 30%
+- Amaliy mashqlar: 40%  
+- Uyga vazifa: 30%
+
+HAFTALIK BAHOLASH:
+-----------------
+- Loyiha sifati: 60%
+- Kod tartiblilik: 20%
+- Presentation: 20%
+
+YAKUNIY BAHOLASH:
+----------------
+- Nazariy test: 30%
+- Amaliy loyiha: 50%
+- Og'zaki himoya: 20%
+
+KENG TARQALGAN TALABA XATOLARI:
+==============================
+
+1-DARS XATOLARI:
+---------------
+- DOCTYPE ni unutish
+- <html>, <head>, <body> tartibini buzish
+- Meta charset ni qo'ymaslik
+
+2-DARS XATOLARI:
+---------------
+- Sarlavhalar ierarxiyasini buzish
+- <strong> o'rniga <b> ishlatish
+- Paragraflar o'rniga <br> ishlatish
+
+3-DARS XATOLARI:
+---------------
+- <li> ni <ul> tashqarisida ishlatish
+- Havolalarda href ni unutish
+- Ichki havolalarda # ni unutish
+
+4-DARS XATOLARI:
+---------------
+- Alt atributini unutish
+- Rasm o'lchamlarini CSS da belgilamaslik
+- Audio/video uchun fallback bermaslik
+
+5-DARS XATOLARI:
+---------------
+- <th> o'rniga <td> ishlatish
+- Colspan/rowspan hisobida xatolik
+- Caption ni noto'g'ri joylashtirish
+
+6-7 DARS XATOLARI:
+-----------------
+- Label bilan input ni bog'lamaslik
+- Name atributini unutish
+- Required validationni noto'g'ri qo'llash
+
+8-DARS XATOLARI:
+---------------
+- Bir sahifada bir nechta <main> ishlatish
+- <section> o'rniga <div> ishlatish
+- Semantik ma'noni e'tiborga olmaslik
+
+9-DARS XATOLARI:
+---------------
+- Viewport meta tagini unutish
+- Responsive images yaratmaslik
+- Meta description juda uzun yozish
+
+10-DARS XATOLARI:
+----------------
+- Loyihada semantik elementlar ishlatmaslik
+- SEO optimizatsiya qilmaslik
+- Kod validatsiya qilmaslik
+
+TEXNIK YORDAM:
+=============
+
+KERAKLI DASTURLAR:
+-----------------
+- Visual Studio Code
+- Live Server extension
+- HTML5 Validator extension
+- Auto Rename Tag extension
+- Prettier extension
+
+FOYDALI VOSITALAR:
+-----------------
+- validator.w3.org - HTML tekshirish
+- caniuse.com - Browser support
+- lipsum.com - Lorem ipsum matn
+- unsplash.com - Bepul rasmlar
+- fontawesome.com - Ikonkalar
+
+ONLAYN RESURSLAR:
+----------------
+- MDN Web Docs
+- W3Schools
+- HTML5 specification
+- Stack Overflow
+- GitHub repositories
+
+TALABALAR UCHUN QO'SHIMCHA:
+==========================
+
+O'RGANISH STRATEGIYASI:
+----------------------
+1. Har kuni 1 soat amaliyot
+2. Haftada 1 kichik loyiha
+3. Boshqa talabalar bilan kod almashinish
+4. Online communities da ishtirok
+
+KURS TUGAGANDAN KEYIN:
+---------------------
+1. CSS ni chuqur o'rganish
+2. JavaScript o'rganishni boshlash
+3. Git/GitHub ishlatish
+4. Responsive frameworks (Bootstrap)
+5. Backend texnologiyalar bilan tanishish
+
+KARERA YO'LLARI:
+---------------
+- Frontend Developer
+- UI/UX Designer  
+- Full-Stack Developer
+- Web Designer
+- Technical Writer
+
+PORTFOLIO UCHUN LOYIHALAR:
+=========================
+1. Shaxsiy portfolio sayt
+2. Restoran veb-sahifasi
+3. Blog platformasi
+4. E-commerce sahifa
+5. Korporativ sayt
+
+DOIMIY RIVOJLANISH:
+==================
+- MDN Web Docs o'qish
+- YouTube tutorial lar ko'rish
+- Online kurslar (Coursera, Udemy)
+- Coding bootcamp larga qatnashish
+- Open source loyihalarda ishtirok
+
+XULOSA:
+=======
+Bu qo'llanma orqali siz HTML ni professional darajada o'qita olasiz.
+Har bir dars uchun aniq rejalar, amaliy mashqlar va baholash mezonlari berilgan.
+
+Muvaffaqiyat kaliti:
+✓ Nazariya va amaliyotni muvozanatlash
+✓ Talabalar bilan individual ishlash  
+✓ Doimiy takrorlash va mustahkamlash
+✓ Zamonaviy misollar bilan o'rgatish
+✓ Loyiha orqali bilimni birlashtirish
+
+Omad tilaymiz! 🚀

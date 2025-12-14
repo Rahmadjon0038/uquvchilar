@@ -1,0 +1,99 @@
+/* body{
+    background-color: black;
+} */
+p {
+    font-size: 44px;
+    text-align: center;
+
+    /* bu matn qalinliginin belilash  100  - 900 */
+    font-weight: 900;
+
+    /* tag chiziq */
+    /* text-decoration: underline; */
+
+    /*delete  */
+    /* text-decoration: line-through; */
+
+    text-decoration: none;
+
+    /* tepega chizadi */
+    /* text-decoration: overline; */
+    /* alt + capslock + top bottom */
+
+    /* -------------------- */
+    text-transform: lowercase;
+    text-transform: capitalize;
+    text-transform: uppercase;
+
+    text-transform: none;
+
+    color: blue;
+
+    text-shadow: 10px 10px 4px red;
+
+}
+
+.box {
+    background-color: orange;
+    /* padding-left: 50px;
+    padding-top: 30px;
+    padding-right: 30px;
+    padding-bottom: 40px; */
+
+
+    /* padding: 20px 100px  200px 10px; */
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.title {
+    background-color: green;
+    color: white;
+    /* padding-left: 100px; */
+
+}
+
+.btn {
+    margin: 100px;
+    padding: 20px 60px;
+    font-size: 28px;
+    background-color: rgb(51, 151, 239);
+    color: white;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 0 6px rgb(51, 151, 239);
+}
+
+
+.takrorlash {
+    background-color: orange;
+    padding: 20px;
+    color: white;
+}
+
+/*  bu matnni tanlash */
+.takrorlash::selection{
+    background-color: red;
+}
+
+
+span{
+    /* matnni nusxalab bolmaydi */
+    user-select: none;
+}
+
+
+span::selection{
+    background-color: green;
+}
+
+
+/* ----------------------- */
+.takrorlash {
+    background-color: orange;
+    padding: 20px;
+    color: white;
+    margin: 20px;
+}

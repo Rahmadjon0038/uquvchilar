@@ -1,0 +1,28 @@
+Dars 2 — Ish muhitini sozlash
+
+Maqsadlar:
+- Node.js va package manager (npm yoki yarn) tekshirish
+- Vite yoki Create React App yordamida yangi loyiha yaratish
+- Kod muharriri: VS Code va kerakli kengaytmalar
+
+Tayyorlash:
+1) Node.js o'rnatilganligini tekshiring:
+   node --version
+   npm --version
+
+2A) Vite bilan yangi loyiha (tavsiya):
+   npm create vite@latest my-app -- --template react
+   cd my-app
+   npm install
+   npm run dev
+
+2B) Create React App bilan (agar o'quvchi xohlas) — eski yo'l:
+   npx create-react-app my-app
+   cd my-app
+   npm start
+
+3) VS Code kengaytmalar: ESLint, Prettier, Reactjs code snippets
+
+Mashq:
+- Har bir o'quvchi Vite yordamida loyihani yaratib, brauzerda ochsin.
+- Agar xato chiqsa, konsol xabarini nusxa qilib o'qituvchiga ko'rsating.

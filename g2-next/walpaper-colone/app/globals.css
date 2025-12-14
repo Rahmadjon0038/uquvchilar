@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.mybg {
+  background-image: url("https://wallpapers.com/images/high/blue-mountain-xq0wmqvtni0hf16s.webp");
+  background-size: cover;
+  background-position: center;
+}

@@ -1,0 +1,21 @@
+Dars 1 — React ga kirish
+
+Maqsadlar:
+- React nima ekanligini tushunish
+- SPA (Single Page Application) tushunchasi
+- Reactning asosiy printsiplari: komponentlar, virtual DOM, deklarativ UI
+
+Nazariy qisqacha:
+React — Facebook tomonidan yaratilgan UI kutubxonasi. U komponent asosida ishlaydi: UI kichik, qayta ishlatiladigan qismalarga bo'linadi.
+
+Asosiy atamalar:
+- Komponent: UIning mustaqil qismi (funksional yoki sinfli)
+- JSX: JavaScript ichida HTMLga o'xshash sintaksis
+- Props: komponentlarga beriladigan read-only ma'lumot
+- State: komponent ichidagi o'zgaruvchi holat
+
+Mashq:
+1) React nima uchun virtual DOM dan foydalanishini yozib bering (2-3 gap).
+2) Oddiy sahifa uchun 3 ta komponent nomini yozing (Header, Content, Footer) va ularning vazifasini tushuntiring.
+
+Qo'llanma tip: Ushbu dars nazariy bo'lib, keyingi darsda amaliy muhitni sozlaymiz.

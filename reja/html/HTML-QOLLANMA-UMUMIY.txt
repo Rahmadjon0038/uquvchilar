@@ -1,0 +1,42 @@
+===============================================
+        HTML TO'LIQ O'QUISH QOLLAMA
+        O'qituvchilar uchun dars rejasi
+===============================================
+
+KURS MAQSADI:
+- Talabalar HTML asoslarini o'rganib, mustaqil veb-sahifa yarata olishadi
+- Zamonaviy HTML5 elementlaridan foydalanishni o'rganadilar
+- Semantik HTML yozish ko'nikmalarini egallaydilar
+
+KURS DAVOMIYLIGI: 10 dars (har bir dars 90 daqiqa)
+
+DARSLAR RO'YXATI:
+================
+
+1-DARS: HTML ga kirish va asosiy tuzilma
+2-DARS: Matn elementlari va formatlash
+3-DARS: Ro'yxatlar va havolalar
+4-DARS: Rasmlar va multimediya
+5-DARS: Jadvallar yaratish
+6-DARS: HTML formalari - 1 qism
+7-DARS: HTML formalari - 2 qism
+8-DARS: HTML5 semantik elementlari
+9-DARS: Responsive HTML va meta taglar
+10-DARS: Loyiha yaratish va takrorlash
+
+HAR BIR DARS UCHUN ALOHIDA FAYL YARATILGAN!
+
+BAHOLASH MEZONLARI:
+- Nazariy bilim: 30%
+- Amaliy ishlar: 50%
+- Yakuniy loyiha: 20%
+
+TALAB QILINADIGAN DASTURLAR:
+- VS Code yoki boshqa matn muharriri
+- Zamonaviy brauzer (Chrome, Firefox, Safari)
+- Live Server kengaytmasi (tavsiya etiladi)
+
+QOSHIMCHA RESURSLAR:
+- MDN Web Docs
+- W3Schools
+- HTML validator

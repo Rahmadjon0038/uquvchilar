@@ -1,0 +1,397 @@
+===============================================
+        1-DARS: CSS GA KIRISH VA SINTAKSIS
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS nima ekanligini va qanday ishlashini tushuntirish
+- CSS sintaksisi va asosiy tushunchalarni o'rgatish
+- CSS ni HTML ga ulash usullarini ko'rsatish
+
+DARS REJASI:
+============
+
+1. KIRISH (15 daqiqa)
+   - CSS tarixi va ahamiyati
+   - CSS va HTML o'rtasidagi munosabat
+   - Zamonaviy veb-dizayndagi o'rni
+
+2. NAZARIY QISM (30 daqiqa)
+   - CSS sintaksisi
+   - CSS ni HTML ga ulash usullari
+   - Brauzer default stillari
+
+3. AMALIY QISM (35 daqiqa)
+   - Birinchi CSS faylini yaratish
+   - Oddiy stillar qo'llash
+   - Developer Tools bilan ishlash
+
+4. MUSTAHKAMLASH (10 daqiqa)
+   - Savol-javob
+   - Keyingi darsga tayyorgarlik
+
+NAZARIY MATERIAL:
+================
+
+CSS NIMA?
+=========
+CSS (Cascading Style Sheets) - veb-sahifalarni bezash va formatlash uchun ishlatiladigan til.
+
+CSS MAQSADLARI:
+- HTML mazmunini vizual jihatdan bezash
+- Layout va positioning ni boshqarish
+- Responsive dizayn yaratish
+- Animatsiya va interaktivlik qo'shish
+
+CSS TARIXI:
+----------
+- CSS1 (1996) - Asosiy stillar
+- CSS2 (1998) - Positioning, media types
+- CSS2.1 (2004) - Xatolarni tuzatish
+- CSS3 (2005-hozir) - Modullar, yangi xususiyatlar
+
+CSS SINTAKSISI:
+==============
+
+ASOSIY STRUKTURA:
+----------------
+selector {
+    property: value;
+    property: value;
+}
+
+MISOL:
+-----
+h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
+
+SINTAKSIS QISMLARI:
+------------------
+- Selector - qaysi HTML elementiga stil berish
+- Property - o'zgartirilayotgan xususiyat
+- Value - xususiyatning qiymati
+- Declaration - property va value birgalikda
+- Declaration block - {} ichidagi barcha deklaratsiyalar
+
+CSS NI HTML GA ULASH USULLARI:
+==============================
+
+1. INLINE STYLES:
+----------------
+<h1 style="color: blue; font-size: 24px;">Sarlavha</h1>
+
+FOYDALARI:
+- Tez va oson
+- Eng yuqori prioritet
+
+KAMCHILIKLARI:
+- CSS va HTML aralashib ketadi
+- Kod takrorlanadi
+- Maintenance qiyin
+
+2. INTERNAL STYLES:
+------------------
+<head>
+    <style>
+        h1 {
+            color: blue;
+            font-size: 24px;
+        }
+        
+        p {
+            color: gray;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+FOYDALARI:
+- Bir sahifada barcha stillar
+- Inline dan yaxshiroq
+
+KAMCHILIKLARI:
+- Bir nechta sahifada takrorlanish
+- HTML fayl hajmi ortadi
+
+3. EXTERNAL STYLES (TAVSIYA ETILADI):
+------------------------------------
+HTML faylda:
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+CSS faylda (style.css):
+h1 {
+    color: blue;
+    font-size: 24px;
+}
+
+p {
+    color: gray;
+    line-height: 1.5;
+}
+
+FOYDALARI:
+- Kod ajratilgan va toza
+- Bir nechta sahifada ishlatish mumkin
+- Browser cache da saqlanadi
+- Katta loyihalar uchun ideal
+
+PRIORITET TARTIBI (CASCADING):
+=============================
+1. Inline styles (eng yuqori)
+2. Internal styles
+3. External styles
+4. Browser default styles (eng past)
+
+!IMPORTANT QOIDASI:
+------------------
+p {
+    color: red !important;
+}
+
+Bu qoida prioritetni majburan oshiradi, lekin kam ishlatish kerak.
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Birinchi CSS fayl
+-------------------------
+HTML fayl (index.html):
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Kirish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS ga Xush Kelibsiz!</h1>
+    <p>Bu mening birinchi CSS sahifam.</p>
+    <p>CSS orqali sahifani chiroyli qilishni o'rganaman.</p>
+    
+    <h2>CSS ning afzalliklari</h2>
+    <ul>
+        <li>Chiroyli dizayn</li>
+        <li>Responsive layout</li>
+        <li>Animatsiyalar</li>
+        <li>Cross-browser support</li>
+    </ul>
+</body>
+</html>
+
+CSS fayl (style.css):
+/* Umumiy sahifa stillari */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Sarlavhalar */
+h1 {
+    color: #333;
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* Paragraflar */
+p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Ro'yxat */
+ul {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+li {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+MASHQ 2: Turli xil ulash usullarini sinash
+-----------------------------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Ulash Usullari</title>
+    
+    <!-- Internal CSS -->
+    <style>
+        .internal-style {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="external.css">
+</head>
+<body>
+    <!-- External CSS orqali stillanadi -->
+    <h1>External CSS bilan</h1>
+    
+    <!-- Internal CSS orqali stillanadi -->
+    <p class="internal-style">Internal CSS bilan stillanadi</p>
+    
+    <!-- Inline CSS orqali stillanadi -->
+    <p style="color: red; font-weight: bold; background-color: yellow; padding: 10px;">
+        Inline CSS bilan stillanadi
+    </p>
+    
+    <!-- Cascading ni ko'rsatish -->
+    <div class="cascade-demo">
+        <p>Bu matn prioritet tartibini ko'rsatadi</p>
+    </div>
+</body>
+</html>
+
+External CSS fayl (external.css):
+h1 {
+    color: green;
+    text-align: center;
+    background-color: #e8f5e8;
+    padding: 15px;
+}
+
+.cascade-demo {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border: 2px solid #ccc;
+}
+
+.cascade-demo p {
+    color: purple;
+    font-size: 18px;
+}
+
+MASHQ 3: Developer Tools bilan ishlash
+-------------------------------------
+1. Brauzerda F12 bosing yoki o'ng tugma > "Inspect"
+2. Elements tab da HTML ko'ring
+3. Styles panel da CSS qoidalarni ko'ring
+4. Computed tab da hisoblangan qiymatlarni ko'ring
+5. Stillarni vaqtinchalik o'zgartiring
+
+DEVELOPER TOOLS FOYDALARI:
+- Real-time stil o'zgartirish
+- CSS debugging
+- Responsive testing
+- Performance monitoring
+
+UYGA VAZIFA:
+===========
+"Mening sevimli kitobim" mavzusida sahifa yarating:
+
+TALABLAR:
+1. HTML fayl yarating:
+   - Kitob nomi (h1)
+   - Muallif (h2)
+   - Janr va nashr yili (p)
+   - Kitob haqida 3 paragraf
+   - Sevimli iqtiboslar ro'yxati (ul/li)
+
+2. CSS fayl yarating va quyidagi stillarni qo'shing:
+   - Body: font-family, background-color, padding
+   - H1: rang, text-align, background
+   - H2: rang va border-bottom
+   - P: line-height, margin, color
+   - UL: background, padding, border-radius
+   - LI: margin-bottom, color
+
+3. 3 xil CSS ulash usulini ham sinab ko'ring
+4. Developer Tools da stillarni tekshiring
+
+KENG TARQALGAN XATOLAR:
+======================
+1. CSS fayl nomini noto'g'ri yozish
+2. Link tag ni body ichiga qo'yish
+3. Sintaksis xatolari (;, {}, : unutish)
+4. CSS fayl yo'lini noto'g'ri ko'rsatish
+5. Property nomlarini noto'g'ri yozish
+
+FOYDALI MASLAHATLAR:
+===================
+1. Har doim external CSS ishlatng (katta loyihalar uchun)
+2. CSS fayllarni mantiqiy ravishda nomlang
+3. Developer Tools dan foydalaning
+4. CSS validator ishlatng
+5. Kod formatini to'g'ri saqlang
+
+CSS YOZISH QOIDALARI:
+====================
+/* Yaxshi CSS yozish tartibi */
+1. Selector yozing
+2. Property larni guruhlab yozing:
+   - Display va positioning
+   - Box model (width, height, padding, margin)
+   - Typography (font, color, text)
+   - Visual (background, border)
+   - Misc (cursor, opacity)
+
+MISOL:
+.example {
+    /* Positioning */
+    position: relative;
+    display: block;
+    
+    /* Box Model */
+    width: 100%;
+    height: 200px;
+    padding: 20px;
+    margin: 10px 0;
+    
+    /* Typography */
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    
+    /* Visual */
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+NAZORAT SAVOLLARI:
+=================
+1. CSS qisqartmasi nimani anglatadi?
+2. CSS ni HTML ga ulashning necha xil usuli bor?
+3. Qaysi usul eng yaxshi va nima uchun?
+4. Cascading deganda nimani tushunamiz?
+5. Developer Tools da CSS qanday tekshiriladi?
+
+KEYINGI DARS:
+=============
+Selektorlar va meros olish - class, id, attribute selectors
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- CSS Validator: jigsaw.w3.org/css-validator
+- MDN CSS Reference
+- CSS-Tricks.com
+- Codepen.io - amaliyot uchun

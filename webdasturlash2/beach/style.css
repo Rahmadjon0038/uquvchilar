@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    background: url('./beach.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    padding: 0 150px;
+    color: white;
+    background-color: rgb(1, 0, 25);
+}
+nav {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigate {
+    display: flex;
+    gap: 30px;
+}
+
+.navigate a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.serarch {
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.serarch input {
+    padding: 10px;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+.serarch ion-icon {
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.container {
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px;
+    min-height: 500px;
+    display: flex;
+    gap: 20px;
+    background: rgba(1, 0, 25, 0.5);
+}
+.card1,
+.card2 {
+    padding: 10px;
+    padding-top: 50px;
+}
+
+.card1 {
+    width: 60%;
+}
+.card2 {
+    width: 40%;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+}
+.card1 h2 {
+    font-size: 36px;
+    margin-bottom: 100px;
+}
+.card1 h1 {
+    font-size: 48px;
+}
+.card1 h3 {
+    font-size: 36px;
+}
+.card1 p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+.icons {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+.icons span {
+    font-size: 24px;
+}
+form {
+    padding: 0 20px;
+}
+form h1 {
+    text-align: center;
+    font-size: 40px;
+}
+form .myinput {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 16px;
+    color: white;
+    border-bottom: 2px solid white;
+}
+
+::placeholder {
+    color: white;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+form button {
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+    background-color: rgb(217, 40, 58);
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+form p {
+    text-align: center;
+    margin-top: 30px;
+}

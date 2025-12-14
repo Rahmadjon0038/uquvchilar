@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&family=Dancing+Script:wght@400..700&display=swap');
+
+/* ustuvorlik 
+    1 orinda id
+    2 orinda class
+    3 orinda tag
+    */
+
+/* #idtitle {
+    color: green;
+}
+
+.title {
+    color: coral;
+    text-align: left;
+}
+
+h1 {
+    color: blue;
+}
+
+#text {
+    color: blue;
+}
+
+p {
+    color: red;
+}
+
+.btn {
+    color: red;
+    background-color: orange;
+} */
+
+
+.text{
+    color: rgb(12, 146, 235);
+
+    /* matn olchami */
+    font-size: 20px;
+
+    /* matnt joylashuvi */
+    text-align: justify;
+    /* justify  matnni ikki tarafdan teksilaydi */
+
+    font-family: "Dancing Script", cursive;
+    
+
+}
+
+.font{
+      font-family: "Bitcount Prop Single Ink", system-ui;
+}
+

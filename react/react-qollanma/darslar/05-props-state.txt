@@ -1,0 +1,30 @@
+Dars 5 — Props va State
+
+Maqsadlar:
+- Props va state farqini tushunish
+- State bilan holatni boshqarish (useState)
+- Parent va child o'rtasida callback orqali state boshqarish
+
+Props:
+- Read-only: komponent ichida o'zgarmaydi
+- Parentdan childga uzatiladi
+
+State (useState):
+- useState hooki bilan funksional komponentda holat saqlanadi
+- setState funksiyasi orqali holat yangilanadi
+
+Misol:
+  import { useState } from 'react';
+  function Counter() {
+    const [count, setCount] = useState(0);
+    return (
+      <div>
+        <p>Count: {count}</p>
+        <button onClick={() => setCount(count + 1)}>+</button>
+      </div>
+    );
+  }
+
+Mashq:
+1) Counter komponetini yozing: + va - tugmalari bilan.
+2) Parentdagi state ni childga uzatib, child orqali uni o'zgartirish uchun callback yozing.

@@ -1,0 +1,19 @@
+Dars 11 — Amaliy loyiha (mini-portfolio yoki todo app)
+
+Maqsadlar:
+- O'quvchilar React bilan butun bir kichik loyiha yaratishlari
+- Komponentlarni tashkil etish, API chaqiruvlar, routing va formalarni qo'llash
+
+Loyiha: Todo App (tavsiyalar)
+- Vazifalar ro'yxati (CRUD): ko'rish, qo'shish, tahrirlash, o'chirish
+- Simple localStorage yoki fake REST API (json-server) ishlatish
+- Routing: /, /tasks/:id
+- Styling: oddiy CSS yoki Tailwind CSS
+
+Tasks (bosqichma-bosqich):
+1) Ma'lumot modelini aniqlash (id, title, done, createdAt)
+2) UI skeletini yaratish (Header, TaskList, TaskItem, TaskForm)
+3) State va API integratsiyasini qo'shish
+4) Test yozish va deploy qilish
+
+Yakuni: Har bir o'quvchi loyiha linkini o'qituvchiga yuboradi va 5 daqiqa ichida demo qiladi.

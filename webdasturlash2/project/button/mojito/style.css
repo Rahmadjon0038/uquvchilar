@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 20px 40px;
+    height: 100vh;
+    background-color: #000000;
+    background-image: url("https://www.transparenttextures.com/patterns/green-dust-and-scratches.png");
+    position: relative;
+    overflow: hidden;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+}
+
+nav .logos {
+    display: flex;
+    align-items: center;
+}
+
+nav .logo {
+    width: 44px;
+}
+
+nav .navigate {
+    display: flex;
+    gap: 50px;
+}
+
+nav .navigate a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+/* -------------------------------------------------- */
+.title {
+    font-size: 164px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 30px;
+    background: linear-gradient(#FFFFFF, #504f4f);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cooktel {
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+
+    transform: translate(-50%, -10%) scale(1.2);
+
+}
+
+.desc {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+}
+
+.desc div {
+    width: 300px;
+    font-size: 18px;
+    font-family: sans-serif;
+    line-height: 28px;
+}
+
+.desc div h2 {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 40px;
+    font-size: 36px;
+    color: #E7D393;
+
+}
+.left-leaf{
+    position: absolute;
+    width: 300px;
+    transform: rotate(40deg)  translateY(-140px);
+    left: -230px;
+}
+.right-leaf{
+    position: absolute;
+    width: 300px;
+    right: -240px;
+    transform: rotate(-30deg)  translateY(-240px);
+}

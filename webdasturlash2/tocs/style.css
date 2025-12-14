@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+nav{
+    background-color: rgb(73, 187, 189);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+nav h1{
+    color: white;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+}
+nav h1 div{
+    border: 3px solid aqua;
+    width: 50px;
+    height: 50px;
+    border-radius: 4px;
+    transform:  translateX(30px) rotate(45deg);
+
+}
+.navigate{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.navigate button{
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: none;
+}
+.navigate a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.header{
+    padding: 20px 40px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background-color: rgb(73, 187, 189);
+
+}
+.card{
+    width: 100%;
+    padding: 20px;
+    position: relative;
+}
+.title{
+    color: white;
+    font-size: 44px;
+}
+.title span{
+    color: #F48C06;
+}
+.card .desc{
+    color: white;
+    margin: 20px 0px;
+    font-size: 18px;
+    line-height:28px ;
+}
+.card .media{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.card .btn{
+     padding: 16px 30px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-color: rgb(127, 207, 209);
+    font-size: 16px;
+    font-weight: bold;
+}
+.card .video{
+    border-radius: 100%;
+    border: none;
+    color: rgb(35, 189, 238);
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card img{
+    width: 60%;
+    margin: 0 auto;
+    display: block;
+}
+
+.card .student{
+    background-color: rgb(219, 241, 242);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 250px;
+    position: absolute;
+    top: 90px;
+    left: 0;
+}
+
+.student .icon{
+    background-color: rgb(35, 189, 238);
+    font-size: 30px;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+}
+.statis-icon{
+    background-color: rgb(243, 98, 124);
+    font-size: 30px;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}

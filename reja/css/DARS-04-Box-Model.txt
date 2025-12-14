@@ -1,0 +1,677 @@
+===============================================
+        4-DARS: BOX MODEL VA O'LCHAMLAR
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS Box Model kontseptsiyasini tushuntirish
+- Width, height, padding, margin, border xususiyatlarini o'rgatish
+- Box-sizing va overflow bilan ishlashni ko'rsatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Typography takrori
+   - Rang sistemalari
+
+2. BOX MODEL NAZARIYASI (20 daqiqa)
+   - Box Model tushunchasi
+   - Content, padding, border, margin
+
+3. O'LCHAMLAR VA XUSUSIYATLAR (40 daqiqa)
+   - Width va height
+   - Padding va margin
+   - Border properties
+   - Box-sizing
+
+4. OVERFLOW VA VISIBILITY (15 daqiqa)
+   - Overflow properties
+   - Visibility va display
+
+5. AMALIY MASHQ (5 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+CSS BOX MODEL:
+=============
+
+BOX MODEL TUSHUNCHASI:
+---------------------
+Har bir HTML elementi to'rtburchak quti (box) sifatida qaraladi.
+Bu quti 4 ta qismdan iborat:
+
+1. CONTENT - Mazmun (matn, rasm va h.k.)
+2. PADDING - Ichki masofa (content va border o'rtasida)
+3. BORDER - Chegara chizig'i
+4. MARGIN - Tashqi masofa (boshqa elementlar bilan orasidagi)
+
+BOX MODEL DIAGRAMMASI:
+┌─────────────────── MARGIN ───────────────────┐
+│ ┌─────────────── BORDER ─────────────────┐   │
+│ │ ┌─────────── PADDING ───────────────┐ │   │
+│ │ │                                   │ │   │
+│ │ │          CONTENT                  │ │   │  
+│ │ │                                   │ │   │
+│ │ └───────────────────────────────────┘ │   │
+│ └───────────────────────────────────────┘   │
+└─────────────────────────────────────────────┘
+
+ELEMENT O'LCHAMLARI:
+===================
+
+1. WIDTH VA HEIGHT:
+------------------
+
+ASOSIY QIYMATLAR:
+width: 300px;        /* Absolut o'lcham */
+width: 50%;          /* Ota-elementning 50%i */
+width: auto;         /* Brauzer hisoblaydi (default) */
+width: max-content;  /* Mazmunning to'liq kengligi */
+width: min-content;  /* Mazmunning minimal kengligi */
+width: fit-content;  /* Mazmuniga mos keladi */
+
+height: 200px;       /* Absolut balandlik */
+height: 100vh;       /* Viewport balandligining 100%i */
+height: auto;        /* Mazmuniga qarab (default) */
+
+MIN/MAX O'LCHAMLAR:
+min-width: 200px;    /* Minimal kenglik */
+max-width: 800px;    /* Maksimal kenglik */
+min-height: 100px;   /* Minimal balandlik */
+max-height: 500px;   /* Maksimal balandlik */
+
+2. PADDING (Ichki masofa):
+-------------------------
+
+BARCHA TOMONLAR:
+padding: 20px;       /* Barcha tomonlarga 20px */
+
+VERTIKAL VA GORIZONTAL:
+padding: 10px 20px;  /* Yuqori/Quyi: 10px, Chap/O'ng: 20px */
+
+UChTA QIYMAT:
+padding: 10px 20px 15px; /* Yuqori: 10px, Chap/O'ng: 20px, Quyi: 15px */
+
+TO'RTTA QIYMAT:
+padding: 10px 20px 15px 25px; /* Yuqori, O'ng, Quyi, Chap */
+
+ALOHIDA TOMONLAR:
+padding-top: 10px;
+padding-right: 20px;
+padding-bottom: 15px;
+padding-left: 25px;
+
+3. MARGIN (Tashqi masofa):
+-------------------------
+
+XUDDI PADDING KABI:
+margin: 20px;                    /* Barcha tomonlar */
+margin: 10px 20px;              /* Vertikal, Gorizontal */
+margin: 10px 20px 15px 25px;    /* Yuqori, O'ng, Quyi, Chap */
+
+ALOHIDA TOMONLAR:
+margin-top: 10px;
+margin-right: 20px;
+margin-bottom: 15px;
+margin-left: 25px;
+
+MAXSUS QIYMATLAR:
+margin: 0 auto;      /* Markazga joylash (gorizontal) */
+margin: auto;        /* Barcha tomonlarga auto */
+
+MARGIN COLLAPSE:
+Vertikal margin lar birlashtirilib ketishi mumkin:
+.element1 { margin-bottom: 20px; }
+.element2 { margin-top: 30px; }
+/* Oralardagi masofa 50px emas, 30px bo'ladi */
+
+4. BORDER (Chegara):
+-------------------
+
+BORDER SHORTHAND:
+border: 2px solid #333;     /* Qalinlik Turi Rang */
+border: 1px dashed red;
+border: 3px dotted blue;
+
+BORDER COMPONENTS:
+border-width: 2px;          /* Qalinlik */
+border-style: solid;        /* Turi */
+border-color: #333;         /* Rang */
+
+BORDER STYLES:
+border-style: none;         /* Chegara yo'q */
+border-style: solid;        /* To'liq chiziq */
+border-style: dashed;       /* Uziluvchi chiziq */
+border-style: dotted;       /* Nuqtali chiziq */
+border-style: double;       /* Juft chiziq */
+border-style: groove;       /* Chuqur */
+border-style: ridge;        /* Baland */
+border-style: inset;        /* Ichga bosilgan */
+border-style: outset;       /* Tashqariga chiqqan */
+
+ALOHIDA TOMONLAR:
+border-top: 2px solid red;
+border-right: 1px dashed blue;
+border-bottom: 3px dotted green;
+border-left: 2px solid orange;
+
+BORDER RADIUS (Yumaloq burchaklar):
+border-radius: 10px;        /* Barcha burchaklar */
+border-radius: 10px 20px;   /* Yuqori-chap/Quyi-o'ng, Yuqori-o'ng/Quyi-chap */
+border-radius: 10px 20px 15px 25px; /* Har bir burchak alohida */
+
+border-top-left-radius: 10px;
+border-top-right-radius: 20px;
+border-bottom-right-radius: 15px;
+border-bottom-left-radius: 25px;
+
+DOIRA YASASH:
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+5. BOX-SIZING:
+-------------
+
+CONTENT-BOX (Default):
+box-sizing: content-box;
+/* width/height faqat content o'lchamini belgilaydi */
+/* Umumiy o'lcham = width + padding + border */
+
+BORDER-BOX:
+box-sizing: border-box;
+/* width/height padding va border bilan birga hisoblanadi */
+/* Umumiy o'lcham = width */
+
+UNIVERSAL BOX-SIZING:
+* {
+    box-sizing: border-box;
+}
+/* Barcha elementlar uchun border-box */
+
+MISOL:
+.box1 {
+    box-sizing: content-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid #333;
+    /* Umumiy kenglik: 200 + 20*2 + 5*2 = 250px */
+}
+
+.box2 {
+    box-sizing: border-box;
+    width: 200px;
+    padding: 20px;
+    border: 5px solid #333;
+    /* Umumiy kenglik: 200px */
+    /* Content kenglik: 200 - 20*2 - 5*2 = 150px */
+}
+
+OVERFLOW:
+========
+
+OVERFLOW PROPERTIES:
+overflow: visible;   /* Default - tashqariga chiqadi */
+overflow: hidden;    /* Berkitiladi */
+overflow: scroll;    /* Scroll bar ko'rsatiladi */
+overflow: auto;      /* Kerak bo'lsa scroll bar */
+
+ALOHIDA YO'NALISHLAR:
+overflow-x: hidden;  /* Gorizontal overflow */
+overflow-y: scroll;  /* Vertikal overflow */
+
+TEXT OVERFLOW:
+text-overflow: clip;     /* Kesib tashlash */
+text-overflow: ellipsis; /* ... qo'yish */
+
+/* Ellipsis uchun to'liq kod: */
+.truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 200px;
+}
+
+VISIBILITY VA DISPLAY:
+=====================
+
+VISIBILITY:
+visibility: visible; /* Ko'rinadi (default) */
+visibility: hidden;  /* Ko'rinmaydi, lekin joy egallaydi */
+visibility: collapse; /* Table elements uchun */
+
+DISPLAY:
+display: block;      /* Blok element */
+display: inline;     /* Inline element */
+display: inline-block; /* Inline + block xususiyatlari */
+display: none;       /* Butunlay yashiradi, joy egallamaydi */
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Box Model namoyishi
+---------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Box Model Demo</title>
+    <link rel="stylesheet" href="boxmodel.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Box Model</h1>
+        
+        <div class="demo-section">
+            <h2>Content-box vs Border-box</h2>
+            
+            <div class="box-comparison">
+                <div class="box content-box">
+                    <h3>Content Box</h3>
+                    <p>Width: 200px</p>
+                    <p>Padding: 20px</p>
+                    <p>Border: 5px</p>
+                    <p><strong>Umumiy: 250px</strong></p>
+                </div>
+                
+                <div class="box border-box">
+                    <h3>Border Box</h3>
+                    <p>Width: 200px</p>
+                    <p>Padding: 20px</p>
+                    <p>Border: 5px</p>
+                    <p><strong>Umumiy: 200px</strong></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Padding va Margin</h2>
+            
+            <div class="spacing-demo">
+                <div class="item">Margin: 20px</div>
+                <div class="item">Margin: 10px 30px</div>
+                <div class="item">Padding: 15px 25px</div>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Border Styles</h2>
+            
+            <div class="border-demo">
+                <div class="border-solid">Solid</div>
+                <div class="border-dashed">Dashed</div>
+                <div class="border-dotted">Dotted</div>
+                <div class="border-double">Double</div>
+                <div class="border-radius">Rounded</div>
+                <div class="border-circle">Circle</div>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Overflow misollari</h2>
+            
+            <div class="overflow-demo">
+                <div class="overflow-visible">
+                    <h4>Overflow: Visible</h4>
+                    <p>Bu matn container dan tashqariga chiqib ketadi va ko'rinadi.</p>
+                </div>
+                
+                <div class="overflow-hidden">
+                    <h4>Overflow: Hidden</h4>
+                    <p>Bu matn container dan tashqariga chiqadi, lekin berkitiladi.</p>
+                </div>
+                
+                <div class="overflow-scroll">
+                    <h4>Overflow: Scroll</h4>
+                    <p>Bu matn container dan tashqariga chiqsa scroll bar ko'rsatiladi. Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                
+                <div class="text-ellipsis">
+                    <h4>Text Ellipsis</h4>
+                    <p>Bu juda uzun matn ellipsis bilan kesib tashlanadi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+CSS (boxmodel.css):
+/* Reset va universal styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #3498db;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+.demo-section {
+    background: white;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Box comparison */
+.box-comparison {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid #e74c3c;
+    background-color: #ecf0f1;
+    text-align: center;
+}
+
+.content-box {
+    box-sizing: content-box;
+    background-color: #ffebee;
+}
+
+.border-box {
+    box-sizing: border-box;
+    background-color: #e8f5e8;
+}
+
+.box h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.box p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Spacing demo */
+.spacing-demo {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.item {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.item:nth-child(1) {
+    margin: 20px;
+    background-color: #e74c3c;
+}
+
+.item:nth-child(2) {
+    margin: 10px 30px;
+    background-color: #2ecc71;
+}
+
+.item:nth-child(3) {
+    padding: 15px 25px;
+    background-color: #f39c12;
+}
+
+/* Border styles */
+.border-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    text-align: center;
+}
+
+.border-demo > div {
+    padding: 20px;
+    background-color: #ecf0f1;
+    font-weight: bold;
+}
+
+.border-solid {
+    border: 3px solid #3498db;
+}
+
+.border-dashed {
+    border: 3px dashed #e74c3c;
+}
+
+.border-dotted {
+    border: 3px dotted #2ecc71;
+}
+
+.border-double {
+    border: 5px double #f39c12;
+}
+
+.border-radius {
+    border: 3px solid #9b59b6;
+    border-radius: 15px;
+}
+
+.border-circle {
+    border: 3px solid #1abc9c;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Overflow demo */
+.overflow-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.overflow-demo > div {
+    height: 100px;
+    border: 2px solid #3498db;
+    background-color: #ecf0f1;
+    padding: 10px;
+}
+
+.overflow-demo h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.overflow-visible {
+    overflow: visible;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.overflow-scroll {
+    overflow: scroll;
+}
+
+.text-ellipsis {
+    overflow: hidden;
+}
+
+.text-ellipsis p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .box-comparison {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .border-demo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .overflow-demo {
+        grid-template-columns: 1fr;
+    }
+}
+
+MASHQ 2: Card component yaratish
+-------------------------------
+HTML:
+<div class="card-container">
+    <div class="card">
+        <div class="card-header">
+            <h3>Product Card</h3>
+        </div>
+        <div class="card-body">
+            <p>Bu mahsulot haqida qisqacha ma'lumot.</p>
+            <div class="price">$29.99</div>
+        </div>
+        <div class="card-footer">
+            <button class="btn">Sotib olish</button>
+        </div>
+    </div>
+</div>
+
+CSS:
+.card {
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    background: white;
+}
+
+.card-header {
+    background: #3498db;
+    color: white;
+    padding: 1rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-footer {
+    background: #f8f9fa;
+    padding: 1rem;
+    text-align: center;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e74c3c;
+    margin: 1rem 0;
+}
+
+.btn {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+UYGA VAZIFA:
+===========
+"Dashboard layout" yarating:
+
+TALABLAR:
+1. HTML struktura:
+   - Header (navigation)
+   - Sidebar (menu)
+   - Main content (cards)
+   - Footer
+
+2. CSS Box Model dan foydalaning:
+   - Har element uchun to'g'ri padding/margin
+   - Border va border-radius
+   - Box-sizing: border-box
+   - Overflow control
+
+3. Component lar yarating:
+   - Header: height 60px, padding, border-bottom
+   - Sidebar: width 250px, padding, border-right
+   - Cards: width 300px, padding, margin, border-radius
+   - Button: padding, border-radius, hover effects
+
+4. Responsive qiling:
+   - Mobile da sidebar yashiring
+   - Card lar stack bo'lsin
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Box-sizing ni unutish
+2. Margin collapse ni hisobga olmaslik
+3. Overflow ni boshqarmaslik
+4. Border-radius bilan overflow
+5. Height/width percentage bilan muammolar
+
+FOYDALI MASLAHATLAR:
+===================
+1. * { box-sizing: border-box; } qo'ying
+2. Margin 0 auto dan markazlash uchun foydalaning
+3. Max-width responsive design uchun yaxshi
+4. Padding ichida content uchun, margin tashqarida space uchun
+5. Border-radius overflow bilan birga ishlatng
+
+NAZORAT SAVOLLARI:
+=================
+1. Box Model ning 4 ta qismi nima?
+2. Content-box va border-box ning farqi?
+3. Margin collapse qachon sodir bo'ladi?
+4. Overflow: hidden nima uchun ishlatiladi?
+5. Border-radius 50% nima beradi?
+
+KEYINGI DARS:
+=============
+Positioning va Layout asoslari - static, relative, absolute, fixed, sticky
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- Box Model Visualizer: guyroutledge.github.io/box-model
+- CSS Box Model game
+- Can I Use: box-sizing support

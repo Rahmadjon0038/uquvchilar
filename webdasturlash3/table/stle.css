@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+table {
+    width: 1000px;
+    margin: 50px auto;
+    border-collapse: collapse;
+}
+.header{
+    background-color: rgb(69, 206, 117);
+    color: white;
+}
+table th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+.flex-card {
+    display: flex;
+    gap: 10px;
+    align-items: start;
+}
+
+.flex-card p {
+    display: flex;
+    align-items: center;
+    color: rgb(47, 239, 4);
+}
+
+.flex-card .icon {
+    color: rgb(47, 239, 4);
+    font-size: 20px;
+}
+.flex-card .icon .trash{
+    color: #333;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+}
+table .imgTd{
+    align-items: center;
+}
+table .imgTd img{
+    border-radius: 50%;
+}
+
+tr:nth-child(even){
+    background-color: #e3dbdb;
+}

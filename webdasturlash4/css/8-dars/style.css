@@ -1,0 +1,49 @@
+body{
+    background-color: #000000;
+}
+
+.ism{
+    padding: 20px 20px;
+    width: 50%;
+    margin: 30px auto;
+    display: block;
+
+    font-size: 18px;
+    background-color: #030014;
+    color: white;
+
+    outline: none;
+    border: 2px solid gray;
+    border-radius: 4px;
+}
+
+/* focus  faqat button va inputlarda boladi */
+
+.ism:focus{
+    border: 2px solid rgb(4, 219, 4);
+    box-shadow:  0 0 10px rgb(4, 219, 4);
+}
+
+
+.box{
+    width: 300px;
+    height: 200px;
+    background-color: orange;
+
+    /* transition:  bu animatsiyali qilish uchun; */
+    transition: 1s;
+}
+
+
+/* hover bu elemetni ustiga mishka borganda ishlaydi */
+
+.box:hover{
+    background-color: blue;
+    border-radius: 20px;
+    margin-left: 100px;
+}
+
+
+::placeholder{
+    color: green;
+}

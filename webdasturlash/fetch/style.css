@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    padding: 20px;
+    background-color: rgb(27, 26, 26);
+    color: white;
+}
+
+#users {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px,1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.box {
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0 0 10px black;
+    font-size: 18px;
+    transition: 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box:hover {
+    transform: translateY(4px);
+}
+
+#form {
+    display: flex;
+    gap: 30px;
+    box-shadow: 0 0 10px black;
+    padding: 20px;
+    border-radius: 10px;
+
+
+}
+
+#form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: rgb(27, 26, 26);
+
+    color: white;
+    border: 1px solid rgb(80, 80, 80);
+}
+
+#form button {
+    padding: 10px 30px;
+    border-radius: 4px;
+    background-color: rgb(27, 26, 26);
+    color: white;
+    border: 1px solid rgb(138, 134, 134);
+}
+
+.updatetitle{
+    margin-top: 20px;
+}
+.update{
+    margin-top: 30px;
+}
+
+#updatebtn{
+    margin-top: 20px;
+    display: none;
+}
+
+.serach{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.serach input{
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    width: 400px;
+}
+.serach button{
+    padding: 10px 30px;
+    border: 1px solid white;
+    color: white;
+    background-color: transparent;
+    border-radius: 10px;
+}
+.serach button:active{
+    transform: scale(0.90);
+}

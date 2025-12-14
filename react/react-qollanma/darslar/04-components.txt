@@ -1,0 +1,28 @@
+Dars 4 — Komponentlar (funksional va sinfli)
+
+Maqsadlar:
+- Funksional va sinf komponentlar farqlarini ko'rish
+- Props bilan ishlash
+- Komponentni kichik bo'laklarga bo'lish
+
+Funksional komponent misol:
+  function Greeting(props) {
+    return <h2>Salom, {props.name}</h2>;
+  }
+
+Sinf komponent (hozir kamroq ishlatiladi):
+  class Greeting extends React.Component {
+    render() {
+      return <h2>Salom, {this.props.name}</h2>;
+    }
+  }
+
+Komponent dizayni:
+- Har bir komponent bitta vazifani bajarishi kerak (single responsibility)
+- Parent-child munosabatlar orqali ma'lumot oqimi yuqoridan pastga (unidirectional)
+
+Mashqlar:
+1) ProfileCard komponentini yozing: rasm, ism, qisqacha tavsif — ma'lumotlar parent orqali props bilan berilsin.
+2) SmallButton komponentini yozing va uni turli joylarda qayta ishlating.
+
+Eslatma: Hozirgi zamonaviy React da funksional komponentlar + Hooks afzaldir.

@@ -1,0 +1,215 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* .container {
+    display: flex;
+    gap: 20px;
+    border: 2px solid red;
+    padding: 10px;
+    height: 100vh;
+    margin: 10px; */
+
+/* align-items: start; */
+/* align-items: center; */
+/* align-items: end; */
+
+/* justify-content: space-evenly; */
+
+/* align-items: start; */
+/* justify-content: end; = > elemetni x oqi boyicha oxiriga oladi */
+/* justify-content: end; */
+
+/* align-items: end;  => bu elementni y  o'qi boyicha pastga joylashtiradi */
+/* align-items: end; */
+/* }
+
+.card {
+    padding: 20px;
+    background-color: orange;
+    color: white; */
+
+
+/* flex: 1; */
+/* } */
+
+
+/* .card2 {
+    background-color: blue;
+    height: 100px;
+}
+
+.card3 {
+    background-color: rgb(0, 255, 51);
+    height: 200px;
+}
+
+.card4 {
+    background-color: rgb(26, 167, 255);
+    height: 300px;
+} */
+
+body {
+    background-color: rgb(13, 20, 27);
+}
+
+nav {
+    background-color: #222933;
+    padding: 0 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title {
+    color: white;
+    font-size: 36px;
+}
+
+.navigate {
+    display: flex;
+    text-transform: uppercase;
+}
+
+.navigate a {
+    color: rgb(154, 161, 160);
+    text-decoration: none;
+    padding: 40px 20px;
+
+    transition: 1s;
+}
+
+.navigate a:nth-child(1):hover {
+    background-color: #7A4322;
+    color: white;
+}
+
+.navigate a:nth-child(2):hover {
+    background-color: #266B4C;
+    color: white;
+}
+
+.navigate a:nth-child(3):hover {
+    background-color: #155F7A;
+    color: white;
+}
+
+.navigate a:nth-child(4):hover {
+    background-color: #792338;
+    color: white;
+}
+
+.navigate a:nth-child(5):hover {
+    background-color: #7A663B;
+    color: white;
+}
+
+.navigate a:nth-child(6):hover {
+    background-color: #523D68;
+    color: white;
+}
+
+.navigate a:nth-child(7):hover {
+    background-color: #7A4322;
+    color: white;
+}
+
+
+.shorts{
+    padding: 10px 150px;
+    background-color: #161D25;
+}
+.shorts img{
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.short{
+    display: flex;
+    overflow: auto;
+    gap: 8px;
+}
+
+::-webkit-scrollbar{
+    height: 0px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.auth{
+    color: white;
+    padding: 20px 150px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px;
+}
+
+.auth button{
+    background-color: #222933;
+    color: #A5BBDC;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    border: 0.1px solid #424a57;
+    margin-right: 4px;
+    transition: 0.5s;
+    cursor:pointer;
+
+    display: flex;
+    align-items: center;
+}
+
+.auth button:hover{
+    background-color: #304156;
+}
+.item{
+    display: flex;
+    gap: 6px;
+}
+.item2 button{
+    font-size: 20px;
+}
+
+
+
+.container{
+    padding: 50px 150px;
+    border: 1px solid white;
+    display: flex;
+    gap: 20px;
+}
+.left{
+    border: 1px solid white;
+    flex: 1;
+    color: white;
+
+}
+.right{
+    border: 1px solid white;
+    width: 30%;
+    color: white;
+}

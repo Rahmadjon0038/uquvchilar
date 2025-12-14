@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: white;
+    box-shadow: 0 0 5px silver;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+}
+
+nav h1 {
+    color: #3F6343;
+    font-size: 30px;
+}
+
+.navigate {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.navigate a {
+    text-decoration: none;
+    color: #3F6343;
+    font-weight: bold;
+}
+
+.navigate button {
+    padding: 14px 40px;
+    border-radius: 4px;
+    border: none;
+    background-color: #53d043;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* ---------------------- HEADER --------------------- */
+
+/* 1024px desktoblar uchun */
+/* 768px planshetlar uchun */
+/* 600px lefonlar  uchun */
+/* 460px kichik telefonlar  uchun */
+
+@media(min-width:1024px) {
+    .menu{
+        display: none;
+    }
+}
+@media(max-width:1024px) {
+    .navigate{
+        display: none;
+    }
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background: url('./images/trak.png');
+    background-position: center;
+    background-size: cover;
+    background-attachment:fixed;
+    transition: opacity 0.5s ease;
+}
+.header-info {
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+}
+
+.header-title {
+    font-size: 80px;
+}
+.header-desc {
+    margin: 20px 0;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.header-button {
+    padding: 20px 60px;
+    border-radius: 4px;
+    border: 1px solid white;
+    background-color: transparent;
+    font-size: 16px;
+    color: white;
+    margin-top: 20px;
+}
+@media(max-width:1024px) {
+    .header-title{
+        font-size: 50px;
+    }
+    .header-desc {
+        font-size: 16px;
+    }
+}
+@media(max-width:768px) {
+     .header-title{
+        font-size: 40px;
+    }
+   
+    .header-button{
+        padding: 10px 30px;
+    }
+}

@@ -1,0 +1,47 @@
+.container{
+    border: 6px solid blue;
+    padding: 10px;
+    display: flex;
+    gap:10px;
+
+    height: 100vh;
+    /* justify-content: center; ortaga joylashadi  */
+    /* justify-content: end; */
+    /* justify-content: space-around; */
+    justify-content: space-evenly;
+    justify-content: center;
+
+    /* vertical joylashuv */
+    /* align-items: center;
+    align-items: end; */
+    flex-wrap: wrap;
+
+}
+.card{
+    background-color: orange;
+    padding: 20px;
+    width: 200px;
+    height: 200px;
+}
+
+.container2{
+    height: 500px;
+    border: 6px solid green;
+    display: flex;
+   /* justify-content: end; */
+   align-items: center;
+   justify-content: center;
+
+}
+
+.card2{
+    margin-right: 20px;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

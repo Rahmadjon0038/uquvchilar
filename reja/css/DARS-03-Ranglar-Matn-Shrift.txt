@@ -1,0 +1,625 @@
+===============================================
+        3-DARS: RANGLAR, MATN VA SHRIFTLAR
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS rang sistemalarini o'rgatish
+- Typography va shrift xususiyatlarini o'zlashtirish
+- Matn bilan ishlash usullarini ko'rsatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Selektorlar takrori
+   - Specificity misollari
+
+2. RANGLAR (25 daqiqa)
+   - Rang qiymatlari turlari
+   - Shaffoflik va gradient
+   - Rang sxemalari
+
+3. SHRIFTLAR (35 daqiqa)
+   - Font properties
+   - Web fonts
+   - Typography best practices
+
+4. MATN XUSUSIYATLARI (15 daqiqa)
+   - Text properties
+   - Text effects
+
+5. AMALIY MASHQ (5 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+CSS RANGLAR:
+===========
+
+1. RANG QIYMATLARI TURLARI:
+--------------------------
+
+NAMED COLORS:
+color: red;
+color: blue;
+color: green;
+color: white;
+color: black;
+color: transparent;
+
+/* CSS3 da 147 ta named color mavjud */
+
+HEX VALUES:
+color: #ff0000;    /* Qizil */
+color: #00ff00;    /* Yashil */
+color: #0000ff;    /* Ko'k */
+color: #ffffff;    /* Oq */
+color: #000000;    /* Qora */
+color: #333;       /* Qisqa yozuv #333333 */
+
+RGB VALUES:
+color: rgb(255, 0, 0);      /* Qizil */
+color: rgb(0, 255, 0);      /* Yashil */
+color: rgb(0, 0, 255);      /* Ko'k */
+color: rgb(255, 255, 255);  /* Oq */
+color: rgb(51, 51, 51);     /* To'q kulrang */
+
+RGBA VALUES (Alpha - Shaffoflik):
+color: rgba(255, 0, 0, 1);    /* To'liq ko'rinadigan qizil */
+color: rgba(255, 0, 0, 0.5);  /* Yarim shaffof qizil */
+color: rgba(255, 0, 0, 0);    /* Butunlay shaffof */
+background-color: rgba(0, 0, 0, 0.8); /* Qoramtir overlay */
+
+HSL VALUES (Hue, Saturation, Lightness):
+color: hsl(0, 100%, 50%);     /* Qizil */
+color: hsl(120, 100%, 50%);   /* Yashil */
+color: hsl(240, 100%, 50%);   /* Ko'k */
+color: hsl(0, 0%, 50%);       /* Kulrang */
+
+HSLA VALUES:
+color: hsla(0, 100%, 50%, 0.5);   /* Yarim shaffof qizil */
+
+2. GRADIENT RANGLAR:
+-------------------
+
+LINEAR GRADIENT:
+background: linear-gradient(to right, red, blue);
+background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+background: linear-gradient(to bottom, #667eea 0%, #764ba2 100%);
+
+RADIAL GRADIENT:
+background: radial-gradient(circle, red, blue);
+background: radial-gradient(ellipse at center, #ff6b6b, #4ecdc4);
+
+CONIC GRADIENT (CSS3):
+background: conic-gradient(red, orange, yellow, green, blue, indigo, violet, red);
+
+3. RANG SXEMALARI:
+-----------------
+
+MONOCHROMATIC (Bir rangning turli soyalari):
+- Asosiy: #3498db
+- Yorug': #85c1e9
+- To'q: #2471a3
+
+ANALOGOUS (Qo'shni ranglar):
+- Ko'k: #3498db
+- Ko'k-yashil: #1abc9c  
+- Yashil: #2ecc71
+
+COMPLEMENTARY (Qarama-qarshi ranglar):
+- Ko'k: #3498db
+- Apelsin: #e67e22
+
+TRIADIC (Uchburchak ranglar):
+- Qizil: #e74c3c
+- Yashil: #2ecc71
+- Ko'k: #3498db
+
+CSS SHRIFTLAR:
+=============
+
+1. FONT FAMILY:
+--------------
+
+GENERIC FAMILIES:
+font-family: serif;        /* Times, Georgia */
+font-family: sans-serif;   /* Arial, Helvetica */
+font-family: monospace;    /* Courier, Monaco */
+font-family: cursive;      /* Comic Sans MS */
+font-family: fantasy;      /* Impact, Papyrus */
+
+FONT STACK:
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-family: Georgia, "Times New Roman", Times, serif;
+font-family: "Courier New", Courier, monospace;
+
+2. FONT SIZE:
+------------
+
+ABSOLUTE UNITS:
+font-size: 16px;      /* Pixels - eng keng ishlatiladigan */
+font-size: 12pt;      /* Points - print uchun */
+font-size: 1in;       /* Inches */
+font-size: 2.54cm;    /* Centimeters */
+
+RELATIVE UNITS:
+font-size: 1em;       /* Ota-element o'lchamiga nisbatan */
+font-size: 1.2rem;    /* Root element o'lchamiga nisbatan */
+font-size: 100%;      /* Ota-element o'lchamining 100% i */
+font-size: larger;    /* Ota-elementdan kattaroq */
+font-size: smaller;   /* Ota-elementdan kichikroq */
+
+KEYWORDS:
+font-size: xx-small;  /* Juda kichik */
+font-size: x-small;   /* Kichik */
+font-size: small;     /* Kichik */
+font-size: medium;    /* O'rta (default) */
+font-size: large;     /* Katta */
+font-size: x-large;   /* Juda katta */
+font-size: xx-large;  /* Eng katta */
+
+3. FONT WEIGHT:
+--------------
+font-weight: normal;    /* 400 */
+font-weight: bold;      /* 700 */
+font-weight: bolder;    /* Ota-elementdan qalinroq */
+font-weight: lighter;   /* Ota-elementdan yupqaroq */
+font-weight: 100;       /* Thin */
+font-weight: 200;       /* Extra Light */
+font-weight: 300;       /* Light */
+font-weight: 400;       /* Normal */
+font-weight: 500;       /* Medium */
+font-weight: 600;       /* Semi Bold */
+font-weight: 700;       /* Bold */
+font-weight: 800;       /* Extra Bold */
+font-weight: 900;       /* Black */
+
+4. FONT STYLE:
+-------------
+font-style: normal;     /* Oddiy */
+font-style: italic;     /* Kursiv */
+font-style: oblique;    /* Egilgan */
+
+5. FONT VARIANT:
+---------------
+font-variant: normal;
+font-variant: small-caps;  /* KICHIK BOSH HARFLAR */
+
+6. LINE HEIGHT:
+--------------
+line-height: normal;    /* Default */
+line-height: 1.5;      /* Font size ning 1.5 baravari */
+line-height: 24px;     /* Absolute qiymat */
+line-height: 150%;     /* Font size ning 150% i */
+
+7. FONT SHORTHAND:
+-----------------
+font: [font-style] [font-variant] [font-weight] font-size/line-height font-family;
+
+MISOLLAR:
+font: italic small-caps bold 16px/1.5 Arial, sans-serif;
+font: 14px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;
+font: normal normal 400 16px/1.6 Georgia, serif;
+
+WEB FONTS:
+=========
+
+1. GOOGLE FONTS:
+---------------
+HTML da:
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+CSS da:
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+font-family: 'Roboto', sans-serif;
+
+2. @FONT-FACE:
+-------------
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('mycustomfont.woff2') format('woff2'),
+         url('mycustomfont.woff') format('woff'),
+         url('mycustomfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.custom-text {
+    font-family: 'MyCustomFont', Arial, sans-serif;
+}
+
+MATN XUSUSIYATLARI:
+==================
+
+1. TEXT PROPERTIES:
+------------------
+
+TEXT ALIGN:
+text-align: left;       /* Chapga */
+text-align: right;      /* O'ngga */
+text-align: center;     /* Markazga */
+text-align: justify;    /* Ikkala tarafga */
+
+TEXT DECORATION:
+text-decoration: none;           /* Dekoratsiya yo'q */
+text-decoration: underline;      /* Pastki chiziq */
+text-decoration: overline;       /* Ustki chiziq */
+text-decoration: line-through;   /* O'rtadan chiziq */
+text-decoration: underline overline; /* Bir nechta */
+
+TEXT DECORATION (CSS3):
+text-decoration-line: underline;
+text-decoration-color: red;
+text-decoration-style: wavy;
+text-decoration-thickness: 3px;
+
+TEXT TRANSFORM:
+text-transform: none;        /* O'zgarish yo'q */
+text-transform: uppercase;   /* BOSH HARFLAR */
+text-transform: lowercase;   /* kichik harflar */
+text-transform: capitalize;  /* Har So'z Bosh Harf */
+
+TEXT INDENT:
+text-indent: 50px;          /* Birinchi qator chetlanishi */
+text-indent: 2em;
+text-indent: 10%;
+
+LETTER SPACING:
+letter-spacing: normal;     /* Default */  
+letter-spacing: 2px;        /* Harflar orasidagi masofa */
+letter-spacing: -1px;       /* Harflarni yaqinlashtirish */
+letter-spacing: 0.1em;
+
+WORD SPACING:
+word-spacing: normal;       /* Default */
+word-spacing: 10px;         /* So'zlar orasidagi masofa */
+word-spacing: 0.5em;
+
+WHITE SPACE:
+white-space: normal;        /* Default */
+white-space: nowrap;        /* Qator uzilmaydi */
+white-space: pre;           /* Preformatted kabi */
+white-space: pre-wrap;      /* Pre + wrapping */
+white-space: pre-line;      /* Pre + line breaks */
+
+TEXT OVERFLOW:
+text-overflow: clip;        /* Kesib tashlash */
+text-overflow: ellipsis;    /* ... qo'yish */
+
+/* ellipsis ishlashi uchun: */
+.truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 200px;
+}
+
+2. TEXT SHADOW:
+--------------
+text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+text-shadow: 1px 1px 2px #000;
+text-shadow: 0 0 10px #00ff00;
+
+/* Bir nechta shadow */
+text-shadow: 2px 2px 4px #000, 0 0 10px #00ff00;
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Rang va shrift kombinatsiyasi
+-------------------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Typography Demo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="typography.css">
+</head>
+<body>
+    <header class="hero">
+        <h1 class="hero-title">Chiroyli Typography</h1>
+        <p class="hero-subtitle">Ranglar va shriftlar bilan o'ynash</p>
+    </header>
+    
+    <main class="container">
+        <section class="article">
+            <h2 class="section-title">Asosiy bo'lim</h2>
+            <p class="intro-text">Bu yerda biz turli xil shrift va rang kombinatsiyalarini sinab ko'ramiz.</p>
+            
+            <div class="color-palette">
+                <div class="color-box primary">#3498db</div>
+                <div class="color-box secondary">#2ecc71</div>
+                <div class="color-box accent">#e74c3c</div>
+                <div class="color-box neutral">#95a5a6</div>
+            </div>
+            
+            <h3 class="subsection-title">Typography misollar</h3>
+            <p class="body-text">Bu oddiy paragraf matni. <strong>Bu qalin matn</strong> va <em>bu kursiv matn</em>. 
+            <span class="highlight">Bu ajratilgan matn</span> va <a href="#" class="custom-link">bu maxsus havola</a>.</p>
+            
+            <blockquote class="quote">
+                "Dizayn bu shunchaki ko'rinish va his emas. Dizayn bu qanday ishlashi."
+                <cite>- Steve Jobs</cite>
+            </blockquote>
+            
+            <div class="text-effects">
+                <p class="shadow-text">Shadow effektli matn</p>
+                <p class="gradient-text">Gradient rangli matn</p>
+                <p class="outlined-text">Contur bilan matn</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
+CSS (typography.css):
+/* CSS Variables */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --accent-color: #e74c3c;
+    --neutral-color: #95a5a6;
+    --dark-color: #2c3e50;
+    --light-color: #ecf0f1;
+    
+    --font-primary: 'Roboto', sans-serif;
+    --font-secondary: 'Playfair Display', serif;
+}
+
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero-title {
+    font-family: var(--font-secondary);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    letter-spacing: -1px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Typography styles */
+.section-title {
+    font-family: var(--font-secondary);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+
+.subsection-title {
+    font-family: var(--font-secondary);
+    font-size: 1.8rem;
+    color: var(--secondary-color);
+    margin: 2rem 0 1rem;
+}
+
+.intro-text {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: var(--neutral-color);
+    margin-bottom: 2rem;
+    text-align: justify;
+}
+
+.body-text {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.highlight {
+    background-color: rgba(231, 76, 60, 0.2);
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+.custom-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.custom-link:hover {
+    border-bottom-color: var(--primary-color);
+}
+
+/* Color palette */
+.color-palette {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.color-box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.color-box.primary { background-color: var(--primary-color); }
+.color-box.secondary { background-color: var(--secondary-color); }
+.color-box.accent { background-color: var(--accent-color); }
+.color-box.neutral { background-color: var(--neutral-color); }
+
+/* Quote styles */
+.quote {
+    font-family: var(--font-secondary);
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--neutral-color);
+    border-left: 4px solid var(--accent-color);
+    padding: 1rem 2rem;
+    margin: 2rem 0;
+    background-color: rgba(255,255,255,0.5);
+}
+
+.quote cite {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-style: normal;
+    color: var(--dark-color);
+}
+
+/* Text effects */
+.text-effects {
+    margin: 3rem 0;
+}
+
+.shadow-text {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--dark-color);
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+    margin-bottom: 1rem;
+}
+
+.gradient-text {
+    font-size: 2rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+}
+
+.outlined-text {
+    font-size: 2rem;
+    font-weight: bold;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--primary-color);
+    text-stroke: 2px var(--primary-color);
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .color-box {
+        width: 80px;
+        height: 80px;
+        font-size: 0.8rem;
+    }
+}
+
+UYGA VAZIFA:
+===========
+"Mening blog sahifam" yarating:
+
+TALABLAR:
+1. HTML struktura:
+   - Header: blog nomi va navigation
+   - Main: 3 ta maqola (article)
+   - Sidebar: author info va categories  
+   - Footer: copyright
+
+2. CSS da qollang:
+   - 2 xil web font (Google Fonts)
+   - Kamida 5 xil rang (rang sxemasi)
+   - Typography hierarchy (h1-h6)
+   - Text shadows va effects
+   - Gradient backgrounds
+   - Responsive typography
+
+3. Rang sxemasi tanlang:
+   - Monochromatic yoki
+   - Complementary yoki
+   - Triadic
+
+4. Typography qoidalari:
+   - Readable font sizes
+   - Proper line height
+   - Good contrast
+   - Consistent spacing
+
+KENG TARQALGAN XATOLAR:
+======================
+1. O'qib bo'lmaydigan rang kombinatsiyalari
+2. Juda kichik yoki katta font sizes
+3. Line height ni to'g'ri sozlamaslik
+4. Web fonts yuklanmasa fallback font yo'q
+5. Mobile da text readable emas
+
+FOYDALI MASLAHATLAR:
+===================
+1. Contrast ratio kamida 4.5:1 bo'lsin
+2. Line height 1.4-1.8 oralig'ida
+3. Font pair lar uchun Google Fonts ga qarang
+4. Color tools ishlatng (Adobe Color, Coolors)
+5. Typography scale ishlatng (1.2x, 1.4x, 1.6x)
+
+NAZORAT SAVOLLARI:
+=================
+1. HSL va RGB ning farqi nimada?
+2. Em va rem o'rtasidagi farq nima?
+3. Web fonts qanday ulash mumkin?
+4. Text-shadow qanday ishlaydi?
+5. Font stack nima uchun kerak?
+
+KEYINGI DARS:
+=============
+Box Model va o'lchamlar - width, height, padding, margin, border
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- Google Fonts: fonts.google.com
+- Adobe Color: color.adobe.com
+- Contrast Checker: webaim.org/resources/contrastchecker
+- Type Scale: type-scale.com

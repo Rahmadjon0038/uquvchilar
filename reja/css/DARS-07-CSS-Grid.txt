@@ -1,0 +1,848 @@
+===============================================
+        7-DARS: CSS GRID LAYOUT
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS Grid layout tizimini o'rgatish
+- 2D layout yaratish usullarini ko'rsatish
+- Grid container va grid items bilan ishlash
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Flexbox takrori
+   - Layout challenges
+
+2. GRID KIRISH (20 daqiqa)
+   - Grid nima va afzalliklari
+   - Grid vs Flexbox
+   - Grid terminologiyasi
+
+3. GRID CONTAINER XUSUSIYATLARI (30 daqiqa)
+   - display: grid
+   - grid-template-columns/rows
+   - grid-gap
+   - grid-template-areas
+
+4. GRID ITEMS XUSUSIYATLARI (20 daqiqa)
+   - grid-column/row
+   - grid-area
+   - justify-self, align-self
+
+5. AMALIY MASHQ (10 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+CSS GRID NIMA?
+==============
+CSS Grid - 2D layout system bo'lib, rows va columns da ishlash imkonini beradi.
+Flexbox 1D (bir yo'nalishda), Grid esa 2D (ikki yo'nalishda) ishlaydi.
+
+GRID AFZALLIKLARI:
+==================
+- 2D layout (row + column)
+- Complex layouts oson
+- Responsive design uchun ideal
+- Visual design ga yaqin
+- Overlap mumkin
+- Source order independent
+
+GRID VS FLEXBOX:
+===============
+FLEXBOX:
+- 1D (bir yo'nalish)
+- Content-first approach
+- Navigation, centering
+- Component level layout
+
+GRID:
+- 2D (ikki yo'nalish)  
+- Layout-first approach
+- Page layouts, complex structures
+- Page level layout
+
+GRID TERMINOLOGIYASI:
+====================
+
+GRID CONTAINER:
+display: grid; qo'yilgan element
+
+GRID ITEMS:
+Grid container ning bevosita farzandlari
+
+GRID TRACKS:
+Row yoki column oralig'i
+
+GRID CELLS:
+Row va column kesishgan joy
+
+GRID AREAS:
+Bir nechta cell dan iborat soha
+
+GRID LINES:
+Row va column chegaralari
+
+    1   2   3   4  <- Grid Lines (columns)
+1 ┌───┬───┬───┐
+  │ A │ B │ C │  <- Grid Track (row)
+2 ├───┼───┼───┤
+  │ D │ E │ F │
+3 ├───┼───┼───┤
+  │ G │ H │ I │
+4 └───┴───┴───┘
+  ↑
+Grid Lines (rows)
+
+GRID CONTAINER XUSUSIYATLARI:
+============================
+
+1. DISPLAY:
+----------
+.container {
+    display: grid;        /* Block-level grid */
+    display: inline-grid; /* Inline-level grid */
+}
+
+2. GRID-TEMPLATE-COLUMNS/ROWS:
+-----------------------------
+/* Fixed sizes */
+grid-template-columns: 200px 200px 200px;
+grid-template-columns: 100px 50px 100px;
+
+/* Flexible units */
+grid-template-columns: 1fr 2fr 1fr; /* Fraction units */
+grid-template-columns: 200px 1fr;   /* Fixed + flexible */
+
+/* Repeat function */
+grid-template-columns: repeat(3, 1fr);        /* 1fr 1fr 1fr */
+grid-template-columns: repeat(2, 100px 200px); /* 100px 200px 100px 200px */
+
+/* Auto sizing */
+grid-template-columns: auto auto auto;
+
+/* Min-max */
+grid-template-columns: 200px minmax(100px, 1fr) 200px;
+
+/* Fit-content */
+grid-template-columns: fit-content(200px) 1fr;
+
+MISOLLAR:
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 teng column */
+    grid-template-rows: 100px auto 50px;   /* Header, content, footer */
+}
+
+3. GRID-GAP (yoki gap):
+----------------------
+grid-gap: 20px;          /* Row va column gap */
+grid-row-gap: 10px;      /* Faqat row gap */
+grid-column-gap: 20px;   /* Faqat column gap */
+
+/* Yangi syntax */
+gap: 20px;               /* Row va column gap */
+row-gap: 10px;           /* Faqat row gap */
+column-gap: 20px;        /* Faqat column gap */
+
+4. GRID-TEMPLATE-AREAS:
+----------------------
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header header"
+        "sidebar content ads"
+        "footer footer footer";
+}
+
+.header { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+.ads { grid-area: ads; }
+.footer { grid-area: footer; }
+
+5. JUSTIFY-ITEMS / ALIGN-ITEMS:
+------------------------------
+/* Grid items ichidagi content ni positioning */
+justify-items: start | end | center | stretch; /* Horizontal */
+align-items: start | end | center | stretch;   /* Vertical */
+
+place-items: center; /* justify-items + align-items shorthand */
+
+6. JUSTIFY-CONTENT / ALIGN-CONTENT:
+----------------------------------
+/* Grid container ichidagi grid ni positioning */
+justify-content: start | end | center | stretch | space-around | space-between | space-evenly;
+align-content: start | end | center | stretch | space-around | space-between | space-evenly;
+
+place-content: center; /* justify-content + align-content shorthand */
+
+7. GRID-AUTO-COLUMNS/ROWS:
+-------------------------
+/* Implicit grid uchun default size */
+grid-auto-columns: 1fr;
+grid-auto-rows: minmax(100px, auto);
+
+8. GRID-AUTO-FLOW:
+-----------------
+grid-auto-flow: row;    /* Default: row bo'yicha */
+grid-auto-flow: column; /* Column bo'yicha */
+grid-auto-flow: dense;  /* Bo'shliqlarni to'ldirish */
+
+GRID ITEMS XUSUSIYATLARI:
+========================
+
+1. GRID-COLUMN / GRID-ROW:
+-------------------------
+/* Line numbers bilan */
+grid-column: 1 / 3;    /* 1-chi line dan 3-chi line gacha */
+grid-row: 2 / 4;       /* 2-chi line dan 4-chi line gacha */
+
+/* Span bilan */
+grid-column: span 2;   /* 2 ta column egallaydi */
+grid-row: span 3;      /* 3 ta row egallaydi */
+
+/* Start va end alohida */
+grid-column-start: 1;
+grid-column-end: 3;
+grid-row-start: 2;
+grid-row-end: 4;
+
+/* Negative numbers (oxiridan boshlab) */
+grid-column: 1 / -1;   /* Birinchi columndan oxirigacha */
+
+2. GRID-AREA:
+------------
+/* Template areas bilan */
+grid-area: header;
+
+/* Line numbers bilan */
+grid-area: 1 / 1 / 3 / 3; /* row-start / col-start / row-end / col-end */
+
+3. JUSTIFY-SELF / ALIGN-SELF:
+----------------------------
+/* Individual item uchun positioning */
+justify-self: start | end | center | stretch; /* Horizontal */
+align-self: start | end | center | stretch;   /* Vertical */
+
+place-self: center; /* justify-self + align-self shorthand */
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Basic Grid Layout
+-------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Showcase</title>
+    <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Grid Layout Misollari</h1>
+
+        <!-- Basic Grid -->
+        <section class="demo-section">
+            <h2>Asosiy Grid</h2>
+            <div class="grid-container basic-grid">
+                <div class="grid-item item-1">1</div>
+                <div class="grid-item item-2">2</div>
+                <div class="grid-item item-3">3</div>
+                <div class="grid-item item-4">4</div>
+                <div class="grid-item item-5">5</div>
+                <div class="grid-item item-6">6</div>
+            </div>
+        </section>
+
+        <!-- Named Areas -->
+        <section class="demo-section">
+            <h2>Named Grid Areas</h2>
+            <div class="grid-container layout-grid">
+                <header class="header">Header</header>
+                <nav class="sidebar">Sidebar</nav>
+                <main class="content">Main Content</main>
+                <aside class="ads">Ads</aside>
+                <footer class="footer">Footer</footer>
+            </div>
+        </section>
+
+        <!-- Photo Gallery */
+        <section class="demo-section">
+            <h2>Photo Gallery</h2>
+            <div class="photo-gallery">
+                <div class="photo photo-1">
+                    <img src="https://picsum.photos/300/200?random=1" alt="Photo 1">
+                </div>
+                <div class="photo photo-2">
+                    <img src="https://picsum.photos/300/300?random=2" alt="Photo 2">
+                </div>
+                <div class="photo photo-3">
+                    <img src="https://picsum.photos/300/400?random=3" alt="Photo 3">
+                </div>
+                <div class="photo photo-4">
+                    <img src="https://picsum.photos/300/200?random=4" alt="Photo 4">
+                </div>
+                <div class="photo photo-5">
+                    <img src="https://picsum.photos/300/300?random=5" alt="Photo 5">
+                </div>
+                <div class="photo photo-6">
+                    <img src="https://picsum.photos/300/200?random=6" alt="Photo 6">
+                </div>
+            </div>
+        </section>
+
+        <!-- Card Layout -->
+        <section class="demo-section">
+            <h2>Responsive Card Grid</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Card 1</h3>
+                    <p>Bu birinchi card content. Lorem ipsum dolor sit amet.</p>
+                    <button>Read More</button>
+                </div>
+                <div class="card featured">
+                    <h3>Featured Card</h3>
+                    <p>Bu featured card. Ko'proq joy egallaydi va e'tiborni tortadi.</p>
+                    <button>Learn More</button>
+                </div>
+                <div class="card">
+                    <h3>Card 3</h3>
+                    <p>Uchinchi card content.</p>
+                    <button>Read More</button>
+                </div>
+                <div class="card">
+                    <h3>Card 4</h3>
+                    <p>To'rtinchi card content.</p>
+                    <button>Read More</button>
+                </div>
+                <div class="card">
+                    <h3>Card 5</h3>
+                    <p>Beshinchi card content.</p>
+                    <button>Read More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Auto-fit/fill demo -->
+        <section class="demo-section">
+            <h2>Auto-fit vs Auto-fill</h2>
+            
+            <h3>Auto-fit</h3>
+            <div class="auto-grid auto-fit">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+            </div>
+
+            <h3>Auto-fill</h3>
+            <div class="auto-grid auto-fill">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+
+CSS (grid.css):
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.demo-section {
+    background: white;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.demo-section h2 {
+    color: #e74c3c;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 0.5rem;
+}
+
+.demo-section h3 {
+    color: #2c3e50;
+    margin: 1rem 0 0.5rem;
+}
+
+/* Basic Grid */
+.basic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 1rem;
+    background-color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.grid-item {
+    background-color: #3498db;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Layout Grid with Named Areas */
+.layout-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr 150px;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header header"
+        "sidebar content ads"
+        "footer footer footer";
+    gap: 1rem;
+    min-height: 400px;
+    background-color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.header {
+    grid-area: header;
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #34495e;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.content {
+    grid-area: content;
+    background-color: #3498db;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.ads {
+    grid-area: ads;
+    background-color: #e67e22;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Photo Gallery */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-auto-rows: 200px;
+    gap: 1rem;
+}
+
+.photo {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo:hover {
+    transform: scale(1.05);
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Special photo sizes */
+.photo-2 {
+    grid-row: span 2;
+}
+
+.photo-3 {
+    grid-column: span 2;
+}
+
+.photo-5 {
+    grid-row: span 2;
+    grid-column: span 2;
+}
+
+/* Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: #666;
+    flex-grow: 1;
+    margin-bottom: 1rem;
+}
+
+.card button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-start;
+    transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #2980b9;
+}
+
+/* Featured card */
+.featured {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.featured h3 {
+    color: white;
+}
+
+.featured p {
+    color: rgba(255,255,255,0.9);
+}
+
+.featured button {
+    background-color: rgba(255,255,255,0.2);
+    border: 2px solid white;
+}
+
+.featured button:hover {
+    background-color: white;
+    color: #667eea;
+}
+
+/* Auto-fit vs Auto-fill */
+.auto-grid {
+    display: grid;
+    gap: 1rem;
+    background-color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+    min-height: 100px;
+}
+
+.auto-fit {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.auto-fill {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .layout-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "content"
+            "ads"
+            "footer";
+    }
+    
+    .featured {
+        grid-column: span 1;
+    }
+    
+    .photo-3, .photo-5 {
+        grid-column: span 1;
+    }
+    
+    .basic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .basic-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+MASHQ 2: Magazine Layout
+-----------------------
+/* Magazine-style layout */
+.magazine {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(8, 100px);
+    gap: 1rem;
+}
+
+.article-main {
+    grid-column: 1 / 8;
+    grid-row: 1 / 5;
+}
+
+.article-side1 {
+    grid-column: 8 / 13;
+    grid-row: 1 / 3;
+}
+
+.article-side2 {
+    grid-column: 8 / 13;
+    grid-row: 3 / 5;
+}
+
+.ad-banner {
+    grid-column: 1 / 13;
+    grid-row: 5 / 6;
+}
+
+.article-small1 {
+    grid-column: 1 / 4;
+    grid-row: 6 / 9;
+}
+
+.article-small2 {
+    grid-column: 4 / 7;
+    grid-row: 6 / 9;
+}
+
+.article-small3 {
+    grid-column: 7 / 10;
+    grid-row: 6 / 9;
+}
+
+.newsletter {
+    grid-column: 10 / 13;
+    grid-row: 6 / 9;
+}
+
+ADVANCED GRID PATTERNS:
+======================
+
+1. MINMAX VA AUTO-FIT:
+----------------------
+/* Responsive grid without media queries */
+.responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+2. IMPLICIT GRID:
+----------------
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+    grid-auto-flow: dense; /* Fill gaps */
+}
+
+3. SUBGRID (Kelajakda):
+----------------------
+.subgrid-item {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: span 3;
+}
+
+4. OVERLAP:
+----------
+.overlap-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 100px);
+}
+
+.overlap-item1 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    background: rgba(255, 0, 0, 0.7);
+    z-index: 1;
+}
+
+.overlap-item2 {
+    grid-column: 2 / 4;
+    grid-row: 2 / 4;
+    background: rgba(0, 255, 0, 0.7);
+    z-index: 2;
+}
+
+GRID FUNCTIONS:
+==============
+
+REPEAT():
+--------
+repeat(3, 1fr)                    /* 1fr 1fr 1fr */
+repeat(2, 100px 200px)           /* 100px 200px 100px 200px */
+repeat(auto-fit, minmax(200px, 1fr)) /* Responsive columns */
+repeat(auto-fill, 200px)         /* Fill available space */
+
+MINMAX():
+--------
+minmax(100px, 1fr)               /* Min 100px, max 1fr */
+minmax(0, 500px)                 /* Max 500px, can shrink to 0 */
+
+FIT-CONTENT():
+-------------
+fit-content(300px)               /* Content size, max 300px */
+
+FR UNIT:
+-------
+1fr                              /* 1 fraction of available space */
+2fr 1fr                          /* 2:1 ratio */
+
+UYGA VAZIFA:
+===========
+"News Website Layout" yarating:
+
+TALABLAR:
+1. Grid layout struktura:
+   - Header: logo + navigation
+   - Hero article: large featured story
+   - News grid: 6 articles in 2x3 grid
+   - Sidebar: weather + ads
+   - Footer: links + copyright
+
+2. Grid techniques:
+   - Named grid areas
+   - Grid positioning
+   - Responsive behavior
+   - Overlap effects
+
+3. Responsive design:
+   - Desktop: complex grid
+   - Tablet: simplified grid
+   - Mobile: single column
+
+4. Advanced features:
+   - Auto-fit columns for articles
+   - Implicit grid for comments
+   - Gap properties
+   - Grid alignment
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Grid lines va tracks ni chalkashtirish
+2. Fr units va fixed sizes ni aralashtirib yuborish
+3. Grid-area syntax ni noto'g'ri yozish
+4. Implicit va explicit grid ni tushunmaslik
+5. Responsive da grid-template-areas ni to'g'ri o'zgartirmaslik
+
+FOYDALI MASLAHATLAR:
+===================
+1. Firefox DevTools Grid Inspector ishlatng
+2. Grid-template-areas visual pattern yaratadi
+3. Auto-fit responsive layout uchun ideal
+4. Minmax() flexibility beradi
+5. Named lines kod o'qilishini yaxshilaydi
+
+GRID BEST PRACTICES:
+===================
+1. Page layout uchun Grid, component uchun Flexbox
+2. Grid-template-areas kod o'qilishini osonlashtiradi
+3. Auto-fit/auto-fill responsive design uchun
+4. Gap margin dan yaxshiroq
+5. Fr units percentage dan flexible
+
+NAZORAT SAVOLLARI:
+=================
+1. Grid va Flexbox ning farqi nima?
+2. Grid-template-areas qanday ishlaydi?
+3. Auto-fit va auto-fill ning farqi?
+4. Implicit va explicit grid nima?
+5. Minmax() function nima uchun ishlatiladi?
+
+KEYINGI DARS:
+=============
+Responsive Web Design - media queries va mobile-first
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- CSS Grid Garden: cssgridgarden.com (o'yin)
+- Grid by Example: gridbyexample.com
+- CSS-Tricks Grid Guide
+- MDN CSS Grid documentation

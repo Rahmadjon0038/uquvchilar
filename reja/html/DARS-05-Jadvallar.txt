@@ -1,0 +1,396 @@
+===============================================
+        5-DARS: JADVALLAR YARATISH
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- HTML jadvallar yaratishni o'rgatish
+- Jadval strukturasi va semantikasini tushuntirish
+- Murakkab jadvallar bilan ishlashni o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Rasmlar va multimediya elementlari
+
+2. JADVAL ASOSLARI (30 daqiqa)
+   - Table, tr, td, th elementlari
+   - Jadval strukturasi
+   - Caption va summary
+
+3. MURAKKAB JADVALLAR (35 daqiqa)
+   - Katakchalarni birlashtirish (colspan, rowspan)
+   - Thead, tbody, tfoot elementlari
+   - Jadvallarni bezash
+
+4. AMALIY MASHQ (15 daqiqa)
+   - To'liq jadval yaratish
+
+NAZARIY MATERIAL:
+================
+
+JADVAL ASOSLARI:
+===============
+
+ASOSIY JADVAL STRUKTURASI:
+-------------------------
+<table>
+    <tr>                    <!-- Table Row - qator -->
+        <th>Sarlavha 1</th> <!-- Table Header - sarlavha katak -->
+        <th>Sarlavha 2</th>
+        <th>Sarlavha 3</th>
+    </tr>
+    <tr>
+        <td>Ma'lumot 1</td>  <!-- Table Data - ma'lumot katak -->
+        <td>Ma'lumot 2</td>
+        <td>Ma'lumot 3</td>
+    </tr>
+</table>
+
+JADVAL ELEMENTLARI:
+------------------
+- <table>   - Jadval konteyner
+- <tr>      - Jadval qatori (Table Row)
+- <th>      - Sarlavha katak (Table Header)
+- <td>      - Ma'lumot katak (Table Data)
+- <caption> - Jadval sarlavhasi
+- <thead>   - Jadval boshi
+- <tbody>   - Jadval tanasi
+- <tfoot>   - Jadval oyog'i
+
+TO'LIQ JADVAL STRUKTURASI:
+=========================
+<table>
+    <caption>Talabalar ro'yxati</caption>
+    
+    <thead>
+        <tr>
+            <th>№</th>
+            <th>Ism</th>
+            <th>Yosh</th>
+            <th>Ball</th>
+        </tr>
+    </thead>
+    
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ali</td>
+            <td>20</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Vali</td>
+            <td>19</td>
+            <td>92</td>
+        </tr>
+    </tbody>
+    
+    <tfoot>
+        <tr>
+            <td colspan="3">O'rtacha ball:</td>
+            <td>88.5</td>
+        </tr>
+    </tfoot>
+</table>
+
+KATAKCHALARNI BIRLASHTIRISH:
+===========================
+
+GORIZONTAL BIRLASHTIRISH (COLSPAN):
+----------------------------------
+<table>
+    <tr>
+        <th colspan="2">Shaxsiy ma'lumotlar</th>
+        <th>Ball</th>
+    </tr>
+    <tr>
+        <td>Ism</td>
+        <td>Familiya</td>
+        <td>85</td>
+    </tr>
+</table>
+
+VERTIKAL BIRLASHTIRISH (ROWSPAN):
+---------------------------------
+<table>
+    <tr>
+        <td rowspan="2">Matematika</td>
+        <td>Algebra</td>
+        <td>90</td>
+    </tr>
+    <tr>
+        <td>Geometriya</td>
+        <td>85</td>
+    </tr>
+</table>
+
+JADVAL ATRIBUTLARI:
+==================
+
+TH ELEMENTINING ATRIBUTLARI:
+---------------------------
+- scope="col"     - Ustun sarlavhasi
+- scope="row"     - Qator sarlavhasi  
+- scope="colgroup" - Ustunlar guruhi
+- scope="rowgroup" - Qatorlar guruhi
+
+MISOL:
+<th scope="col">Ism</th>
+<th scope="row">Jami:</th>
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Oddiy jadval
+--------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Oddiy jadval</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mahsulotlar jadvali</h1>
+    
+    <table>
+        <caption>Haftalik sotuvlar hisoboti</caption>
+        <thead>
+            <tr>
+                <th scope="col">Mahsulot nomi</th>
+                <th scope="col">Narxi</th>
+                <th scope="col">Miqdor</th>
+                <th scope="col">Jami</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Olma</td>
+                <td>5000 so'm</td>
+                <td>10 kg</td>
+                <td>50000 so'm</td>
+            </tr>
+            <tr>
+                <td>Banan</td>
+                <td>8000 so'm</td>
+                <td>5 kg</td>
+                <td>40000 so'm</td>
+            </tr>
+            <tr>
+                <td>Apelsin</td>
+                <td>7000 so'm</td>
+                <td>8 kg</td>
+                <td>56000 so'm</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" scope="row">Umumiy summa:</th>
+                <td><strong>146000 so'm</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
+
+MASHQ 2: Murakkab jadval (colspan/rowspan)
+-----------------------------------------
+<table>
+    <caption>Talabalar reytingi</caption>
+    <thead>
+        <tr>
+            <th rowspan="2">№</th>
+            <th rowspan="2">Talaba ismi</th>
+            <th colspan="3">Fanlar bo'yicha ballari</th>
+            <th rowspan="2">O'rtacha</th>
+        </tr>
+        <tr>
+            <th>Matematika</th>
+            <th>Fizika</th>
+            <th>Kimyo</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ahmad</td>
+            <td>85</td>
+            <td>90</td>
+            <td>88</td>
+            <td>87.7</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Fatima</td>
+            <td>92</td>
+            <td>87</td>
+            <td>95</td>
+            <td>91.3</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Bobur</td>
+            <td>78</td>
+            <td>85</td>
+            <td>82</td>
+            <td>81.7</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="2"><strong>Sinfning o'rtacha balli:</strong></td>
+            <td>85</td>
+            <td>87.3</td>
+            <td>88.3</td>
+            <td><strong>86.9</strong></td>
+        </tr>
+    </tfoot>
+</table>
+
+MASHQ 3: Dars jadvali
+--------------------
+<table>
+    <caption>7-sinf haftalik dars jadvali</caption>
+    <thead>
+        <tr>
+            <th>Soat</th>
+            <th>Dushanba</th>
+            <th>Seshanba</th>
+            <th>Chorshanba</th>
+            <th>Payshanba</th>
+            <th>Juma</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row">8:00-8:45</th>
+            <td>Matematika</td>
+            <td>O'zbek tili</td>
+            <td>Fizika</td>
+            <td>Kimyo</td>
+            <td>Tarix</td>
+        </tr>
+        <tr>
+            <th scope="row">9:00-9:45</th>
+            <td>Ingliz tili</td>
+            <td>Matematika</td>
+            <td>Biologiya</td>
+            <td>O'zbek tili</td>
+            <td>Jismoniy tarbiya</td>
+        </tr>
+        <tr>
+            <th scope="row">10:00-10:45</th>
+            <td colspan="5" style="text-align: center; background-color: #f0f0f0;">
+                <em>Tanaffus</em>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">11:00-11:45</th>
+            <td>Tarix</td>
+            <td>Fizika</td>
+            <td>Matematika</td>
+            <td>Geografia</td>
+            <td>Adabiyot</td>
+        </tr>
+    </tbody>
+</table>
+
+UYGA VAZIFA:
+===========
+"Oilam a'zolari" mavzusida jadval yarating:
+
+TALABLAR:
+1. Caption bilan jadval sarlavhasi
+2. Thead, tbody, tfoot bo'limlari
+3. Quyidagi ustunlar:
+   - Ism
+   - Yosh  
+   - Kasb
+   - Telefon raqam
+   - Email
+
+4. Kamida 5 ta oila a'zosi haqida ma'lumot
+5. Tfoot da statistika (o'rtacha yosh)
+6. Colspan yoki rowspan dan foydalaning
+7. To'g'ri scope atributlari
+8. CSS bilan chiroyli bezash
+
+JADVAL BEZASH (CSS):
+===================
+
+ASOSIY USLUBLAR:
+---------------
+table {
+    border-collapse: collapse;  /* Chegaralarni birlashtirish */
+    width: 100%;               /* To'liq kenglik */
+    margin: 20px 0;           /* Atrofdagi masofa */
+}
+
+th, td {
+    border: 1px solid #ddd;    /* Chegara */
+    padding: 12px 8px;        /* Ichki masofa */
+    text-align: left;         /* Matn joylashuvi */
+}
+
+th {
+    background-color: #f2f2f2; /* Sarlavha foni */
+    font-weight: bold;        /* Qalin matn */
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Qatorlar rangi */
+}
+
+tr:hover {
+    background-color: #f5f5f5; /* Hover effekti */
+}
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Thead, tbody, tfoot tartibini buzish
+2. Th va td ni aralashtirib yuborish
+3. Colspan/rowspan hisobida xatolik
+4. Scope atributini unutish
+5. Caption ni noto'g'ri joylashtirish
+
+FOYDALI MASLAHATLAR:
+===================
+1. Har doim caption qo'shing
+2. Murakkab jadvallar uchun thead/tbody/tfoot dan foydalaning
+3. Scope atributlarini to'g'ri belgilang
+4. Responsive dizayn uchun CSS media queries ishlatilang
+5. Accessibility uchun th va td larni to'g'ri bog'lang
+
+NAZORAT SAVOLLARI:
+=================
+1. Table elementining asosiy tarkibiy qismlari qaysilar?
+2. Colspan va rowspan ning farqi nimada?
+3. Thead, tbody, tfoot nima uchun kerak?
+4. Scope atributi qanday qiymatlar qabul qiladi?
+5. Caption elementi qayerga joylashtiriladi?
+
+KEYINGI DARS:
+=============
+HTML formalari - 1 qism: input, textarea, select elementlari
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- HTML table generator online
+- CSS table styling examples
+- Responsive table techniques

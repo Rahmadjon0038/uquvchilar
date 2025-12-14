@@ -1,0 +1,1260 @@
+===============================================
+        11-DARS: CSS PREPROCESSORS (SASS/SCSS)
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- CSS Preprocessors ni tanishtirish
+- Sass/SCSS syntax va features ni o'rgatish
+- Modern CSS workflow ni ko'rsatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Advanced CSS3 takrori
+   - CSS limitations
+
+2. PREPROCESSORS KIRISH (15 daqiqa)
+   - CSS Preprocessors nima
+   - Sass vs SCSS vs Less
+   - Setup va installation
+
+3. SASS/SCSS FEATURES (35 daqiqa)
+   - Variables va mixins
+   - Nesting va partials
+   - Functions va control directives
+   - Built-in modules
+
+4. WORKFLOW VA TOOLS (20 daqiqa)
+   - Build tools
+   - Source maps
+   - Optimization
+
+5. AMALIY MASHQ (10 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+CSS PREPROCESSORS NIMA?
+=======================
+CSS Preprocessors - CSS kengaytmasi bo'lib, qo'shimcha funksionallik beradi
+va oxirida oddiy CSS ga compile qilinadi.
+
+ASOSIY AFZALLIKLARI:
+==================
+- Variables (o'zgaruvchilar)
+- Nesting (ichma-ich yozish)
+- Mixins (qayta ishlatiluvchi code blocks)
+- Functions (matematik va matn operatsiyalari)
+- Imports (file larni bo'lish)
+- Control directives (loops, conditions)
+- Better organization
+
+MASHHUR PREPROCESSORS:
+====================
+1. **Sass/SCSS** - eng mashhur
+2. **Less** - JavaScript asosida
+3. **Stylus** - kam punctuation
+4. **PostCSS** - plugin-based
+
+SASS vs SCSS:
+============
+
+SASS SYNTAX (Indented):
+----------------------
+$primary-color: #3498db
+$font-size: 16px
+
+.header
+  background: $primary-color
+  font-size: $font-size
+  
+  .nav
+    display: flex
+    
+    &:hover
+      opacity: 0.8
+
+SCSS SYNTAX (CSS-like):
+----------------------
+$primary-color: #3498db;
+$font-size: 16px;
+
+.header {
+  background: $primary-color;
+  font-size: $font-size;
+  
+  .nav {
+    display: flex;
+    
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+SCSS SETUP:
+===========
+
+INSTALLATION:
+------------
+# Node.js orqali
+npm install -g sass
+
+# Dart Sass (tavsiya etiladi)
+npm install sass
+
+# VS Code extension
+# Live Sass Compiler
+
+COMPILATION:
+-----------
+# Single file
+sass input.scss output.css
+
+# Watch mode
+sass --watch input.scss:output.css
+
+# Watch directory
+sass --watch scss:css
+
+# Compressed output
+sass --style=compressed input.scss output.css
+
+SCSS VARIABLES:
+===============
+
+BASIC VARIABLES:
+---------------
+// Colors
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$danger-color: #e74c3c;
+$warning-color: #f39c12;
+$dark-color: #2c3e50;
+$light-color: #ecf0f1;
+
+// Typography
+$font-family-primary: 'Roboto', sans-serif;
+$font-family-secondary: 'Open Sans', sans-serif;
+$font-size-base: 16px;
+$font-size-small: 14px;
+$font-size-large: 20px;
+$line-height-base: 1.6;
+
+// Spacing
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-xxl: 3rem;
+
+// Breakpoints
+$breakpoint-xs: 576px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1200px;
+$breakpoint-xl: 1400px;
+
+// Shadows
+$shadow-light: 0 2px 4px rgba(0,0,0,0.1);
+$shadow-medium: 0 4px 8px rgba(0,0,0,0.15);
+$shadow-heavy: 0 8px 16px rgba(0,0,0,0.2);
+
+VARIABLE TYPES:
+--------------
+// Numbers
+$width: 100px;
+$ratio: 1.5;
+
+// Strings
+$font-family: 'Helvetica Neue';
+$image-path: '/images/';
+
+// Booleans
+$rounded: true;
+$shadow: false;
+
+// null
+$margin: null;
+
+// Lists
+$font-sizes: 12px, 14px, 16px, 18px, 20px;
+$margins: 10px 20px 30px 40px;
+
+// Maps
+$colors: (
+  primary: #3498db,
+  secondary: #2ecc71,
+  danger: #e74c3c,
+  warning: #f39c12
+);
+
+$breakpoints: (
+  xs: 576px,
+  sm: 768px,
+  md: 992px,
+  lg: 1200px
+);
+
+VARIABLE SCOPE:
+--------------
+$global-var: #3498db; // Global
+
+.component {
+  $local-var: #2ecc71; // Local
+  
+  background: $global-var;
+  color: $local-var;
+}
+
+// Global flag
+.another-component {
+  $global-var: #e74c3c !global; // Override global
+}
+
+NESTING:
+=======
+
+BASIC NESTING:
+-------------
+.header {
+  background: $primary-color;
+  padding: $spacing-md;
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    
+    .nav-item {
+      padding: $spacing-sm;
+      text-decoration: none;
+      color: white;
+      
+      &:hover {
+        opacity: 0.8;
+      }
+      
+      &.active {
+        background: rgba(255,255,255,0.2);
+      }
+    }
+  }
+  
+  .logo {
+    font-size: $font-size-large;
+    font-weight: bold;
+    
+    img {
+      max-height: 40px;
+    }
+  }
+}
+
+PARENT SELECTOR (&):
+-------------------
+.button {
+  background: $primary-color;
+  color: white;
+  border: none;
+  padding: $spacing-sm $spacing-md;
+  
+  // Hover state
+  &:hover {
+    background: darken($primary-color, 10%);
+  }
+  
+  // Focus state
+  &:focus {
+    outline: 2px solid $primary-color;
+    outline-offset: 2px;
+  }
+  
+  // Modifier classes
+  &.small {
+    font-size: $font-size-small;
+    padding: $spacing-xs $spacing-sm;
+  }
+  
+  &.large {
+    font-size: $font-size-large;
+    padding: $spacing-md $spacing-lg;
+  }
+  
+  // Descendant with parent reference
+  .icon & {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+  }
+}
+
+PROPERTY NESTING:
+----------------
+.card {
+  margin: {
+    top: $spacing-md;
+    bottom: $spacing-lg;
+    left: auto;
+    right: auto;
+  }
+  
+  font: {
+    family: $font-family-primary;
+    size: $font-size-base;
+    weight: 400;
+  }
+  
+  border: {
+    width: 1px;
+    style: solid;
+    color: #ddd;
+    radius: 8px;
+  }
+}
+
+MIXINS:
+======
+
+BASIC MIXINS:
+------------
+// Simple mixin
+@mixin button-reset {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+// Mixin with parameters
+@mixin button-style($bg-color, $text-color: white, $padding: $spacing-sm $spacing-md) {
+  background: $bg-color;
+  color: $text-color;
+  padding: $padding;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: darken($bg-color, 10%);
+  }
+}
+
+// Using mixins
+.btn {
+  @include button-reset;
+}
+
+.btn-primary {
+  @include button-style($primary-color);
+}
+
+.btn-secondary {
+  @include button-style($secondary-color, $dark-color);
+}
+
+ADVANCED MIXINS:
+---------------
+// Responsive breakpoints
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == xs {
+    @media (min-width: $breakpoint-xs) { @content; }
+  }
+  @if $breakpoint == sm {
+    @media (min-width: $breakpoint-sm) { @content; }
+  }
+  @if $breakpoint == md {
+    @media (min-width: $breakpoint-md) { @content; }
+  }
+  @if $breakpoint == lg {
+    @media (min-width: $breakpoint-lg) { @content; }
+  }
+}
+
+// Usage
+.container {
+  width: 100%;
+  padding: 0 $spacing-md;
+  
+  @include respond-to(sm) {
+    max-width: 750px;
+    margin: 0 auto;
+  }
+  
+  @include respond-to(md) {
+    max-width: 970px;
+  }
+  
+  @include respond-to(lg) {
+    max-width: 1170px;
+  }
+}
+
+// Flexbox mixins
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// Grid mixin
+@mixin grid($columns: 1fr, $gap: $spacing-md) {
+  display: grid;
+  grid-template-columns: $columns;
+  gap: $gap;
+}
+
+// Truncate text
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Multi-line truncate
+@mixin text-truncate-multiline($lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+FUNCTIONS:
+=========
+
+BUILT-IN FUNCTIONS:
+------------------
+// Color functions
+$base-color: #3498db;
+
+.element {
+  background: $base-color;
+  border: 1px solid darken($base-color, 20%);
+  color: lighten($base-color, 40%);
+  
+  &:hover {
+    background: saturate($base-color, 20%);
+  }
+}
+
+// Math functions
+.container {
+  width: percentage(2/3);        // 66.66667%
+  margin: round(10.7px);         // 11px
+  padding: ceil(10.2px);         // 11px
+  height: floor(10.8px);         // 10px
+  font-size: abs(-14px);         // 14px
+}
+
+// String functions
+$prefix: 'app';
+.#{$prefix}-header {
+  background: quote(sans-serif);  // "sans-serif"
+  font-family: unquote("Roboto"); // Roboto
+}
+
+CUSTOM FUNCTIONS:
+----------------
+// Calculate rem values
+@function rem($pixels, $base: 16px) {
+  @return $pixels / $base * 1rem;
+}
+
+// Usage
+.text {
+  font-size: rem(18px);  // 1.125rem
+  margin: rem(20px);     // 1.25rem
+}
+
+// Calculate contrast color
+@function contrast-color($background) {
+  @if lightness($background) > 50% {
+    @return #000;
+  } @else {
+    @return #fff;
+  }
+}
+
+// Get color from map
+@function color($color-name) {
+  @return map-get($colors, $color-name);
+}
+
+// Usage
+.button {
+  background: color(primary);
+  color: contrast-color(color(primary));
+}
+
+// Calculate spacing
+@function spacing($multiplier: 1) {
+  @return $spacing-md * $multiplier;
+}
+
+.section {
+  padding: spacing(2) 0;        // 2rem 0
+  margin-bottom: spacing(1.5);  // 1.5rem
+}
+
+CONTROL DIRECTIVES:
+==================
+
+@IF / @ELSE:
+-----------
+@mixin button-variant($style) {
+  @if $style == primary {
+    background: $primary-color;
+    color: white;
+  } @else if $style == secondary {
+    background: $secondary-color;
+    color: white;
+  } @else if $style == outline {
+    background: transparent;
+    border: 2px solid $primary-color;
+    color: $primary-color;
+  } @else {
+    background: #ccc;
+    color: #333;
+  }
+}
+
+@FOR LOOPS:
+----------
+// Generate utility classes
+@for $i from 1 through 5 {
+  .mt-#{$i} {
+    margin-top: #{$i * 0.25}rem;
+  }
+}
+
+// Generates:
+// .mt-1 { margin-top: 0.25rem; }
+// .mt-2 { margin-top: 0.5rem; }
+// .mt-3 { margin-top: 0.75rem; }
+// .mt-4 { margin-top: 1rem; }
+// .mt-5 { margin-top: 1.25rem; }
+
+@EACH LOOPS:
+-----------
+$social-colors: (
+  facebook: #3b5998,
+  twitter: #1da1f2,
+  instagram: #e4405f,
+  linkedin: #0077b5
+);
+
+@each $social, $color in $social-colors {
+  .btn-#{$social} {
+    background: $color;
+    
+    &:hover {
+      background: darken($color, 10%);
+    }
+  }
+}
+
+// Generate responsive classes
+$breakpoints: (xs, sm, md, lg, xl);
+
+@each $breakpoint in $breakpoints {
+  @include respond-to($breakpoint) {
+    .hidden-#{$breakpoint} {
+      display: none;
+    }
+    
+    .visible-#{$breakpoint} {
+      display: block;
+    }
+  }
+}
+
+@WHILE LOOPS:
+------------
+$i: 1;
+@while $i <= 6 {
+  .heading-#{$i} {
+    font-size: #{2.5 - $i * 0.2}rem;
+    font-weight: 600 + $i * 100;
+  }
+  $i: $i + 1;
+}
+
+PARTIALS VA IMPORTS:
+===================
+
+FILE STRUCTURE:
+--------------
+scss/
+├── abstracts/
+│   ├── _variables.scss
+│   ├── _mixins.scss
+│   └── _functions.scss
+├── base/
+│   ├── _reset.scss
+│   ├── _typography.scss
+│   └── _base.scss
+├── components/
+│   ├── _buttons.scss
+│   ├── _cards.scss
+│   └── _navigation.scss
+├── layout/
+│   ├── _header.scss
+│   ├── _footer.scss
+│   └── _grid.scss
+├── pages/
+│   ├── _home.scss
+│   └── _about.scss
+├── themes/
+│   └── _dark.scss
+└── main.scss
+
+MAIN.SCSS:
+---------
+// Abstracts
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+@import 'abstracts/functions';
+
+// Base
+@import 'base/reset';
+@import 'base/typography';
+@import 'base/base';
+
+// Layout
+@import 'layout/grid';
+@import 'layout/header';
+@import 'layout/footer';
+
+// Components
+@import 'components/buttons';
+@import 'components/cards';
+@import 'components/navigation';
+
+// Pages
+@import 'pages/home';
+@import 'pages/about';
+
+// Themes
+@import 'themes/dark';
+
+PARTIAL EXAMPLES:
+================
+
+_VARIABLES.SCSS:
+---------------
+// Colors
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$danger-color: #e74c3c;
+$warning-color: #f39c12;
+$info-color: #17a2b8;
+$light-color: #f8f9fa;
+$dark-color: #343a40;
+
+// Typography
+$font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-family-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;  
+$font-size-base: 1rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-size-xxl: 2rem;
+
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$line-height-sm: 1.25;
+$line-height-base: 1.5;
+$line-height-lg: 2;
+
+// Spacing
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3
+);
+
+// Grid
+$grid-columns: 12;
+$grid-gutter-width: 30px;
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1320px
+);
+
+// Border
+$border-width: 1px;
+$border-color: #dee2e6;
+$border-radius: 0.25rem;
+$border-radius-sm: 0.2rem;
+$border-radius-lg: 0.3rem;
+$border-radius-pill: 50rem;
+
+// Shadows
+$box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+$box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+$box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+
+_MIXINS.SCSS:
+------------
+// Responsive breakpoints
+@mixin media-breakpoint-up($name) {
+  $min: map-get($grid-breakpoints, $name);
+  @media (min-width: $min) {
+    @content;
+  }
+}
+
+@mixin media-breakpoint-down($name) {
+  $max: map-get($grid-breakpoints, $name) - 0.02;
+  @media (max-width: $max) {
+    @content;
+  }
+}
+
+// Button mixin
+@mixin button-variant($background, $border: $background, $color: contrast-color($background)) {
+  background-color: $background;
+  border-color: $border;
+  color: $color;
+  
+  &:hover {
+    background-color: darken($background, 7.5%);
+    border-color: darken($border, 10%);
+    color: $color;
+  }
+  
+  &:focus {
+    box-shadow: 0 0 0 0.2rem rgba($background, 0.5);
+  }
+  
+  &:active {
+    background-color: darken($background, 10%);
+    border-color: darken($border, 12.5%);
+  }
+  
+  &:disabled {
+    background-color: $background;
+    border-color: $border;
+    opacity: 0.65;
+  }
+}
+
+// Card mixin
+@mixin card($padding: $spacer, $bg: white, $border: $border-color) {
+  background-color: $bg;
+  border: $border-width solid $border;
+  border-radius: $border-radius;
+  padding: $padding;
+  box-shadow: $box-shadow-sm;
+}
+
+// Flex utilities
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// Text truncate
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Visually hidden
+@mixin sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+_BUTTONS.SCSS:
+-------------
+.btn {
+  display: inline-block;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-base;
+  color: $dark-color;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  border: $border-width solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: $font-size-base;
+  border-radius: $border-radius;
+  transition: color 0.15s ease-in-out, 
+              background-color 0.15s ease-in-out, 
+              border-color 0.15s ease-in-out, 
+              box-shadow 0.15s ease-in-out;
+  
+  &:hover {
+    color: $dark-color;
+    text-decoration: none;
+  }
+  
+  &:focus {
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba($primary-color, 0.25);
+  }
+  
+  &:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+  }
+  
+  // Button variants
+  &-primary {
+    @include button-variant($primary-color);
+  }
+  
+  &-secondary {
+    @include button-variant($secondary-color);
+  }
+  
+  &-success {
+    @include button-variant($secondary-color);
+  }
+  
+  &-danger {
+    @include button-variant($danger-color);
+  }
+  
+  &-warning {
+    @include button-variant($warning-color);
+  }
+  
+  &-info {
+    @include button-variant($info-color);
+  }
+  
+  // Button sizes
+  &-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: $font-size-sm;
+    border-radius: $border-radius-sm;
+  }
+  
+  &-lg {
+    padding: 0.5rem 1rem;
+    font-size: $font-size-lg;
+    border-radius: $border-radius-lg;
+  }
+  
+  // Button outline variants
+  &-outline {
+    &-primary {
+      @include button-outline-variant($primary-color);
+    }
+    
+    &-secondary {
+      @include button-outline-variant($secondary-color);
+    }
+  }
+  
+  // Block button
+  &-block {
+    display: block;
+    width: 100%;
+    
+    + .btn-block {
+      margin-top: 0.5rem;
+    }
+  }
+}
+
+BUILD TOOLS:
+===========
+
+GULP SETUP:
+----------
+// gulpfile.js
+const gulp = require('gulp');
+const sass = require('gulp-sass')(require('sass'));
+const autoprefixer = require('gulp-autoprefixer');
+const cleanCSS = require('gulp-clean-css');
+const sourcemaps = require('gulp-sourcemaps');
+const rename = require('gulp-rename');
+
+// Sass task
+gulp.task('sass', function() {
+  return gulp.src('src/scss/**/*.scss')
+    .pipe(sourcemaps.init())
+    .pipe(sass({
+      outputStyle: 'expanded',
+      precision: 6
+    }).on('error', sass.logError))
+    .pipe(autoprefixer({
+      cascade: false
+    }))
+    .pipe(sourcemaps.write('.'))
+    .pipe(gulp.dest('dist/css'))
+    .pipe(cleanCSS())
+    .pipe(rename({ suffix: '.min' }))
+    .pipe(sourcemaps.write('.'))
+    .pipe(gulp.dest('dist/css'));
+});
+
+// Watch task
+gulp.task('watch', function() {
+  gulp.watch('src/scss/**/*.scss', gulp.series('sass'));
+});
+
+// Default task
+gulp.task('default', gulp.series('sass', 'watch'));
+
+WEBPACK SETUP:
+-------------
+// webpack.config.js
+const path = require('path');
+const MiniCssExtractPlugin = require('mini-css-extract-plugin');
+
+module.exports = {
+  entry: './src/js/main.js',
+  output: {
+    path: path.resolve(__dirname, 'dist'),
+    filename: 'js/main.js'
+  },
+  module: {
+    rules: [
+      {
+        test: /\.scss$/,
+        use: [
+          MiniCssExtractPlugin.loader,
+          'css-loader',
+          'postcss-loader',
+          'sass-loader'
+        ]
+      }
+    ]
+  },
+  plugins: [
+    new MiniCssExtractPlugin({
+      filename: 'css/style.css'
+    })
+  ]
+};
+
+PACKAGE.JSON SCRIPTS:
+--------------------
+{
+  "scripts": {
+    "sass": "sass src/scss:dist/css --watch",
+    "sass:build": "sass src/scss:dist/css --style=compressed",
+    "css:prefix": "postcss dist/css/*.css --use autoprefixer -d dist/css",
+    "build": "npm run sass:build && npm run css:prefix"
+  }
+}
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Complete SCSS Project
+------------------------------
+// File structure va basic setup
+
+// _variables.scss
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+$success-color: #28a745;
+$danger-color: #dc3545;
+$warning-color: #ffc107;
+$info-color: #17a2b8;
+$light-color: #f8f9fa;
+$dark-color: #343a40;
+
+$font-family-base: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-size-base: 1rem;
+$line-height-base: 1.5;
+
+$border-radius: 0.25rem;
+$box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+
+$breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px
+);
+
+// _mixins.scss
+@mixin respond-to($size) {
+  @media (min-width: map-get($breakpoints, $size)) {
+    @content;
+  }
+}
+
+@mixin button-variant($bg-color, $text-color: white) {
+  background-color: $bg-color;
+  color: $text-color;
+  border: 1px solid $bg-color;
+  
+  &:hover {
+    background-color: darken($bg-color, 10%);
+    border-color: darken($bg-color, 10%);
+  }
+  
+  &:active {
+    background-color: darken($bg-color, 15%);
+  }
+}
+
+@mixin card-style($padding: 1rem, $shadow: $box-shadow) {
+  background: white;
+  border-radius: $border-radius;
+  padding: $padding;
+  box-shadow: $shadow;
+}
+
+// main.scss
+@import 'variables';
+@import 'mixins';
+
+// Base styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: $dark-color;
+}
+
+// Components
+.btn {
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  margin-bottom: 0;
+  font-size: $font-size-base;
+  font-weight: 400;
+  line-height: $line-height-base;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: $border-radius;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+  
+  &:hover {
+    text-decoration: none;
+  }
+  
+  &-primary { @include button-variant($primary-color); }
+  &-secondary { @include button-variant($secondary-color); }
+  &-success { @include button-variant($success-color); }
+  &-danger { @include button-variant($danger-color); }
+  &-warning { @include button-variant($warning-color, $dark-color); }
+  &-info { @include button-variant($info-color); }
+  &-light { @include button-variant($light-color, $dark-color); }
+  &-dark { @include button-variant($dark-color); }
+}
+
+.card {
+  @include card-style;
+  
+  &-header {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0;
+    background-color: rgba(0,0,0,0.03);
+    border-bottom: 1px solid rgba(0,0,0,0.125);
+    
+    &:first-child {
+      border-radius: calc(#{$border-radius} - 1px) calc(#{$border-radius} - 1px) 0 0;
+    }
+  }
+  
+  &-body {
+    flex: 1 1 auto;
+    padding: 1rem;
+  }
+  
+  &-footer {
+    padding: 0.75rem 1rem;
+    background-color: rgba(0,0,0,0.03);
+    border-top: 1px solid rgba(0,0,0,0.125);
+    
+    &:last-child {
+      border-radius: 0 0 calc(#{$border-radius} - 1px) calc(#{$border-radius} - 1px);
+    }
+  }
+}
+
+// Grid system
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  
+  @include respond-to(sm) { max-width: 540px; }
+  @include respond-to(md) { max-width: 720px; }
+  @include respond-to(lg) { max-width: 960px; }
+  @include respond-to(xl) { max-width: 1140px; }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.col {
+  flex-basis: 0;
+  flex-grow: 1;
+  max-width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+// Generate column classes
+@for $i from 1 through 12 {
+  .col-#{$i} {
+    flex: 0 0 percentage($i / 12);
+    max-width: percentage($i / 12);
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+}
+
+// Responsive columns
+@each $breakpoint, $value in $breakpoints {
+  @if $value > 0 {
+    @include respond-to($breakpoint) {
+      @for $i from 1 through 12 {
+        .col-#{$breakpoint}-#{$i} {
+          flex: 0 0 percentage($i / 12);
+          max-width: percentage($i / 12);
+        }
+      }
+    }
+  }
+}
+
+BEST PRACTICES:
+===============
+
+1. FILE ORGANIZATION:
+--------------------
+- Abstracts: variables, mixins, functions
+- Base: reset, typography, base styles
+- Components: buttons, cards, forms
+- Layout: header, footer, navigation, grid
+- Pages: page-specific styles
+- Themes: theme variations
+
+2. NAMING CONVENTIONS:
+---------------------
+// BEM methodology
+.block {
+  &__element {
+    &--modifier {
+      // styles
+    }
+  }
+}
+
+// Component-based
+.component-name {
+  .component-name__part {
+    .component-name__part--variation {
+      // styles
+    }
+  }
+}
+
+3. PERFORMANCE:
+--------------
+- Minimal nesting (max 3-4 levels)
+- Avoid overly complex selectors
+- Use @extend sparingly
+- Optimize for CSS output size
+- Use source maps for debugging
+
+4. MAINTENANCE:
+--------------
+- Document complex mixins
+- Use consistent variable naming
+- Group related styles
+- Regular code reviews
+- Keep dependencies updated
+
+UYGA VAZIFA:
+===========
+"Component Library" yarating:
+
+TALABLAR:
+1. Complete SCSS architecture
+2. Reusable components (buttons, cards, forms)
+3. Responsive grid system
+4. Theme system with variables
+5. Build process setup
+6. Documentation
+7. Cross-browser compatibility
+8. Performance optimization
+
+NAZORAT SAVOLLARI:
+=================
+1. Sass va SCSS ning farqi nima?
+2. Mixins va functions qachon ishlatiladi?
+3. Partials nima uchun kerak?
+4. @extend va @include ning farqi?
+5. Source maps nima?
+
+KEYINGI DARS:
+=============
+Final Project va Review
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- Sass Official Documentation
+- SCSS Style Guide
+- Bootstrap SCSS source code
+- Sass Guidelines (Hugo Giraudel)
+- SCSS Tooling (Gulp, Webpack)

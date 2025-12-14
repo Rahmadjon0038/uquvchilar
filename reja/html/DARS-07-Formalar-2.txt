@@ -1,0 +1,441 @@
+===============================================
+        7-DARS: HTML FORMALARI - 2 QISM
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Checkbox va radio button elementlari bilan ishlashni o'rgatish
+- Select va option elementlarini o'zlashtirish
+- Murakkab formalr yaratishni o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Oddiy input turlari
+   - Form validatsiya
+
+2. TANLOV ELEMENTLARI (30 daqiqa)
+   - Checkbox - bir nechta tanlov
+   - Radio button - bitta tanlov
+   - Select dropdown ro'yxat
+
+3. FORMA BOSHQARUV ELEMENTLARI (30 daqiqa)
+   - Button turlari
+   - Fieldset va legend
+   - Datalist elementi
+
+4. AMALIY MASHQ (20 daqiqa)
+   - To'liq anketa formasi yaratish
+
+NAZARIY MATERIAL:
+================
+
+CHECKBOX ELEMENTI:
+=================
+Checkbox - foydalanuvchi bir nechta variantni tanlashi mumkin bo'lgan element.
+
+ASOSIY SINTAKSIS:
+---------------
+<input type="checkbox" id="checkbox1" name="hobby" value="o'qish">
+<label for="checkbox1">O'qish</label>
+
+<input type="checkbox" id="checkbox2" name="hobby" value="sport">
+<label for="checkbox2">Sport</label>
+
+<input type="checkbox" id="checkbox3" name="hobby" value="musiqa" checked>
+<label for="checkbox3">Musiqa</label>
+
+MUHIM XUSUSIYATLAR:
+- Bir nechta checkbox bir name ga ega bo'lishi mumkin
+- checked atributi boshlang'ich tanlangan holatni belgilaydi
+- value atributi yuborilgan qiymatni belgilaydi
+
+RADIO BUTTON:
+============
+Radio button - foydalanuvchi faqat BITTA variantni tanlashi mumkin.
+
+ASOSIY SINTAKSIS:
+---------------
+<input type="radio" id="erkak" name="jins" value="erkak">
+<label for="erkak">Erkak</label>
+
+<input type="radio" id="ayol" name="jins" value="ayol" checked>
+<label for="ayol">Ayol</label>
+
+MUHIM XUSUSIYATLAR:
+- Bir guruh radio buttonlar bir xil name ga ega bo'lishi KERAK
+- Faqat bitta radio button tanlanishi mumkin
+- checked atributi standart tanlovni belgilaydi
+
+SELECT ELEMENTI:
+===============
+Select - dropdown ro'yxat yaratish uchun ishlatiladi.
+
+ODDIY SELECT:
+------------
+<label for="shahar">Shahringizni tanlang:</label>
+<select id="shahar" name="shahar" required>
+    <option value="">Shahringizni tanlang</option>
+    <option value="toshkent">Toshkent</option>
+    <option value="samarqand">Samarqand</option>
+    <option value="buxoro">Buxoro</option>
+    <option value="andijon" selected>Andijon</option>
+</select>
+
+KO'P TANLOVLI SELECT:
+--------------------
+<label for="tillar">Bilgan tillaringiz:</label>
+<select id="tillar" name="tillar" multiple size="4">
+    <option value="uzbek">O'zbek tili</option>
+    <option value="english">Ingliz tili</option>
+    <option value="russian">Rus tili</option>
+    <option value="arabic">Arab tili</option>
+</select>
+
+OPTGROUP BILAN GURUHLASH:
+------------------------
+<select name="mamlakat">
+    <optgroup label="Osiyo">
+        <option value="uzbekistan">O'zbekiston</option>
+        <option value="qozogiston">Qozog'iston</option>
+        <option value="tojikiston">Tojikiston</option>
+    </optgroup>
+    <optgroup label="Yevropa">
+        <option value="germaniya">Germaniya</option>
+        <option value="fransiya">Fransiya</option>
+        <option value="italiya">Italiya</option>
+    </optgroup>
+</select>
+
+BUTTON ELEMENTLARI:
+==================
+
+TURLI BUTTON TURLARI:
+--------------------
+<!-- Submit button - formani yuborish -->
+<input type="submit" value="Yuborish">
+<button type="submit">Yuborish</button>
+
+<!-- Reset button - formani tozalash -->
+<input type="reset" value="Tozalash">
+<button type="reset">Tozalash</button>
+
+<!-- Oddiy button - JavaScript uchun -->
+<input type="button" value="Bosing">
+<button type="button">Bosing</button>
+
+FIELDSET VA LEGEND:
+==================
+Fieldset - forma elementlarini guruhlash uchun:
+
+<fieldset>
+    <legend>Shaxsiy ma'lumotlar</legend>
+    <label for="ism">Ism:</label>
+    <input type="text" id="ism" name="ism">
+    
+    <label for="familiya">Familiya:</label>
+    <input type="text" id="familiya" name="familiya">
+</fieldset>
+
+DATALIST ELEMENTI:
+=================
+Datalist - input uchun tavsiyalar ro'yxati:
+
+<label for="shahar">Shahar:</label>
+<input type="text" id="shahar" name="shahar" list="shaharlar">
+<datalist id="shaharlar">
+    <option value="Toshkent">
+    <option value="Samarqand">
+    <option value="Buxoro">
+    <option value="Namangan">
+    <option value="Andijon">
+</datalist>
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Anketa formasi
+----------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Anketa formasi</title>
+    <style>
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        fieldset {
+            margin: 20px 0;
+            padding: 15px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input, select, textarea {
+            margin: 5px 0;
+            padding: 5px;
+        }
+        .radio-group, .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .radio-group label, .checkbox-group label {
+            display: flex;
+            align-items: center;
+            margin: 0;
+        }
+        .radio-group input, .checkbox-group input {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Talaba anketa formasi</h1>
+    
+    <form action="anketa.php" method="POST">
+        <fieldset>
+            <legend>Shaxsiy ma'lumotlar</legend>
+            
+            <label for="ism">To'liq ismingiz *</label>
+            <input type="text" id="ism" name="full_name" required>
+            
+            <label for="email">Email manzil *</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label>Jinsingiz *</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="erkak" required> Erkak</label>
+                <label><input type="radio" name="gender" value="ayol" required> Ayol</label>
+            </div>
+            
+            <label for="yosh">Yoshingiz *</label>
+            <input type="number" id="yosh" name="age" min="16" max="25" required>
+            
+            <label for="shahar">Qaysi shahardan *</label>
+            <select id="shahar" name="city" required>
+                <option value="">Shahringizni tanlang</option>
+                <option value="toshkent">Toshkent</option>
+                <option value="samarqand">Samarqand</option>
+                <option value="buxoro">Buxoro</option>
+                <option value="andijon">Andijon</option>
+                <option value="namangan">Namangan</option>
+                <option value="fargona">Farg'ona</option>
+                <option value="qashqadaryo">Qashqadaryo</option>
+                <option value="surxondaryo">Surxondaryo</option>
+                <option value="navoiy">Navoiy</option>
+                <option value="jizzax">Jizzax</option>
+                <option value="sirdaryo">Sirdaryo</option>
+                <option value="xorazm">Xorazm</option>
+                <option value="qoraqalpogiston">Qoraqalpog'iston</option>
+            </select>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Ta'lim ma'lumotlari</legend>
+            
+            <label for="fakultet">Fakultet *</label>
+            <input type="text" id="fakultet" name="faculty" required>
+            
+            <label for="kurs">Kurs *</label>
+            <select id="kurs" name="course" required>
+                <option value="">Kursni tanlang</option>
+                <option value="1">1-kurs</option>
+                <option value="2">2-kurs</option>
+                <option value="3">3-kurs</option>
+                <option value="4">4-kurs</option>
+            </select>
+            
+            <label for="talim_turi">Ta'lim turi *</label>
+            <div class="radio-group">
+                <label><input type="radio" name="education_type" value="kunduzgi" required> Kunduzgi</label>
+                <label><input type="radio" name="education_type" value="sirtqi" required> Sirtqi</label>
+                <label><input type="radio" name="education_type" value="kechki" required> Kechki</label>
+            </div>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Qiziqishlar va ko'nikmalar</legend>
+            
+            <label>Qiziqishlaringiz (bir nechtasini tanlashingiz mumkin):</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interests[]" value="sport"> Sport</label>
+                <label><input type="checkbox" name="interests[]" value="musiqa"> Musiqa</label>
+                <label><input type="checkbox" name="interests[]" value="raqs"> Raqs</label>
+                <label><input type="checkbox" name="interests[]" value="rasm"> Rasm chizish</label>
+                <label><input type="checkbox" name="interests[]" value="dasturlash"> Dasturlash</label>
+                <label><input type="checkbox" name="interests[]" value="til_o'rganish"> Til o'rganish</label>
+                <label><input type="checkbox" name="interests[]" value="sayohat"> Sayohat qilish</label>
+                <label><input type="checkbox" name="interests[]" value="kitob_o'qish"> Kitob o'qish</label>
+            </div>
+            
+            <label for="tillar">Bilgan tillaringiz (bir nechtasini tanlang):</label>
+            <select id="tillar" name="languages[]" multiple size="5">
+                <option value="uzbek">O'zbek tili</option>
+                <option value="english">Ingliz tili</option>
+                <option value="russian">Rus tili</option>
+                <option value="arabic">Arab tili</option>
+                <option value="korean">Koreys tili</option>
+                <option value="chinese">Xitoy tili</option>
+                <option value="german">Nemis tili</option>
+                <option value="french">Fransuz tili</option>
+            </select>
+            <small>Ctrl tugmasi bilan bir nechta tilni tanlang</small>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Qo'shimcha ma'lumotlar</legend>
+            
+            <label for="maqsad">Asosiy maqsadingiz nima?</label>
+            <textarea id="maqsad" name="goal" rows="3" 
+                      placeholder="O'zingizning asosiy maqsadingizni yozing..."></textarea>
+            
+            <label>
+                <input type="checkbox" name="consent" value="1" required>
+                Men barcha ma'lumotlarning to'g'riligini tasdiqlaymanva ularni ishlatishga rozilik beraman *
+            </label>
+            
+            <label>
+                <input type="checkbox" name="newsletter" value="1">
+                Yangiliklar haqida email orqali xabar olishni xohlayman
+            </label>
+        </fieldset>
+        
+        <div style="text-align: center; margin-top: 20px;">
+            <button type="submit" style="padding: 10px 30px; font-size: 16px;">Anketani yuborish</button>
+            <button type="reset" style="padding: 10px 30px; font-size: 16px; margin-left: 10px;">Tozalash</button>
+        </div>
+    </form>
+</body>
+</html>
+
+MASHQ 2: Mahsulot buyurtma formasi
+---------------------------------
+<form action="order.php" method="POST">
+    <h2>Mahsulot buyurtmasi</h2>
+    
+    <fieldset>
+        <legend>Mahsulot tanlovi</legend>
+        
+        <label for="kategoriya">Mahsulot kategoriyasi:</label>
+        <select id="kategoriya" name="category" required>
+            <optgroup label="Elektronika">
+                <option value="telefon">Telefon</option>
+                <option value="kompyuter">Kompyuter</option>
+                <option value="planshet">Planshet</option>
+            </optgroup>
+            <optgroup label="Kiyim">
+                <option value="koylak">Ko'ylak</option>
+                <option value="shim">Shim</option>
+                <option value="tuflı">Tufli</option>
+            </optgroup>
+            <optgroup label="Kitoblar">
+                <option value="badiiy">Badiiy adabiyot</option>
+                <option value="ilmiy">Ilmiy kitoblar</option>
+                <option value="bolalar">Bolalar uchun</option>
+            </optgroup>
+        </select>
+        
+        <label for="rang">Mahsulot rangi:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="color" value="qora"> Qora</label>
+            <label><input type="radio" name="color" value="oq"> Oq</label>
+            <label><input type="radio" name="color" value="qizil"> Qizil</label>
+            <label><input type="radio" name="color" value="ko'k"> Ko'k</label>
+        </div>
+        
+        <label for="miqdor">Miqdor:</label>
+        <input type="number" id="miqdor" name="quantity" min="1" max="10" value="1" required>
+    </fieldset>
+    
+    <fieldset>
+        <legend>Yetkazib berish</legend>
+        
+        <label>Yetkazib berish turi:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="delivery" value="tez" required> Tez yetkazish (+10,000 so'm)</label>
+            <label><input type="radio" name="delivery" value="oddiy" required> Oddiy yetkazish (bepul)</label>
+            <label><input type="radio" name="delivery" value="olib_ketish" required> O'zim olib ketaman</label>
+        </div>
+        
+        <label>Qo'shimcha xizmatlar:</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="services[]" value="o'rnatish"> O'rnatish xizmati</label>
+            <label><input type="checkbox" name="services[]" value="kafolat"> Kengaytirilgan kafolat</label>
+            <label><input type="checkbox" name="services[]" value="ta'lim"> Foydalanishni o'rgatish</label>
+        </div>
+    </fieldset>
+    
+    <button type="submit">Buyurtma berish</button>
+</form>
+
+UYGA VAZIFA:
+===========
+"Restoran buyurtma" formasi yaratish:
+
+TALABLAR:
+1. Taom kategoriyasi (select optgroup bilan):
+   - Birinchi taomlar
+   - Ikkinchi taomlar  
+   - Shirinliklar
+   - Ichimliklar
+
+2. Taom hajmi (radio button):
+   - Kichik, O'rta, Katta
+
+3. Qo'shimcha ingredientlar (checkbox):
+   - Piyoz, Pomidor, Salat, Tuz, Achchiq
+
+4. Yetkazish vaqti (radio):
+   - 30 daqiqa, 1 soat, 2 soat
+
+5. Maxsus so'rovlar (textarea)
+
+6. Shaxsiy ma'lumotlar (fieldset)
+
+7. To'lov usuli (radio)
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Radio buttonlarda bir xil name ishlatmaslik
+2. Checkbox value atributini unutish
+3. Select da option value ni bo'sh qoldirish
+4. Label va input ni to'g'ri bog'lamaslik
+5. Required validationni noto'g'ri qo'llash
+
+FOYDALI MASLAHATLAR:
+===================
+1. Radio buttonlar uchun har doim bir xil name ishlatang
+2. Checkbox lar uchun name[] formatidan foydalaning
+3. Select da birinchi option ni bo'sh qoldiring
+4. Fieldset bilan bog'liq elementlarni guruhlang
+5. Label matnini tushunarli qiling
+
+NAZORAT SAVOLLARI:
+=================
+1. Radio button va checkbox ning farqi nimada?
+2. Select multiple qanday ishlaydi?
+3. Fieldset va legend nima uchun ishlatiladi?
+4. Option selected atributi qanday ishlaydi?
+5. Datalist elementi nima uchun foydali?
+
+KEYINGI DARS:
+=============
+HTML5 semantik elementlari - header, nav, main, section, article, aside, footer
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- HTML5 form elements
+- CSS styling for forms
+- JavaScript form validation

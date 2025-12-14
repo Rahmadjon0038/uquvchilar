@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 300px;
+    margin: 50px;
+    border-radius:8px;
+    box-shadow: 0 0 16px silver;
+}
+.container img{
+    width: 100%;
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+}
+.info{
+    padding: 14px;
+    font-family: sans-serif;
+}
+.info p{
+    color: rgb(25, 24, 24);
+    margin: 10px 0;
+    font-size: 16px;
+
+    /* 20 - 16  = 4 */
+    line-height: 20px;
+}
+
+.info button{
+    background-color: #333;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+}

@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0px 40px;
+    background-image: url('./image.png');
+    background-size: cover;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+
+
+.navigate {
+    display: flex;
+    gap: 40px;
+}
+
+.navigate a {
+    color: white;
+    text-decoration: none;
+    /* a hrefni tagidagi chiziqni olib tashlaydi */
+}
+
+.navbar input {
+    padding: 10px;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+::placeholder {
+    color: white;
+}
+
+.container {
+    margin-top: 20px;
+    height: 550px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+    border: 0.5px solid rgb(73, 70, 70);
+    margin-bottom: 40px;
+    padding: 80px 50px;
+
+    display: flex;
+    gap: 100px;
+}
+
+.card {
+    flex: 1;
+    color: white;
+    padding: 40px;
+
+}
+
+h1 {
+    font-size: 48px;
+}
+
+.title {
+    font-size: 54px;
+    margin-top: 100px;
+}
+
+.card p {
+    font-size: 18px;
+}
+.card2{
+    padding: 40px;
+    background-color: rgba(52, 31, 59, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+}
+
+form {
+    padding: 0px 30px;
+}
+
+form h1 {
+    text-align: center;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    border-bottom: 3px solid white;
+}
+form button{
+    width: 100%;
+    padding: 10px;
+    margin-top:30px;
+    font-size: 18px;
+    border: none;
+    background-color: rgb(220, 43, 226);
+    color: white;
+}
+form p{
+    text-align: center;
+    margin-top: 25px;
+}

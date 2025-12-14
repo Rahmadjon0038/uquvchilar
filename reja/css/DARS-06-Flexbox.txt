@@ -1,0 +1,752 @@
+===============================================
+        6-DARS: FLEXBOX LAYOUT
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Flexbox layout tizimini o'rgatish
+- Flex container va flex items xususiyatlari
+- Zamonaviy layout yaratish usullarini ko'rsatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Positioning takrori
+   - Layout muammolari
+
+2. FLEXBOX KIRISH (20 daqiqa)
+   - Flexbox nima va nima uchun
+   - Flex container va flex items
+   - Main axis va cross axis
+
+3. FLEX CONTAINER XUSUSIYATLARI (30 daqiqa)
+   - display: flex
+   - flex-direction
+   - flex-wrap
+   - justify-content
+   - align-items
+   - align-content
+
+4. FLEX ITEMS XUSUSIYATLARI (20 daqiqa)
+   - flex-grow, flex-shrink, flex-basis
+   - flex shorthand
+   - align-self
+   - order
+
+5. AMALIY MASHQ (10 daqiqa)
+
+NAZARIY MATERIAL:
+================
+
+FLEXBOX NIMA?
+============
+Flexbox (Flexible Box Layout) - CSS3 da kiritilgan zamonaviy layout tizimi.
+U elementlarni bir o'lchamda (gorizontal yoki vertikal) tartibga solish uchun ishlatiladi.
+
+FLEXBOX AFZALLIKLARI:
+- Oson alignment va distribution
+- Responsive design uchun ideal
+- Vertical centering oson
+- Equal height columns
+- Order o'zgartirish imkoniyati
+
+ASOSIY TUSHUNCHALAR:
+===================
+
+FLEX CONTAINER:
+display: flex; yoki display: inline-flex; qo'yilgan element
+
+FLEX ITEMS:
+Flex container ning bevosita farzandlari
+
+MAIN AXIS:
+Asosiy yo'nalish (default: gorizontal, chapdan o'ngga)
+
+CROSS AXIS:
+Asosiy yo'nalishga perpendikulyar yo'nalish (default: vertikal, yuqoridan pastga)
+
+       Main Axis
+    ←──────────────→
+    ┌─────┬─────┬─────┐ ↑
+    │  1  │  2  │  3  │ │ Cross
+    └─────┴─────┴─────┘ │ Axis
+                        ↓
+
+FLEX CONTAINER XUSUSIYATLARI:
+============================
+
+1. DISPLAY:
+----------
+.container {
+    display: flex;        /* Block-level flex container */
+    display: inline-flex; /* Inline-level flex container */
+}
+
+2. FLEX-DIRECTION:
+-----------------
+flex-direction: row;         /* Default: chapdan o'ngga */
+flex-direction: row-reverse; /* O'ngdan chapga */
+flex-direction: column;      /* Yuqoridan pastga */
+flex-direction: column-reverse; /* Pastdan yuqoriga */
+
+.container {
+    display: flex;
+    flex-direction: column; /* Vertikal tartib */
+}
+
+3. FLEX-WRAP:
+------------
+flex-wrap: nowrap;    /* Default: hech qachon wrap qilmaydi */
+flex-wrap: wrap;      /* Kerak bo'lsa yangi qatorga o'tadi */
+flex-wrap: wrap-reverse; /* Wrap qiladi, lekin teskari tartibda */
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Responsive behavior */
+}
+
+4. FLEX-FLOW (Shorthand):
+------------------------
+flex-flow: row wrap;          /* flex-direction + flex-wrap */
+flex-flow: column nowrap;
+flex-flow: row-reverse wrap;
+
+5. JUSTIFY-CONTENT (Main axis da alignment):
+-------------------------------------------
+justify-content: flex-start;    /* Default: boshiga */
+justify-content: flex-end;      /* Oxiriga */
+justify-content: center;        /* Markazga */
+justify-content: space-between; /* Oralarda teng masofa */
+justify-content: space-around;  /* Atrofida teng masofa */
+justify-content: space-evenly;  /* Hamma joyda teng masofa */
+
+MISOLLAR:
+/* flex-start */
+[1][2][3]         ___
+
+/* flex-end */
+         ___[1][2][3]
+
+/* center */
+    ___[1][2][3]___
+
+/* space-between */
+[1]_____[2]_____[3]
+
+/* space-around */
+_[1]___[2]___[3]_
+
+/* space-evenly */
+__[1]__[2]__[3]__
+
+6. ALIGN-ITEMS (Cross axis da alignment):
+----------------------------------------
+align-items: stretch;     /* Default: to'liq balandlikni egallaydi */
+align-items: flex-start;  /* Yuqoriga */
+align-items: flex-end;    /* Pastga */
+align-items: center;      /* Markazga */
+align-items: baseline;    /* Text baseline ga */
+
+.container {
+    display: flex;
+    align-items: center; /* Vertikal markazlash */
+    justify-content: center; /* Gorizontal markazlash */
+    height: 200px;
+}
+
+7. ALIGN-CONTENT (Ko'p qatorli wrap uchun):
+------------------------------------------
+align-content: stretch;      /* Default */
+align-content: flex-start;   /* Yuqoriga */
+align-content: flex-end;     /* Pastga */
+align-content: center;       /* Markazga */
+align-content: space-between; /* Oralarda masofa */
+align-content: space-around;  /* Atrofida masofa */
+
+/* Faqat flex-wrap: wrap; bo'lganda ishlaydi */
+
+FLEX ITEMS XUSUSIYATLARI:
+========================
+
+1. FLEX-GROW:
+------------
+flex-grow: 0; /* Default: o'smaydi */
+flex-grow: 1; /* Qolgan joyni teng bo'lishadi */
+flex-grow: 2; /* Ikki baravar ko'p joy oladi */
+
+MISOL:
+.item1 { flex-grow: 1; } /* 1 qism */
+.item2 { flex-grow: 2; } /* 2 qism */
+.item3 { flex-grow: 1; } /* 1 qism */
+/* Umumiy: 4 qism, item2 eng katta */
+
+2. FLEX-SHRINK:
+--------------
+flex-shrink: 1; /* Default: kichrayadi */
+flex-shrink: 0; /* Hech qachon kichraymaydi */
+flex-shrink: 2; /* Tezroq kichrayadi */
+
+3. FLEX-BASIS:
+-------------
+flex-basis: auto;    /* Default: content o'lchamiga qarab */
+flex-basis: 200px;   /* Boshlang'ich o'lcham */
+flex-basis: 20%;     /* Foizda */
+flex-basis: 0;       /* Faqat flex-grow/shrink asosida */
+
+4. FLEX SHORTHAND:
+-----------------
+flex: 1;              /* flex: 1 1 0% */
+flex: 0 1 auto;       /* Default qiymat */
+flex: 2;              /* flex: 2 1 0% */
+flex: 200px;          /* flex: 1 1 200px */
+flex: 1 200px;        /* flex: 1 1 200px */
+flex: 2 2 200px;      /* flex: 2 2 200px */
+
+TEZ-TEZ ISHLATILGANLAR:
+flex: 1;     /* Teng taqsimlash */
+flex: none;  /* flex: 0 0 auto - o'smasin, kichraymasin */
+flex: auto;  /* flex: 1 1 auto - o'sin, kichraysin */
+
+5. ALIGN-SELF:
+-------------
+/* Bitta item uchun align-items ni override qilish */
+align-self: auto;       /* Default: align-items qiymatini oladi */
+align-self: flex-start; /* Yuqoriga */
+align-self: flex-end;   /* Pastga */
+align-self: center;     /* Markazga */
+align-self: baseline;   /* Baseline ga */
+align-self: stretch;    /* Stretch */
+
+6. ORDER:
+--------
+order: 0;   /* Default: source order */
+order: 1;   /* Oxirroq */
+order: -1;  /* Oldinroq */
+
+.item1 { order: 3; }
+.item2 { order: 1; }  /* Birinchi ko'rinadi */
+.item3 { order: 2; }
+/* Ko'rinish tartibi: item2, item3, item1 */
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Flexbox showcase
+------------------------
+HTML:
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Showcase</title>
+    <link rel="stylesheet" href="flexbox.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Flexbox Layout Misollari</h1>
+
+        <!-- Basic Flexbox -->
+        <section class="demo-section">
+            <h2>Asosiy Flexbox</h2>
+            <div class="flex-container basic">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </section>
+
+        <!-- Justify Content -->
+        <section class="demo-section">
+            <h2>Justify Content</h2>
+            
+            <h3>Space Between</h3>
+            <div class="flex-container space-between">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+
+            <h3>Center</h3>
+            <div class="flex-container center">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+
+            <h3>Space Around</h3>
+            <div class="flex-container space-around">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </section>
+
+        <!-- Align Items -->
+        <section class="demo-section">
+            <h2>Align Items</h2>
+            <div class="flex-container align-demo">
+                <div class="flex-item tall">Tall</div>
+                <div class="flex-item">Normal</div>
+                <div class="flex-item short">Short</div>
+            </div>
+        </section>
+
+        <!-- Flex Direction -->
+        <section class="demo-section">
+            <h2>Flex Direction</h2>
+            
+            <h3>Column</h3>
+            <div class="flex-container column">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+        </section>
+
+        <!-- Flex Grow -->
+        <section class="demo-section">
+            <h2>Flex Grow</h2>
+            <div class="flex-container grow-demo">
+                <div class="flex-item grow-1">Grow 1</div>
+                <div class="flex-item grow-2">Grow 2</div>
+                <div class="flex-item grow-1">Grow 1</div>
+            </div>
+        </section>
+
+        <!-- Responsive Cards -->
+        <section class="demo-section">
+            <h2>Responsive Cards</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Card 1</h3>
+                    <p>Bu birinchi card content</p>
+                </div>
+                <div class="card">
+                    <h3>Card 2</h3>
+                    <p>Bu ikkinchi card content. Bu card da ko'proq matn bor.</p>
+                </div>
+                <div class="card">
+                    <h3>Card 3</h3>
+                    <p>Uchinchi card</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <section class="demo-section">
+            <h2>Navigation Menu</h2>
+            <nav class="flex-nav">
+                <div class="nav-brand">Logo</div>
+                <div class="nav-menu">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Services</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button>Login</button>
+                    <button>Sign Up</button>
+                </div>
+            </nav>
+        </section>
+    </div>
+</body>
+</html>
+
+CSS (flexbox.css):
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.demo-section {
+    background: white;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.demo-section h2 {
+    color: #3498db;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+.demo-section h3 {
+    color: #2c3e50;
+    margin: 1rem 0 0.5rem;
+}
+
+/* Basic Flex Container */
+.flex-container {
+    display: flex;
+    background-color: #ecf0f1;
+    border: 2px solid #bdc3c7;
+    border-radius: 4px;
+    padding: 1rem;
+    margin: 1rem 0;
+    min-height: 100px;
+}
+
+.flex-item {
+    background-color: #3498db;
+    color: white;
+    padding: 1rem;
+    margin: 0.25rem;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+    min-width: 80px;
+}
+
+/* Justify Content Examples */
+.space-between {
+    justify-content: space-between;
+}
+
+.center {
+    justify-content: center;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+/* Align Items Demo */
+.align-demo {
+    align-items: center;
+    height: 150px;
+}
+
+.tall {
+    height: 100px;
+    background-color: #e74c3c;
+}
+
+.short {
+    height: 50px;
+    background-color: #2ecc71;
+}
+
+/* Flex Direction */
+.column {
+    flex-direction: column;
+    height: 200px;
+}
+
+/* Flex Grow Demo */
+.grow-demo .grow-1 {
+    flex-grow: 1;
+    background-color: #f39c12;
+}
+
+.grow-demo .grow-2 {
+    flex-grow: 2;
+    background-color: #e67e22;
+}
+
+/* Responsive Cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.card {
+    flex: 1 1 300px; /* Grow, shrink, basis */
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: #666;
+}
+
+/* Navigation */
+.flex-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-menu a:hover {
+    background-color: #34495e;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-actions button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.nav-actions button:first-child {
+    background-color: transparent;
+    color: white;
+    border: 2px solid #3498db;
+}
+
+.nav-actions button:first-child:hover {
+    background-color: #3498db;
+}
+
+.nav-actions button:last-child {
+    background-color: #3498db;
+    color: white;
+}
+
+.nav-actions button:last-child:hover {
+    background-color: #2980b9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .flex-nav {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .nav-menu {
+        order: 2;
+    }
+    
+    .nav-actions {
+        order: 3;
+    }
+    
+    .card-container {
+        flex-direction: column;
+    }
+    
+    .card {
+        flex: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .nav-actions button {
+        width: 100%;
+    }
+}
+
+MASHQ 2: Layout patterns
+-----------------------
+/* Holy Grail Layout with Flexbox */
+.holy-grail {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header, .footer {
+    background: #333;
+    color: white;
+    padding: 1rem;
+}
+
+.main-content {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    flex: 0 0 200px;
+    background: #f4f4f4;
+    padding: 1rem;
+}
+
+.content {
+    flex: 1;
+    padding: 1rem;
+}
+
+/* Perfect Centering */
+.center-everything {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Media Object */
+.media {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.media-object {
+    flex-shrink: 0;
+}
+
+.media-content {
+    flex: 1;
+}
+
+/* Sticky Footer */
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.page-content {
+    flex: 1;
+}
+
+.page-footer {
+    margin-top: auto;
+}
+
+UYGA VAZIFA:
+===========
+"Modern Website Layout" yarating:
+
+TALABLAR:
+1. Layout struktura:
+   - Header: logo + navigation + actions
+   - Hero section: centered content
+   - Features section: 3 cards in row
+   - Testimonials: 2 columns
+   - Footer: 4 columns
+
+2. Flexbox dan foydalaning:
+   - Navigation layout
+   - Card grid (responsive)
+   - Content alignment
+   - Responsive behavior
+
+3. Responsive design:
+   - Desktop: 3 cards per row
+   - Tablet: 2 cards per row  
+   - Mobile: 1 card per row
+   - Navigation collapses
+
+4. Interactive elements:
+   - Hover effects
+   - Smooth transitions
+   - Accessible navigation
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Flex properties ni noto'g'ri items ga qo'yish
+2. Main axis va cross axis ni chalkashtirish
+3. Flex-wrap ni unutish (responsive uchun)
+4. Flex-shrink: 0 ni kerak bo'lganda qo'ymaslik
+5. Order dan ortiqcha foydalanish
+
+FOYDALI MASLAHATLAR:
+===================
+1. Flex: 1 eng keng ishlatiladigan qiymat
+2. Gap property (yangi) margin dan yaxshiroq
+3. Align-items: center vertikal centering uchun
+4. Justify-content: space-between teng taqsimlash uchun
+5. Flex-wrap: wrap responsive behavior uchun
+
+FLEXBOX BEST PRACTICES:
+======================
+1. Navigation uchun flexbox ideal
+2. Card layouts uchun flex-basis ishlatng
+3. Centering uchun justify-content + align-items
+4. Equal height columns uchun align-items: stretch
+5. Media queries bilan flex-direction o'zgartiring
+
+NAZORAT SAVOLLARI:
+=================
+1. Main axis va cross axis nima?
+2. Justify-content va align-items ning farqi?
+3. Flex-grow, flex-shrink, flex-basis nima?
+4. Flex shorthand qanday ishlaydi?
+5. Flexbox va CSS Grid ning farqi?
+
+KEYINGI DARS:
+=============
+CSS Grid Layout - 2D layout system
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- Flexbox Froggy: flexboxfroggy.com (o'yin)
+- CSS-Tricks Flexbox Guide
+- MDN Flexbox documentation
+- Flexbox patterns: flexboxpatterns.com

@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(red, orange);
+    height: 100vh;
+
+}
+
+.container {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.piano {
+    min-height: 200px;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 700px;
+    display: flex;
+    padding-bottom: 6px;
+    overflow: hidden;
+    position: relative;
+    gap: 2px;
+}
+
+
+.progres {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+
+.pianobtn {
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    border-radius: 8px;
+    border: none;
+    text-transform: uppercase;
+    box-shadow: 0 6px 0px rgb(224, 222, 222);
+}
+
+
+
+.topbtn {
+    background-color: #333;
+    transform: translateY(-50px);
+    width: 30px;
+    color: wheat;
+    box-shadow: 0 0px 0px rgb(224, 222, 222);
+
+}
+
+.pianobtn:active {
+    transform: scale(0.97);
+}
+
+.topbtn:active {
+    transform: scale(0.97) translateY(-50px);
+}
+
+.active {
+    transform: scale(0.97);
+}
+
+.ss{
+    color: transparent;
+}

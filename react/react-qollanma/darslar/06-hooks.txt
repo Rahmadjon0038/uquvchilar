@@ -1,0 +1,26 @@
+Dars 6 — Hooks: useState, useEffect va boshqalar
+
+Maqsadlar:
+- useState va useEffect ishlash mantig'ini o'rganish
+- useEffect bilan yon ta'sir (side effect)larni bajarish
+- Bir nechta hooks: useRef, useContext haqida qisqacha tanishtirish
+
+useEffect:
+- Komponent mount bo'lganda yoki dependency o'zgarganda ishga tushadi
+- Tozalash (cleanup) funksiyasini qaytaradi — event listener yoki intervallarni tozalash uchun kerak
+
+Misol (data fetch):
+  import { useState, useEffect } from 'react';
+  function Users() {
+    const [users, setUsers] = useState([]);
+    useEffect(() => {
+      fetch('/api/users')
+        .then(r => r.json())
+        .then(setUsers);
+    }, []); // bo'sh array: faqat bir marta
+    return <ul>{users.map(u => <li key={u.id}>{u.name}</li>)}</ul>;
+  }
+
+Mashq:
+1) useEffect yordamida har 1 sekundda counterni oshiruvchi komponent yozing (va cleanup qiling).
+2) useRef bilan input fieldga fokus qo'yuvchi misol yozing.

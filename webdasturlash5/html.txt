@@ -1,0 +1,480 @@
+HTML DARSLARI - TO'LIQ KURS
+===============================
+
+1-DARS: HTML KIRISH
+==================
+
+HTML nima?
+----------
+- HTML (HyperText Markup Language) - veb sahifalar yaratish uchun ishlatiladigan markup tili
+- HTML teglar (tags) yordamida matnni formatlaydi
+- Barcha veb sahifalar HTML asosida qurilgan
+
+HTML strukturasi:
+----------------
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sahifa nomi</title>
+</head>
+<body>
+    <h1>Sarlavha</h1>
+    <p>Paragraf matni</p>
+</body>
+</html>
+
+Asosiy teglar:
+- <!DOCTYPE html> - HTML5 versiyasini bildiradi
+- <html> - HTML hujjatning boshi va oxiri
+- <head> - meta ma'lumotlar uchun
+- <body> - ko'rinadigan kontent uchun
+
+2-DARS: HTML TEGLAR VA ATRIBUTLAR
+================================
+
+Teg strukturasi:
+---------------
+<teg_nomi atribut="qiymat">Kontent</teg_nomi>
+
+Yopilmaydigan teglar:
+- <br> - yangi satr
+- <hr> - gorizontal chiziq
+- <img> - rasm
+- <input> - kiritish maydoni
+
+Atributlar:
+----------
+- id="noyob_nom" - elementga noyob nom beradi
+- class="sinf_nomi" - CSS uchun sinf nomi
+- style="CSS kod" - inline CSS
+- src="fayl_yo'li" - rasm yoki fayl manzili
+- href="havola" - havolalar uchun
+
+3-DARS: MATN TEGLARI
+====================
+
+Sarlavhalar:
+-----------
+<h1>Eng katta sarlavha</h1>
+<h2>Ikkinchi darajali sarlavha</h2>
+<h3>Uchinchi darajali sarlavha</h3>
+<h4>To'rtinchi darajali sarlavha</h4>
+<h5>Beshinchi darajali sarlavha</h5>
+<h6>Eng kichik sarlavha</h6>
+
+Paragraf va matn:
+----------------
+<p>Oddiy paragraf</p>
+<strong>Qalin matn</strong>
+<em>Kursiv matn</em>
+<u>Chizilgan matn</u>
+<del>O'chirilgan matn</del>
+<mark>Belgilangan matn</mark>
+<small>Kichik matn</small>
+<sub>Pastki indeks</sub>
+<sup>Yuqori indeks</sup>
+
+Maxsus belgilar:
+---------------
+&lt; - <
+&gt; - >
+&amp; - &
+&copy; - ©
+&nbsp; - bo'sh joy
+
+4-DARS: RO'YXATLAR
+==================
+
+Tartibsiz ro'yxat:
+-----------------
+<ul>
+    <li>Birinchi element</li>
+    <li>Ikkinchi element</li>
+    <li>Uchinchi element</li>
+</ul>
+
+Tartibli ro'yxat:
+----------------
+<ol>
+    <li>Birinchi qadam</li>
+    <li>Ikkinchi qadam</li>
+    <li>Uchinchi qadam</li>
+</ol>
+
+Ta'rif ro'yxati:
+---------------
+<dl>
+    <dt>Atama</dt>
+    <dd>Ta'rif</dd>
+    <dt>Boshqa atama</dt>
+    <dd>Uning ta'rifi</dd>
+</dl>
+
+5-DARS: HAVOLALAR VA RASMLAR
+============================
+
+Havolalar:
+----------
+<a href="https://example.com">Tashqi havola</a>
+<a href="sahifa.html">Ichki havola</a>
+<a href="#bo'lim">Sahifa ichidagi havola</a>
+<a href="mailto:email@example.com">Email havola</a>
+<a href="tel:+998901234567">Telefon havola</a>
+
+Havola atributlari:
+------------------
+- target="_blank" - yangi oynada ochish
+- target="_self" - joriy oynada ochish
+- download - faylni yuklash
+
+Rasmlar:
+--------
+<img src="rasm.jpg" alt="Rasm tavsifi" width="300" height="200">
+
+Rasm atributlari:
+----------------
+- src - rasm manzili
+- alt - rasm tavsifi (accessibility uchun)
+- width - kengligi
+- height - balandligi
+- title - hover matn
+
+6-DARS: JADVALLAR
+=================
+
+Oddiy jadval:
+------------
+<table>
+    <tr>
+        <th>Sarlavha 1</th>
+        <th>Sarlavha 2</th>
+    </tr>
+    <tr>
+        <td>Ma'lumot 1</td>
+        <td>Ma'lumot 2</td>
+    </tr>
+</table>
+
+Jadval teglari:
+--------------
+- <table> - jadval konteyner
+- <tr> - qator (table row)
+- <th> - sarlavha katakcha (table header)
+- <td> - ma'lumot katakcha (table data)
+- <thead> - jadval boshi
+- <tbody> - jadval tanasi
+- <tfoot> - jadval oxiri
+
+Jadval atributlari:
+------------------
+- colspan="2" - katakchani yoyish (gorizontal)
+- rowspan="2" - katakchani yoyish (vertikal)
+
+7-DARS: FORMALAR
+================
+
+Asosiy forma:
+------------
+<form action="submit.php" method="post">
+    <label for="ism">Ism:</label>
+    <input type="text" id="ism" name="ism" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    
+    <input type="submit" value="Yuborish">
+</form>
+
+Input turlari:
+-------------
+- text - oddiy matn
+- email - email manzil
+- password - parol
+- number - raqam
+- date - sana
+- time - vaqt
+- file - fayl yuklash
+- checkbox - belgilash katakchasi
+- radio - tanlash tugmasi
+- submit - yuborish tugmasi
+- reset - tozalash tugmasi
+
+Boshqa forma elementlari:
+------------------------
+<textarea rows="4" cols="50">Ko'p qatorli matn</textarea>
+
+<select name="shahar">
+    <option value="toshkent">Toshkent</option>
+    <option value="samarqand">Samarqand</option>
+    <option value="buxoro">Buxoro</option>
+</select>
+
+<button type="button">Oddiy tugma</button>
+
+8-DARS: SEMANTIK TEGLAR (HTML5)
+===============================
+
+Sahifa strukturasi:
+------------------
+<header>Sahifa boshi</header>
+<nav>Navigatsiya</nav>
+<main>Asosiy kontent</main>
+<section>Bo'lim</section>
+<article>Maqola</article>
+<aside>Yon panel</aside>
+<footer>Sahifa oxiri</footer>
+
+Semantik teglar:
+---------------
+- <header> - sahifa yoki bo'lim boshi
+- <nav> - navigatsiya menyusi
+- <main> - asosiy kontent
+- <section> - mantiqiy bo'lim
+- <article> - mustaqil maqola
+- <aside> - qo'shimcha ma'lumot
+- <footer> - sahifa yoki bo'lim oxiri
+- <figure> - rasm bilan matn
+- <figcaption> - rasm tavsifi
+- <details> - qo'shimcha tafsilotlar
+- <summary> - qisqacha mazmun
+
+9-DARS: MULTIMEDIA
+==================
+
+Video:
+------
+<video controls width="400">
+    <source src="video.mp4" type="video/mp4">
+    <source src="video.webm" type="video/webm">
+    Brauzeringiz video qo'llab-quvvatlamaydi.
+</video>
+
+Audio:
+------
+<audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    <source src="audio.ogg" type="audio/ogg">
+    Brauzeringiz audio qo'llab-quvvatlamaydi.
+</audio>
+
+Iframe:
+-------
+<iframe src="https://example.com" width="600" height="400"></iframe>
+
+10-DARS: META TEGLAR VA SEO
+===========================
+
+Head bo'limidagi meta teglar:
+----------------------------
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sahifa tavsifi">
+    <meta name="keywords" content="kalit so'zlar">
+    <meta name="author" content="Muallif nomi">
+    <title>Sahifa sarlavhasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+
+Open Graph (ijtimoiy tarmoqlar uchun):
+-------------------------------------
+<meta property="og:title" content="Sahifa sarlavhasi">
+<meta property="og:description" content="Sahifa tavsifi">
+<meta property="og:image" content="rasm.jpg">
+<meta property="og:url" content="https://example.com">
+
+11-DARS: CSS BILAN INTEGRATSIYA
+===============================
+
+CSS qo'shish usullari:
+---------------------
+1. Inline CSS:
+<p style="color: red; font-size: 16px;">Qizil matn</p>
+
+2. Internal CSS:
+<head>
+<style>
+    p {
+        color: blue;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+3. External CSS:
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+
+CSS selektorlar:
+---------------
+- Tag selector: p { }
+- Class selector: .sinf { }
+- ID selector: #noyob { }
+- Attribute selector: [type="text"] { }
+
+12-DARS: RESPONSIVE DESIGN
+==========================
+
+Viewport meta tegi:
+------------------
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+Media queries:
+-------------
+<style>
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+}
+</style>
+
+Flexbox misoli:
+--------------
+<div style="display: flex; justify-content: space-between;">
+    <div>Element 1</div>
+    <div>Element 2</div>
+    <div>Element 3</div>
+</div>
+
+13-DARS: YAXSHI AMALIYOTLAR
+===========================
+
+Kod yozish qoidalari:
+--------------------
+1. Har doim DOCTYPE e'lon qiling
+2. Teglarni to'g'ri yoping
+3. Kichik harflardan foydalaning
+4. Atributlarni qo'shtirnoq ichiga oling
+5. Alt atributini rasmlarga qo'shing
+6. Semantik teglardan foydalaning
+
+Accessibility (qulaylik):
+------------------------
+- Alt atributlari
+- Label teglari
+- Yaxshi rang kontrastlari  
+- Klaviatura navigatsiyasi
+- Screen reader uchun optimizatsiya
+
+Performance (tezlik):
+--------------------
+- Rasmlarni optimizatsiya qiling
+- CSS va JS fayllarni minify qiling
+- CDN dan foydalaning
+- Lazy loading qo'llang
+
+14-DARS: HTML VALIDATSIYA
+=========================
+
+HTML Validator:
+--------------
+- W3C Markup Validator
+- Online HTML checker toollar
+- Browser developer tools
+
+Keng tarqalgan xatolar:
+----------------------
+1. Yopilmagan teglar
+2. Noto'g'ri yozilgan atributlar
+3. DOCTYPE yo'qligi
+4. Nesting xatolari
+5. Noyob ID atributlarining takrorlanishi
+
+15-DARS: AMALIY LOYIHA
+=====================
+
+To'liq sahifa misoli:
+--------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Veb Saytim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#bosh">Bosh sahifa</a></li>
+                <li><a href="#haqida">Haqimizda</a></li>
+                <li><a href="#aloqa">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="bosh">
+            <h1>Xush kelibsiz!</h1>
+            <p>Bu mening birinchi veb saytim.</p>
+        </section>
+        
+        <section id="haqida">
+            <h2>Haqimizda</h2>
+            <article>
+                <h3>Bizning jamoamiz</h3>
+                <p>Biz professional dasturchilar jamoasimiz.</p>
+            </article>
+        </section>
+        
+        <section id="aloqa">
+            <h2>Biz bilan bog'laning</h2>
+            <form>
+                <label for="ism">Ismingiz:</label>
+                <input type="text" id="ism" name="ism" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="xabar">Xabar:</label>
+                <textarea id="xabar" name="xabar" rows="4" required></textarea>
+                
+                <button type="submit">Yuborish</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Mening Veb Saytim. Barcha huquqlar himoyalangan.</p>
+    </footer>
+</body>
+</html>
+
+XULOSA
+======
+
+HTML o'rganish bosqichlari:
+1. Asosiy teglarni o'rganing
+2. Atributlar bilan tanishish
+3. Semantik teglardan foydalanish
+4. CSS bilan integratsiya
+5. Responsive design
+6. Accessibility qoidalari
+7. Performance optimizatsiya
+
+Keyingi qadamlar:
+- CSS chuqur o'rganish
+- JavaScript bilan dinamik sahifalar
+- Backend texnologiyalar
+- Framework va kutubxonalar
+
+Foydali manbalar:
+- MDN Web Docs
+- W3Schools
+- HTML5 spetsifikatsiyasi
+- Can I Use - brauzer qo'llab-quvvatlash ma'lumotlari
+
+AMALIYOT MASHQLARI
+==================
+
+1-mashq: Oddiy sahifa yarating
+2-mashq: Forma yarating
+3-mashq: Jadval bilan ishlang
+4-mashq: Multimedia qo'shing
+5-mashq: Responsive dizayn yarating
+
+HTML o'rganish davom ettirilsin! Omad!

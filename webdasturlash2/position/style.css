@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    border: 3px solid red;
+    width: 1000px;
+    margin: 20px auto;
+    height: 300px;
+    position: relative;
+    padding: 20px;
+}
+
+.card {
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 0;
+    z-index: 0;
+}
+.card1 {
+    background-color: orange;
+    width: 140px;
+    height: 140px;
+    position: absolute;
+    z-index: 10;
+    right: -10px;
+}   
+.card2 {
+    background-color: red;
+    width: 160px;
+    height: 160px;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+}
+nav{
+    background-color: blue;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    z-index: 9999;
+}
+.fixed{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+}

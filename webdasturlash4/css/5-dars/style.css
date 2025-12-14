@@ -1,0 +1,83 @@
+.text {
+    color: red;
+    text-align: center;
+}
+
+.paragrif {
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+.box {
+    background-color: rgb(45, 90, 252);
+    color: white;
+    font-size: 20px;
+    /* padding elementni ichidan chegarasigacha masofa */
+    padding: 10px;
+
+}
+
+.box2 {
+    background-color: rgb(45, 90, 252);
+    color: white;
+    font-size: 20px;
+    margin: 50px;
+
+    /* padding elementni tashqi tarafidan ekran chetigacha bolgan masofa */
+
+    padding: 20px;
+}
+
+.btn {
+    font-size: 20px;
+    padding: 20px;
+    background-color: rgb(45, 90, 252);
+    color: white;
+    margin: 100px;
+    border-radius: 10px;
+}
+
+.box3 {
+    background-color: rgb(45, 90, 252);
+    color: white;
+
+    /*  padding-left faqat chapdan masofa tashlash */
+    padding-left: 30px;
+
+    /*  padding-top faqat tepedab masofa tashlash */
+    padding-top: 20px;
+
+    /*  padding-bottom faqat pastdan masofa tashlash */
+    padding-bottom: 30px;
+
+    /*  padding-right faqat ongdan masofa tashlash */
+    padding-right: 200px;
+
+    /* ikkita qiymat 1-chisi tepe va pastdan oladi 2-chisi ong va chapdan */
+    padding: 20px 100px;
+
+    /* top right bottm left */
+    /* top = tepa */
+    /* right = o'ng */
+    /* bottom = past */
+    /*left = chap */
+
+    padding: 20px 100px 20px 10px;
+
+    /* ------------------- MARGIN -------------- */
+
+    /* margin-left: 100px;
+    margin-right: 100px;
+
+    margin-top: 40px;
+    margin-bottom: 100px; */
+
+    margin: 20px 100px 40px 300px;
+}
+
+.box4 {
+    margin: 40px;
+    padding: 20px;
+    border: 5px solid green;
+    border-radius: 20px;
+}

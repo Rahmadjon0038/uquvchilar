@@ -1,0 +1,176 @@
+===============================================
+        2-DARS: MATN ELEMENTLARI VA FORMATLASH
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Turli xil sarlavha darajalarini o'rgatish
+- Matn formatlash elementlarini o'zlashtirish
+- Semantik teglardan foydalanishni o'rgatish
+
+DARS REJASI:
+============
+
+1. OLDINGI DARSNI TAKRORLASH (10 daqiqa)
+   - HTML asosiy struktura
+   - Birinchi fayl yaratish
+
+2. NAZARIY QISM (25 daqiqa)
+   - Sarlavha elementlari (h1-h6)
+   - Matn formatlash teglari
+   - Semantik vs vizual formatlash
+
+3. AMALIY QISM (45 daqiqa)
+   - Sarlavhalar bilan ishlash
+   - Matnni formatlash
+   - Maqola sahifasi yaratish
+
+4. MUSTAHKAMLASH (10 daqiqa)
+   - Xatolarni tuzatish
+   - Savol-javob
+
+NAZARIY MATERIAL:
+================
+
+SARLAVHA ELEMENTLARI (H1-H6):
+============================
+HTML da 6 xil sarlavha darajasi mavjud:
+
+<h1>Eng muhim sarlavha</h1>      - Sahifaning asosiy sarlavhasi
+<h2>Ikkinchi daraja sarlavha</h2> - Bo'lim sarlavhasi
+<h3>Uchinchi daraja</h3>         - Kichik bo'lim
+<h4>To'rtinchi daraja</h4>       - Sub-bo'lim
+<h5>Beshinchi daraja</h5>        - Kichik sub-bo'lim
+<h6>Oltinchi daraja</h6>         - Eng kichik sarlavha
+
+MUHIM QOIDALAR:
+- Har sahifada faqat BITTA h1 bo'lishi kerak
+- Sarlavhalar ketma-ketlikda bo'lishi kerak (h1 dan keyin h3 emas, h2)
+- Sarlavhalar mazmunni aks ettirishi kerak
+
+MATN FORMATLASH ELEMENTLARI:
+===========================
+
+ASOSIY FORMATLASH:
+-----------------
+<p>Paragraf - matnning asosiy bloki</p>
+<br>        - Qator uzilishi (yopuvchi teg yo'q)
+<hr>        - Gorizontal chiziq (yopuvchi teg yo'q)
+
+SEMANTIK FORMATLASH (TAVSIYA ETILADI):
+------------------------------------
+<strong>Muhim matn</strong>      - Juda muhim (odatda qalin)
+<em>Urg'u berilgan matn</em>     - Urg'u (odatda kursiv)
+<mark>Belgilangan matn</mark>    - Ajratilgan (sariq fon)
+<small>Kichik matn</small>       - Kichik o'lchamda
+<del>O'chirilgan matn</del>      - Chizib tashlangan
+<ins>Qo'shilgan matn</ins>       - Pastki chiziq bilan
+
+VIZUAL FORMATLASH (KAM ISHLATILADI):
+----------------------------------
+<b>Qalin matn</b>               - Faqat qalin ko'rinish
+<i>Kursiv matn</i>              - Faqat kursiv ko'rinish
+<u>Chizilgan matn</u>           - Pastki chiziq
+
+MAXSUS BELGILAR:
+===============
+&lt;     - < belgisi
+&gt;     - > belgisi
+&amp;    - & belgisi
+&quot;   - " belgisi
+&apos;  - ' belgisi
+&nbsp;  - Bo'sh joy
+&copy;  - © belgisi
+
+BLOK vs INLINE ELEMENTLAR:
+=========================
+
+BLOK ELEMENTLAR (yangi qatordan boshlanadi):
+- <h1> - <h6>
+- <p>
+- <div>
+- <hr>
+
+INLINE ELEMENTLAR (qator ichida):
+- <strong>
+- <em>
+- <span>
+- <br>
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Sarlavhalar ierarxiyasi
+-------------------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Maqola</title>
+</head>
+<body>
+    <h1>HTML o'rganish</h1>
+    
+    <h2>1-bob: Kirish</h2>
+    <p>HTML veb-sahifalar yaratish uchun eng asosiy til hisoblanadi.</p>
+    
+    <h3>1.1 HTML tarixi</h3>
+    <p>HTML 1991 yilda Tim Berners-Lee tomonidan yaratilgan.</p>
+    
+    <h3>1.2 HTML versiyalari</h3>
+    <p>Hozirda HTML5 versiyasi ishlatiladi.</p>
+    
+    <h2>2-bob: Asosiy elementlar</h2>
+    <p>HTML da ko'plab elementlar mavjud.</p>
+</body>
+</html>
+
+MASHQ 2: Matn formatlash
+-----------------------
+<p>Bu <strong>juda muhim</strong> ma'lumot.</p>
+<p>Kitob nomi: <em>"HTML asoslari"</em></p>
+<p>Bu <mark>ajratilgan matn</mark> hisoblanadi.</p>
+<p>Eski narx: <del>100 000 so'm</del> Yangi narx: <ins>80 000 so'm</ins></p>
+<p><small>Bu kichik print matni</small></p>
+
+MASHQ 3: To'liq maqola sahifasi
+------------------------------
+Talabalar "O'zbekiston" mavzusida to'liq maqola yozadilar:
+- Asosiy sarlavha (h1)
+- 3 ta bo'lim (h2)
+- Har bo'limda kichik mavzular (h3)
+- Formatlangan matn paragraflari
+
+UYGA VAZIFA:
+===========
+"Mening kundalik rejam" sahifasini yarating:
+1. Asosiy sarlavha: "Mening kundalik rejam"
+2. 4 ta bo'lim: Ertalab, Tushdan keyin, Kechqurun, Tunda
+3. Har bo'limda kamida 2 ta kichik reja
+4. Muhim vaqtlarni <strong> bilan ajrating
+5. Ixtiyoriy ishlarni <em> bilan belgilang
+
+TEZ-TEZ UCHRAYDIGAN XATOLAR:
+===========================
+1. h1 dan keyin h3 ishlatish (h2 ni o'tkazib yuborish)
+2. Har sahifada bir necha h1 ishlatish
+3. <br> ni paragraf o'rniga ishlatish
+4. Semantik teglar o'rniga faqat vizual teglar ishlatish
+
+NAZORAT SAVOLLARI:
+=================
+1. h1 va h2 o'rtasidagi farq nima?
+2. <strong> va <b> ning farqi nimada?
+3. Qanday qilib < belgisini sahifada ko'rsatish mumkin?
+4. Blok va inline elementlar orasidagi farq nima?
+
+KEYINGI DARS:
+=============
+Ro'yxatlar va havolalar - tartibli, tartibsiz ro'yxatlar va linklar yaratish
+
+FOYDALI MASLAHATLAR:
+===================
+1. Har doim semantik teglardan foydalaning
+2. Sarlavhalar ierarxiyasini saqlang
+3. Paragraflarni mantiqiy ravishda ajrating
+4. Maxsus belgilarni to'g'ri yozing

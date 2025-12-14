@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(28, 53, 65);
+}
+
+.nav {
+    color: white;
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    padding: 20px;
+    align-items: center;
+}
+
+.nav p {
+    font-size: 12px;
+    flex-direction: column;
+}
+
+.nav p:hover {
+    cursor: pointer;
+    border-bottom: 0.5px solid white;
+}
+
+.nav img {
+    width: 24px;
+}
+
+.nav i {
+    font-size: 20px;
+}
+
+.nav .hoverclas {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.nav .hoverclas:hover {
+    background-color: slategray;
+}
+
+.user {
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    border: 4px solid slategray;
+}
+
+.user img {
+    border-radius: 50%;
+
+}
+
+
+.title {
+    width: 30%;
+    height: 120px;
+    margin: 0 auto;
+    display: block;
+    object-fit: cover;
+    margin-top: 50px;
+}
+
+.inputs {
+    width: 800px;
+    margin: 30px auto;
+    border: 1px solid white;
+
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+.inputs img {
+    width: 20px;
+}
+
+.inputs input {
+    padding: 14px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+.inputs i {
+    color: slategray;
+}
+
+.inputs span {
+    margin-left: 10px;
+    width: 24px;
+    height: 24px;
+}
+
+.inputs span img {
+    width: 100%;
+    height: 100%;
+}
+
+.icons {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.card:hover {
+    background-color: slategray;
+    border-radius: 4px;
+}
+
+.card i {
+    font-size: 44px;
+    text-align: center;
+}
+
+.fa-instagram {
+    color: rgb(182, 0, 195);
+}
+
+.fa-telegram {
+    color: cyan;
+}
+
+.fa-youtube {
+    color: red;
+}
+
+.card p {
+    margin-top: 5px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    display: flex;
+    justify-content: end;
+    margin: 120px 20px 0 0;
+}
+
+.btn button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    background-color: rgb(19, 128, 128);
+    border: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

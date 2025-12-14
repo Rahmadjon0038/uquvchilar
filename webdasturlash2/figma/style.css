@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+nav {
+    background-color: #F9FBFF;
+    padding: 20px 120px 10px 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navigate a {
+    margin-left: 40px;
+    color: #0D1820;
+    text-decoration: none;
+}
+
+.navigate a:hover {
+    color: #002C8E;
+}
+
+.phone {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #002C8E;
+    cursor: pointer;
+}
+
+.number {
+    color: #002C8E;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.matn {
+    color: #5f6163;
+}
+
+.phone button {
+    background-color: #002C8E;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.5s;
+}
+.phone  button:hover{
+    background-color: #083eb0;
+    cursor: pointer;
+}
+
+.phone  button:active{
+    background-color: red;
+    cursor: pointer;
+}
+.contact {
+    background-color: #F9FBFF;
+    padding: 10px 120px 20px 120px;
+
+    display: flex;
+    gap: 6px;
+}
+.contact p{
+    color: #606981;
+}
+.contact .cont{
+    color: black;
+}

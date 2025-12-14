@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        box-sizing: border-box;
+    }
+
+    body {
+        
+    }
+    
+    .dark {
+        background-color: black;
+        color: white;
+    }
+
+    .contaiter {
+        box-shadow: 0 0 10px silver;
+        padding: 55px;
+        margin: 20px;
+        border-radius: 10px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 50px;
+        min-height: 300px;
+    }
+
+    .kino {
+        border: 3px solid rgb(152, 152, 152);
+        padding: 10px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .kino:hover {
+        transform: scale(1.05);
+    }
+
+    .kino img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .wrapper select {
+        outline: none;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .wrapper select option {
+        border: 1px solid red;
+        border-radius: 10px;
+    }
+
+    nav {
+        padding: 10px 20px;
+        margin: 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px silver;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+</style>
+
+<body>
+    <nav>
+        <div>
+            <h1>Kinolar</h1>
+            <div class="wrapper">
+                <select id="selectJanr" onclick="getSelectData()">
+                    <option value="barchasi">barchasi</option>
+                    <option value="Fantastika / Komediya">Fantastika / Komediya</option>
+                    <option value="Fantastika / Aksiya">Fantastika / Aksiya</option>
+                    <option value="Ilmiy fantastika / Sarguzasht">Ilmiy fantastika / Sarguzasht</option>
+                    <option value="Aksiya / Triller">Aksiya / Triller</option>
+                    <option value="Aksiya / Video o‘yin">Aksiya / Video o‘yin</option>
+                    <option value="Anime / Drama">Anime / Drama</option>
+                </select>
+            </div>
+        </div>
+        <div id="darkmode">
+            <i class="fa-solid fa-moon"></i>
+        </div>
+    </nav>
+
+    <div class="contaiter" id="contaiter">
+    </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>

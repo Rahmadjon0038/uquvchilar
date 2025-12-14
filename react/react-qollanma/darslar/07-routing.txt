@@ -1,0 +1,30 @@
+Dars 7 — Routing (React Router)
+
+Maqsadlar:
+- React Router bilan sahifalar orasida yo'naltirish
+- Nested routes va Link, NavLink ishlatish
+- URL parametrlar va query stringlar
+
+O'rnatish:
+  npm install react-router-dom
+
+Oddiy misol:
+  import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+  function App() {
+    return (
+      <BrowserRouter>
+        <nav>
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+        </nav>
+        <Routes>
+          <Route path="/" element={<Home/>} />
+          <Route path="/about" element={<About/>} />
+        </Routes>
+      </BrowserRouter>
+    );
+  }
+
+Mashq:
+1) Blog post ro'yxati sahifasi va post detallarini ko'rsatadigan sahifa yaratish — URL: /post/:id
+2) NavLink yordamida aktiv linkni stiling.

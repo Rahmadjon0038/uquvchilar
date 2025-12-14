@@ -1,0 +1,1075 @@
+===============================================
+        12-DARS: FINAL PROJECT VA REVIEW
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Barcha o'rganilgan CSS bilimlarini birlashtirish
+- Real loyiha yaratish
+- Best practices ni qo'llash
+- Portfolio tayyorlash
+
+DARS REJASI:
+============
+
+1. KURS TAKRORI (15 daqiqa)
+   - Asosiy CSS concepts
+   - Advanced techniques
+   - Modern features
+
+2. LOYIHA TALABLARI (10 daqiqa)
+   - Project requirements
+   - Technical specifications
+   - Evaluation criteria
+
+3. LOYIHA ISHLAB CHIQISH (50 daqiqa)
+   - Planning va wireframing
+   - Code implementation
+   - Testing va optimization
+
+4. CODE REVIEW (10 daqiqa)
+   - Code quality assessment
+   - Best practices check
+   - Performance review
+
+5. YAKUNIY TAHLIL (5 daqiqa)
+   - Course summary
+   - Next steps
+   - Resources
+
+KURS TAKRORI:
+=============
+
+CSS ASOSLARI:
+============
+✅ **1-dars: CSS Kirish**
+   - CSS syntax va qoidalar
+   - Selectors va specificity
+   - CSS qo'shish usullari
+   - Browser developer tools
+
+✅ **2-dars: Selektorlar va Meros**
+   - Element, class, ID selectors
+   - Pseudo-classes va pseudo-elements
+   - Combinators
+   - Inheritance va cascade
+
+✅ **3-dars: Ranglar, Matn va Shriftlar**
+   - Color values (hex, rgb, hsl)
+   - Typography properties
+   - Font loading va optimization
+   - Text effects
+
+✅ **4-dars: Box Model**
+   - Content, padding, border, margin
+   - Box-sizing property
+   - Width va height calculations
+   - Collapsing margins
+
+✅ **5-dars: Positioning**
+   - Static, relative, absolute, fixed, sticky
+   - Z-index va stacking context
+   - Floats va clearing
+   - Basic layout patterns
+
+MODERN LAYOUT:
+=============
+✅ **6-dars: Flexbox**
+   - Flex container va flex items
+   - Main axis va cross axis
+   - Flex properties (grow, shrink, basis)
+   - Alignment va distribution
+
+✅ **7-dars: CSS Grid**
+   - 2D layout system
+   - Grid tracks, cells, areas
+   - Explicit va implicit grid
+   - Grid template areas
+
+✅ **8-dars: Responsive Design**
+   - Mobile-first approach
+   - Media queries
+   - Viewport meta tag
+   - Flexible images va typography
+
+ADVANCED FEATURES:
+=================
+✅ **9-dars: Animations va Transitions**
+   - CSS transitions
+   - Keyframe animations
+   - Transform functions
+   - Performance optimization
+
+✅ **10-dars: Advanced CSS3**
+   - CSS custom properties
+   - Modern functions (clamp, min, max)
+   - CSS shapes va filters
+   - Blend modes
+
+✅ **11-dars: CSS Preprocessors**
+   - Sass/SCSS syntax
+   - Variables, mixins, functions
+   - File organization
+   - Build tools
+
+FINAL PROJECT TALABLARI:
+=======================
+
+LOYIHA: "MODERN PORTFOLIO WEBSITE"
+=================================
+
+TEXNIK TALABLAR:
+===============
+
+1. **HTML Structure**
+   - Semantic HTML5 elements
+   - Accessible markup
+   - SEO-friendly structure
+   - Valid HTML
+
+2. **CSS Architecture**
+   - SCSS preprocessing
+   - Component-based organization
+   - CSS custom properties
+   - Mobile-first responsive design
+
+3. **Layout Requirements**
+   - CSS Grid main layout
+   - Flexbox for components
+   - Responsive navigation
+   - Smooth scrolling
+
+4. **Interactive Elements**
+   - CSS animations va transitions
+   - Hover effects
+   - Form styling
+   - Loading states
+
+5. **Performance**
+   - Optimized CSS
+   - Minimal dependencies
+   - Fast loading
+   - Cross-browser compatibility
+
+6. **Modern Features**
+   - CSS shapes
+   - Blend modes yoki filters
+   - CSS variables theming
+   - Advanced selectors
+
+LOYIHA TUZILISHI:
+================
+
+SECTIONS:
+--------
+1. **Header/Navigation**
+   - Logo
+   - Responsive navigation
+   - Theme toggle (optional)
+
+2. **Hero Section**
+   - Introduction
+   - Call-to-action
+   - Background effects
+
+3. **About Section**
+   - Personal information
+   - Skills showcase
+   - Professional photo
+
+4. **Portfolio/Projects**
+   - Project cards
+   - Category filtering (CSS only)
+   - Hover effects
+
+5. **Services/Skills**
+   - Service cards
+   - Progress bars/charts
+   - Icons va graphics
+
+6. **Testimonials** (optional)
+   - Client reviews
+   - Carousel effect
+
+7. **Contact**
+   - Contact form
+   - Contact information
+   - Map integration (optional)
+
+8. **Footer**
+   - Social links
+   - Copyright
+   - Additional navigation
+
+SCSS ARCHITECTURE:
+=================
+
+FILE STRUCTURE:
+--------------
+```
+project/
+├── index.html
+├── scss/
+│   ├── abstracts/
+│   │   ├── _variables.scss
+│   │   ├── _mixins.scss
+│   │   └── _functions.scss
+│   ├── base/
+│   │   ├── _reset.scss
+│   │   ├── _typography.scss
+│   │   └── _base.scss
+│   ├── components/
+│   │   ├── _buttons.scss
+│   │   ├── _cards.scss
+│   │   ├── _forms.scss
+│   │   └── _navigation.scss
+│   ├── layout/
+│   │   ├── _header.scss
+│   │   ├── _footer.scss
+│   │   └── _sections.scss
+│   ├── pages/
+│   │   └── _home.scss
+│   └── main.scss
+├── css/
+│   └── style.css (compiled)
+├── js/
+│   └── main.js (minimal JS)
+└── assets/
+    └── images/
+```
+
+LOYIHA NAMUNASI:
+===============
+
+HTML STRUCTURE:
+--------------
+```html
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Web Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <a href="#" class="nav__logo">JD</a>
+                </div>
+                
+                <button class="nav__toggle" id="nav-toggle">
+                    <span class="nav__hamburger"></span>
+                    <span class="nav__hamburger"></span>
+                    <span class="nav__hamburger"></span>
+                </button>
+                
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link nav__link--active">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">About</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#portfolio" class="nav__link">Portfolio</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#services" class="nav__link">Services</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        Salom, men <span class="hero__name">John Doe</span>
+                    </h1>
+                    <p class="hero__subtitle">Frontend Developer & UI/UX Designer</p>
+                    <p class="hero__description">
+                        Men zamonaviy va foydalanuvchilar uchun qulay web-saytlar yarataman
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#portfolio" class="btn btn--primary">Mening ishlarim</a>
+                        <a href="#contact" class="btn btn--outline">Aloqa</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__image-wrapper">
+                        <img src="assets/images/hero-image.jpg" alt="John Doe" class="hero__img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__shapes">
+            <div class="hero__shape hero__shape--1"></div>
+            <div class="hero__shape hero__shape--2"></div>
+            <div class="hero__shape hero__shape--3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section__title">Men haqimda</h2>
+            <p class="section__subtitle">Professional background</p>
+            
+            <div class="about__content">
+                <div class="about__text">
+                    <p class="about__description">
+                        Men 5+ yillik tajribaga ega Frontend Developer man. 
+                        HTML, CSS, JavaScript va zamonaviy frameworklar bilan ishlashni yaxshi bilaman.
+                    </p>
+                    
+                    <div class="about__info">
+                        <div class="about__info-item">
+                            <span class="about__info-label">Ism:</span>
+                            <span class="about__info-value">John Doe</span>
+                        </div>
+                        <div class="about__info-item">
+                            <span class="about__info-label">Email:</span>
+                            <span class="about__info-value">john@example.com</span>
+                        </div>
+                        <div class="about__info-item">
+                            <span class="about__info-label">Telefon:</span>
+                            <span class="about__info-value">+998 90 123 45 67</span>
+                        </div>
+                        <div class="about__info-item">
+                            <span class="about__info-label">Joylashuv:</span>
+                            <span class="about__info-value">Toshkent, O'zbekiston</span>
+                        </div>
+                    </div>
+                    
+                    <a href="assets/cv.pdf" class="btn btn--primary" download>CV yuklash</a>
+                </div>
+                
+                <div class="about__skills">
+                    <h3 class="about__skills-title">Texnik ko'nikmalar</h3>
+                    <div class="skills">
+                        <div class="skill">
+                            <div class="skill__info">
+                                <span class="skill__name">HTML/CSS</span>
+                                <span class="skill__percentage">95%</span>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="skill__progress" style="--skill-width: 95%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill">
+                            <div class="skill__info">
+                                <span class="skill__name">JavaScript</span>
+                                <span class="skill__percentage">85%</span>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="skill__progress" style="--skill-width: 85%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill">
+                            <div class="skill__info">
+                                <span class="skill__name">React</span>
+                                <span class="skill__percentage">80%</span>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="skill__progress" style="--skill-width: 80%;"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill">
+                            <div class="skill__info">
+                                <span class="skill__name">Node.js</span>
+                                <span class="skill__percentage">70%</span>
+                            </div>
+                            <div class="skill__bar">
+                                <div class="skill__progress" style="--skill-width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section" id="portfolio">
+        <div class="container">
+            <h2 class="section__title">Mening ishlarim</h2>
+            <p class="section__subtitle">Recent projects</p>
+            
+            <div class="portfolio__filters">
+                <button class="portfolio__filter portfolio__filter--active" data-filter="all">Barchasi</button>
+                <button class="portfolio__filter" data-filter="web">Web</button>
+                <button class="portfolio__filter" data-filter="mobile">Mobile</button>
+                <button class="portfolio__filter" data-filter="design">Design</button>
+            </div>
+            
+            <div class="portfolio__grid">
+                <article class="portfolio__item" data-category="web">
+                    <div class="portfolio__image">
+                        <img src="assets/images/project1.jpg" alt="Project 1" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <div class="portfolio__buttons">
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-eye"></i>
+                                </a>
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio__content">
+                        <h3 class="portfolio__title">E-commerce Website</h3>
+                        <p class="portfolio__description">Modern online do'kon</p>
+                        <div class="portfolio__tech">
+                            <span class="portfolio__tag">HTML</span>
+                            <span class="portfolio__tag">CSS</span>
+                            <span class="portfolio__tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="portfolio__item" data-category="mobile">
+                    <div class="portfolio__image">
+                        <img src="assets/images/project2.jpg" alt="Project 2" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <div class="portfolio__buttons">
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-eye"></i>
+                                </a>
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio__content">
+                        <h3 class="portfolio__title">Mobile App UI</h3>
+                        <p class="portfolio__description">iOS va Android dizayn</p>
+                        <div class="portfolio__tech">
+                            <span class="portfolio__tag">Figma</span>
+                            <span class="portfolio__tag">React Native</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="portfolio__item" data-category="design">
+                    <div class="portfolio__image">
+                        <img src="assets/images/project3.jpg" alt="Project 3" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <div class="portfolio__buttons">
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-eye"></i>
+                                </a>
+                                <a href="#" class="portfolio__button">
+                                    <i class="icon-dribbble"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio__content">
+                        <h3 class="portfolio__title">Brand Identity</h3>
+                        <p class="portfolio__description">Logo va brand dizayn</p>
+                        <div class="portfolio__tech">
+                            <span class="portfolio__tag">Illustrator</span>
+                            <span class="portfolio__tag">Photoshop</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Qo'shimcha projectlar... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section__title">Xizmatlar</h2>
+            <p class="section__subtitle">What I offer</p>
+            
+            <div class="services__grid">
+                <div class="service">
+                    <div class="service__icon">
+                        <i class="icon-code"></i>
+                    </div>
+                    <h3 class="service__title">Web Development</h3>
+                    <p class="service__description">
+                        Zamonaviy texnologiyalar yordamida responsive va tez ishlaydigan web-saytlar yarataman
+                    </p>
+                </div>
+                
+                <div class="service">
+                    <div class="service__icon">
+                        <i class="icon-mobile"></i>
+                    </div>
+                    <h3 class="service__title">Mobile Development</h3>
+                    <p class="service__description">
+                        iOS va Android uchun cross-platform mobile ilovalar ishlab chiqaman
+                    </p>
+                </div>
+                
+                <div class="service">
+                    <div class="service__icon">
+                        <i class="icon-design"></i>
+                    </div>
+                    <h3 class="service__title">UI/UX Design</h3>
+                    <p class="service__description">
+                        Foydalanuvchi-friendly va chiroyli interfeys dizaynlarini yarataman
+                    </p>
+                </div>
+                
+                <div class="service">
+                    <div class="service__icon">
+                        <i class="icon-seo"></i>
+                    </div>
+                    <h3 class="service__title">SEO Optimization</h3>
+                    <p class="service__description">
+                        Saytingizni qidiruv tizimlarida yuqori o'rinlarga chiqaraman
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section__title">Aloqa</h2>
+            <p class="section__subtitle">Get in touch</p>
+            
+            <div class="contact__content">
+                <div class="contact__info">
+                    <h3 class="contact__info-title">Menga murojaat qiling</h3>
+                    <p class="contact__info-description">
+                        Loyiha haqida gaplashish yoki savol berish uchun bog'laning
+                    </p>
+                    
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="icon-phone"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4 class="contact__detail-title">Telefon</h4>
+                                <span class="contact__detail-value">+998 90 123 45 67</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="icon-email"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4 class="contact__detail-title">Email</h4>
+                                <span class="contact__detail-value">john@example.com</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__detail">
+                            <div class="contact__detail-icon">
+                                <i class="icon-location"></i>
+                            </div>
+                            <div class="contact__detail-info">
+                                <h4 class="contact__detail-title">Manzil</h4>
+                                <span class="contact__detail-value">Toshkent, O'zbekiston</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__social">
+                        <a href="#" class="contact__social-link">
+                            <i class="icon-github"></i>
+                        </a>
+                        <a href="#" class="contact__social-link">
+                            <i class="icon-linkedin"></i>
+                        </a>
+                        <a href="#" class="contact__social-link">
+                            <i class="icon-twitter"></i>
+                        </a>
+                        <a href="#" class="contact__social-link">
+                            <i class="icon-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact__form">
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Ismingiz" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <input type="email" class="form__input" placeholder="Email manzilingiz" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Mavzu" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <textarea class="form__textarea" rows="5" placeholder="Xabaringiz" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">
+                        Xabar yuborish
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <h3 class="footer__title">John Doe</h3>
+                    <p class="footer__description">Frontend Developer</p>
+                </div>
+                
+                <div class="footer__links">
+                    <a href="#home" class="footer__link">Home</a>
+                    <a href="#about" class="footer__link">About</a>
+                    <a href="#portfolio" class="footer__link">Portfolio</a>
+                    <a href="#contact" class="footer__link">Contact</a>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">
+                        <i class="icon-github"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="icon-linkedin"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="icon-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 John Doe. Barcha huquqlar himoyalangan.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+```
+
+SCSS VARIABLES (_variables.scss):
+=================================
+```scss
+// Colors
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #17a2b8;
+  --light-color: #f8f9fa;
+  --dark-color: #212529;
+  --white: #ffffff;
+  --black: #000000;
+  
+  // Gradients
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  
+  // Typography
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-secondary: 'Poppins', sans-serif;
+  --font-family-mono: 'Fira Code', 'Consolas', monospace;
+  
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+  
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+  
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+  
+  // Spacing
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 2.5rem;
+  --spacing-3xl: 3rem;
+  --spacing-4xl: 4rem;
+  --spacing-5xl: 5rem;
+  
+  // Layout
+  --container-width: 1200px;
+  --container-padding: var(--spacing-md);
+  --section-padding: var(--spacing-4xl);
+  
+  // Border
+  --border-width: 1px;
+  --border-color: #e9ecef;
+  --border-radius-sm: 0.25rem;
+  --border-radius: 0.375rem;
+  --border-radius-lg: 0.5rem;
+  --border-radius-xl: 0.75rem;
+  --border-radius-2xl: 1rem;
+  --border-radius-full: 9999px;
+  
+  // Shadows
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  
+  // Transitions
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  
+  // Breakpoints
+  --breakpoint-xs: 475px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  
+  // Z-index
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+// Dark theme (optional)
+[data-theme="dark"] {
+  --primary-color: #0d6efd;
+  --light-color: #2d3748;
+  --dark-color: #e2e8f0;
+  --white: #1a202c;
+  --black: #f7fafc;
+  --border-color: #4a5568;
+}
+```
+
+BAHOLASH MEZONLARI:
+==================
+
+TEXNIK JIHATLAR (70%):
+=====================
+1. **HTML Quality (15%)**
+   - Semantic markup
+   - Accessibility
+   - Valid HTML
+   - SEO optimization
+
+2. **CSS Architecture (20%)**
+   - SCSS organization
+   - Component structure
+   - Code reusability
+   - Naming conventions
+
+3. **Responsive Design (15%)**
+   - Mobile-first approach
+   - Proper breakpoints
+   - Flexible layouts
+   - Cross-device testing
+
+4. **Modern CSS Features (20%)**
+   - CSS Grid/Flexbox
+   - Custom properties
+   - Advanced selectors
+   - Animations/transitions
+
+VIZUAL JIHATLAR (20%):
+=====================
+1. **Design Quality (10%)**
+   - Visual hierarchy
+   - Color scheme
+   - Typography
+   - Layout consistency
+
+2. **User Experience (10%)**
+   - Navigation usability
+   - Loading performance
+   - Interactive elements
+   - Content organization
+
+PERFORMANCE (10%):
+=================
+1. **Code Optimization**
+   - CSS minification
+   - Image optimization
+   - Efficient selectors
+   - Minimal dependencies
+
+2. **Loading Speed**
+   - Fast rendering
+   - Smooth animations
+   - Resource optimization
+
+CODE REVIEW CHECKLIST:
+=====================
+
+HTML:
+----
+- [ ] Semantic HTML5 elements ishlatilganmi?
+- [ ] Alt attributes barcha rasmlarda bormi?
+- [ ] Form labels to'g'ri bog'langanmi?
+- [ ] Heading hierarchy mantiqli tartiblimi?
+- [ ] ARIA attributes kerak joylarda qo'shilganmi?
+
+CSS/SCSS:
+--------
+- [ ] Mobile-first approach qo'llanilganmi?
+- [ ] CSS Grid va Flexbox to'g'ri ishlatilganmi?
+- [ ] Variables va mixins samarali ishlatilganmi?
+- [ ] File organization mantiqli tuzilganmi?
+- [ ] BEM yoki boshqa naming convention ishlatilganmi?
+- [ ] Animations performance-friendly mi?
+- [ ] Browser compatibility qanday?
+
+PERFORMANCE:
+-----------
+- [ ] CSS optimizatsiya qilinganmi?
+- [ ] Unnecessary CSS olib tashlanganmi?  
+- [ ] Images optimized mi?
+- [ ] Critical CSS inline qilinganmi (optional)?
+
+ACCESSIBILITY:
+-------------
+- [ ] Keyboard navigation ishlayaptimi?
+- [ ] Focus indicators ko'rinadimi?
+- [ ] Color contrast yetarlimi?
+- [ ] Screen reader friendly mi?
+
+QOSHIMCHA IMKONIYATLAR (Bonus):
+==============================
+
+1. **Advanced Animations**
+   - Complex keyframe animations
+   - Scroll-triggered animations
+   - Micro-interactions
+
+2. **CSS Art**
+   - Pure CSS illustrations
+   - Creative shapes
+   - Advanced clip-path usage
+
+3. **Theming System**
+   - Dark/light mode toggle
+   - Multiple color schemes
+   - Dynamic theming
+
+4. **Performance Optimization**
+   - Critical CSS inlining
+   - CSS containment
+   - Web fonts optimization
+
+5. **Modern Features**
+   - Container queries
+   - CSS Houdini (if supported)
+   - Advanced CSS functions
+
+LOYIHA TOPSHIRISH:
+=================
+
+FORMATLAR:
+---------
+1. **GitHub Repository**
+   - Public repository
+   - README file
+   - Live demo link
+   - Setup instructions
+
+2. **Live Demo**
+   - GitHub Pages
+   - Netlify
+   - Vercel
+   - CodePen (components)
+
+3. **Documentation**
+   - Project description
+   - Technologies used
+   - Installation guide
+   - Features list
+   - Screenshots
+
+DEADLINE:
+--------
+- Loyiha yaratish: 2 hafta
+- Code review: 3 kun
+- Final presentation: 1 hafta
+
+KEYINGI QADAMLAR:
+================
+
+CSS BO'YICHA RIVOJLANISH:
+========================
+1. **Advanced Topics**
+   - CSS Houdini
+   - Web Components styling
+   - CSS-in-JS approaches
+   - Design systems
+
+2. **Tools va Frameworks**
+   - PostCSS
+   - Tailwind CSS
+   - Styled Components
+   - Emotion
+
+3. **Performance**
+   - Critical CSS
+   - CSS containment
+   - Resource optimization
+   - Core Web Vitals
+
+4. **Accessibility**
+   - WCAG guidelines
+   - Screen reader testing
+   - Keyboard navigation
+   - Color accessibility
+
+KARYERA YO'NALISHLARI:
+=====================
+1. **Frontend Developer**
+   - HTML, CSS, JavaScript
+   - React, Vue, Angular
+   - Build tools
+   - Testing
+
+2. **UI/UX Developer**
+   - Design principles
+   - Prototyping tools
+   - User research
+   - Interaction design
+
+3. **CSS Specialist**
+   - CSS architecture
+   - Design systems
+   - Component libraries
+   - Performance optimization
+
+FOYDALI RESURSLAR:
+=================
+
+DOCUMENTATION:
+-------------
+- MDN Web Docs
+- CSS Specification (W3C)
+- Can I Use (browser support)
+- CSS Reference (Codrops)
+
+COMMUNITIES:
+-----------
+- CSS-Tricks
+- Frontend Mentor
+- Dev.to CSS tag
+- CodePen community
+
+TOOLS:
+-----
+- VS Code extensions
+- Browser DevTools
+- CSS validators
+- Performance testing tools
+
+BLOGS VA CHANNELS:
+-----------------
+- Kevin Powell (YouTube)
+- Jen Simmons (Layout Land)
+- Rachel Andrew
+- Sara Soueidan
+
+YAKUNIY SO'Z:
+============
+
+Ushbu CSS kursi davomida siz:
+✅ CSS asoslarini o'rgandingiz
+✅ Modern layout techniques ni o'zlashtirdingiz  
+✅ Advanced CSS3 features bilan tanishdingiz
+✅ SCSS preprocessing ni o'rgandingiz
+✅ Real loyiha yaratdingiz
+
+CSS - bu nafaqat styling tool, balki kreativlik va texnik mahoratni birlashtiruvchi art. Davom eting, eksperiment qiling va har kuni yangi narsalarni o'rganing!
+
+**Muvaffaqiyatlar tilaymiz! 🎉**
+
+---
+
+**"CSS is not just about making things pretty. It's about creating experiences that delight users and solve real problems."**
+
+LOYIHA YAKUNIY BAHOLASH:
+=======================
+
+**A darajasi (90-100%):**
+- Barcha technical requirements bajarilgan
+- Exceptional design quality
+- Advanced CSS features ishlatilgan
+- Perfect responsive behavior
+- Outstanding performance
+
+**B darajasi (80-89%):**
+- Ko'p technical requirements bajarilgan  
+- Good design quality
+- Modern CSS features ishlatilgan
+- Good responsive design
+- Acceptable performance
+
+**C darajasi (70-79%):**
+- Basic requirements bajarilgan
+- Average design quality
+- Some modern features
+- Basic responsive design
+- Standard performance
+
+**D darajasi (60-69%):**
+- Minimal requirements bajarilgan
+- Below average quality
+- Limited modern features
+- Poor responsive design
+- Performance issues
+
+Omad tilaymiz final loyihangizda! 🚀

@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 10px;
+}
+.container {
+  background-color: palegreen;
+  padding: 10px;
+
+  display: flex;
+  gap: 10px;
+}
+.card {
+  background-color: orange;
+  padding: 20px;
+}
+
+/* .card1 {
+  width: 200px;
+}
+
+.card2 {
+  flex: 1;
+}
+.card3 {
+  width: 400px;
+} */
+
+.card2 {
+  /* x oqi boyicha surish */
+  transition: 1s;
+
+  /* transform: translateY(130px) translateX(130px); */
+
+  /* transform: translate(100px, 200px); */
+}
+
+.box {
+  background-color: blue;
+  width: 200px;
+  height: 200px;
+  margin: 20px;
+
+  transition: 3s;
+
+  /* transform: rotate(300deg); */
+  transform: rotateX(0deg);
+
+  animation: animate 3s linear infinite;
+
+  /* transform: scale(1.5); */
+  /* transform: skew(10deg, 20deg); */
+  transform: skewY(10deg);
+}
+
+@keyframes animate {
+  0% {
+    /* transform: rotateY(0deg) rotate(0deg) scale(1); */
+    /* transform: rotateZ(0deg); */
+  }
+  100% {
+    /* transform: rotateY(360deg) rotate(180deg) rotateZ(100deg) scale(1.5); */
+
+    /* transform: rotateZ(200deg); */
+  }
+}

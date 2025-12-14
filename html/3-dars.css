@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Dancing+Script:wght@400..700&display=swap");
+
+/* .tugma {
+  color: red;
+  padding: 20px;
+}
+
+.username {
+  width: 700px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid blue;
+} */
+
+.text {
+  color: red;
+
+  font-size: 23px; /*  matnni kattalashtirish*/
+  font-weight: bold; /* mattnni qalin qilish */
+  font-family: "Alfa Slab One", serif; /* shirif uzgartirish */
+
+  /* text-align: center; matnni centerga oladi */
+  /* text-align: end; */
+  /* text-align: left; */
+  /* text-align: justify; */
+}
+
+.text1 {
+  font-size: 33px;
+  /* mant tagiga chiziq chiqarish */
+  /* text-decoration: underline; */
+  /* text-transform: capitalize; */
+  /* text-transform: lowercase; */
+  /* text-transform: uppercase; */
+}
+
+.link {
+  text-decoration: none;
+}
+
+.btn {
+  background-color: rgb(5, 165, 228);
+  color: white;
+  font-size: 28px;
+
+  padding: 10px 30px;
+  border: none;
+  border-radius: 8px;
+}

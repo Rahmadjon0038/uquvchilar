@@ -1,0 +1,62 @@
+===============================================
+        CSS TO'LIQ O'QUISH QOLLAMA
+        O'qituvchilar uchun dars rejasi
+===============================================
+
+KURS MAQSADI:
+- Talabalar CSS asoslarini o'rganib, professional veb-dizayn yarata olishadi
+- Zamonaviy CSS3 xususiyatlaridan foydalanishni o'rganadilar
+- Responsive va modern veb-dizayn ko'nikmalarini egallaydilar
+
+KURS DAVOMIYLIGI: 12 dars (har bir dars 90 daqiqa)
+
+DARSLAR RO'YXATI:
+================
+
+1-DARS: CSS ga kirish va sintaksis
+2-DARS: Selektorlar va meros olish
+3-DARS: Ranglar, matn va shriftlar
+4-DARS: Box Model va o'lchamlar
+5-DARS: Positioning va Layout asoslari
+6-DARS: Flexbox Layout
+7-DARS: CSS Grid Layout
+8-DARS: Responsive Web Design
+9-DARS: Animatsiyalar va Transitions
+10-DARS: CSS3 ilg'or xususiyatlari
+11-DARS: CSS Preprocessors (Sass/SCSS) kirish
+12-DARS: Loyiha yaratish va takrorlash
+
+OLDINDAN SHART:
+==============
+- HTML bilimi (HTML kursini tugatgan bo'lish)
+- Asosiy computer ko'nikmalari
+- Matn muharrir (VS Code tavsiya etiladi)
+
+BAHOLASH MEZONLARI:
+- Nazariy bilim: 25%
+- Amaliy ishlar: 45%
+- Yakuniy loyiha: 30%
+
+TALAB QILINADIGAN DASTURLAR:
+- VS Code (CSS intellisense bilan)
+- Live Server kengaytmasi
+- Zamonaviy brauzer (Developer Tools bilan)
+- Figma yoki Adobe XD (dizayn uchun)
+
+QOSHIMCHA RESURSLAR:
+- MDN CSS Documentation
+- CSS-Tricks
+- Can I Use
+- Codepen.io
+- CSS Grid Garden
+- Flexbox Froggy
+
+KURS NATIJASI:
+=============
+Kurs tugagach talabalar:
+✓ Professional CSS kod yoza olishadi
+✓ Responsive veb-sahifalar yarata olishadi
+✓ Modern layout texnikalarini qo'llashadi
+✓ CSS3 animatsiyalar va effektlar yaratishadi
+✓ Cross-browser compatibility ta'minlashadi
+✓ CSS debugging va optimization qilishadi

@@ -1,0 +1,135 @@
+===============================================
+        1-DARS: HTML GA KIRISH VA ASOSIY TUZILMA
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- HTML nima ekanligini tushuntirish
+- HTML hujjatining asosiy tuzilmasini o'rgatish
+- Birinchi HTML sahifasini yaratishga o'rgatish
+
+DARS REJASI:
+============
+
+1. KIRISH (15 daqiqa)
+   - HTML tarixi va ahamiyati
+   - Veb-sahifalar qanday ishlaydi
+   - HTML, CSS, JavaScript o'rtasidagi farq
+
+2. NAZARIY QISM (30 daqiqa)
+   - HTML nima?
+   - Tag va element tushunchasi
+   - Atributlar
+   - HTML hujjatining tuzilmasi
+
+3. AMALIY QISM (35 daqiqa)
+   - Birinchi HTML faylini yaratish
+   - DOCTYPE va asosiy taglar
+   - Brauzerda ochib ko'rish
+
+4. MUSTAHKAMLASH (10 daqiqa)
+   - Savol-javob
+   - Keyingi darsga tayyorgarlik
+
+NAZARIY MATERIAL:
+================
+
+HTML NIMA?
+-----------
+HTML (HyperText Markup Language) - veb-sahifalarni yaratish uchun ishlatiladigan belgilash tili.
+- Bu dasturlash tili EMAS
+- Bu sahifaning strukturasini belgilaydi
+- Brauzer HTML kodini o'qib, foydalanuvchiga ko'rsatadi
+
+TAG VA ELEMENT:
+--------------
+- Tag: < > belgilari orasidagi kod
+- Element: ochuvchi va yopuvchi taglar orasidagi mazmun
+- Misol: <h1>Sarlavha</h1>
+  - <h1> - ochuvchi tag
+  - </h1> - yopuvchi tag
+  - "Sarlavha" - mazmun
+
+ATRIBUTLAR:
+----------
+- Elementlarga qo'shimcha ma'lumot beradi
+- Misol: <img src="rasm.jpg" alt="Tasvir">
+- src va alt - atributlar
+
+HTML HUJJATINING ASOSIY TUZILMASI:
+=================================
+
+<!DOCTYPE html>           - HTML5 hujjat turi
+<html lang="uz">          - HTML elementi, til ko'rsatilgan
+<head>                    - Meta ma'lumotlar
+    <meta charset="UTF-8"> - Belgilar kodlashasi
+    <title>Sahifa nomi</title> - Brauzer sarlavhasi
+</head>
+<body>                    - Ko'rinadigan mazmun
+    <h1>Sarlavha</h1>     - Asosiy sarlavha
+    <p>Paragraf</p>       - Matn paragrafi
+</body>
+</html>
+
+AMALIY MASHQ:
+============
+
+MASHQ 1: Birinchi HTML fayl
+---------------------------
+1. Yangi fayl yarating: index.html
+2. Quyidagi kodni yozing:
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening birinchi sahifam</title>
+</head>
+<body>
+    <h1>Salom Dunyo!</h1>
+    <p>Bu mening birinchi HTML sahifam.</p>
+</body>
+</html>
+
+3. Faylni saqlang va brauzerda oching
+
+MASHQ 2: Shaxsiy ma'lumot sahifasi
+---------------------------------
+1. Yangi fayl: about.html
+2. O'zingiz haqingizda sahifa yarating:
+   - Ismingiz (h1 tag)
+   - Qisqa tavsif (p tag)
+   - Yoshingiz (p tag)
+
+UYGA VAZIFA:
+===========
+1. "Mening sevimli kitobim" mavzusida HTML sahifa yarating
+2. Quyidagi elementlardan foydalaning:
+   - Sarlavha (h1)
+   - Muallif nomi (h2)
+   - Kitob haqida 2-3 paragraf (p)
+   - DOCTYPE va to'liq HTML struktura
+
+KENG TARQALGAN XATOLAR:
+======================
+1. DOCTYPE ni unutish
+2. Taglarni yopmaslik: <p>Matn (noto'g'ri)
+3. Ichma-ich taglarni noto'g'ri yopish
+4. Atributlarda qo'shtirnoq unutish
+
+SAVOL-JAVOB UCHUN SAVOLLAR:
+===========================
+1. HTML qisqartmasi nimani anglatadi?
+2. DOCTYPE nima uchun kerak?
+3. <head> va <body> o'rtasidagi farq nima?
+4. HTML fayl qanday kengaytmaga ega?
+
+KEYINGI DARS:
+=============
+Matn elementlari va formatlash - sarlavhalar, paragraflar, qalin/kursiv matn
+
+QOSHIMCHA MATERIALLAR:
+=====================
+- validator.w3.org - HTML kodni tekshirish
+- Brauzer Developer Tools dan foydalanish

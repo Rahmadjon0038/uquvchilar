@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    border: 2px solid red;
+    margin: 100px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    color: white;
+}
+
+.card2 {
+    background-color: green;
+    transform: rotate(-45deg);
+    width: 300px;
+
+}
+
+.card1 {
+    /* transform: translate(130px,100px); */
+    /* width: 200px; */
+    /* height: 200px; */
+    /* transform: scale(1.3); elemenetni kattalashtiradi */
+}
+.btn{
+    margin-left: 100px;
+    padding: 20px 40px;
+    font-size: 16px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 0 rgb(71, 71, 224);
+}
+
+.btn:active{
+    /* elementni kattalshtiradi va y oqi boyicha 4 px suradi */
+    transform: scale(0.95) translateY(4px);     
+    box-shadow: 0 4px 0 rgb(71, 71, 224);
+}
+.boshqa{
+    width: 300px;
+    height: 200px;
+    background-color: orange;
+    margin: 100px;
+    /* vazifasi elementi qiyshaytirish */
+    /* transform: skew(-20deg, 30deg);   */
+    transform: rotateX(50deg);
+    transition: 1.s;
+}
+
+
+

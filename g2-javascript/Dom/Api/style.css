@@ -1,0 +1,14 @@
+body {
+  margin: 30px;
+}
+#container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+  gap: 30px;
+}
+#container div {
+  box-shadow: 0 0 10px silver;
+  border-top: 6px solid blue;
+  padding: 10px;
+  border-radius: 10px;
+}

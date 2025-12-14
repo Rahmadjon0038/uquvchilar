@@ -1,0 +1,28 @@
+Dars 8 — Formalar va validatsiya
+
+Maqsadlar:
+- Controlled va uncontrolled komponentlar
+- Input, textarea, select bilan ishlash
+- Oddiy validatsiya va xatoliklar ko'rsatish
+
+Controlled component misol:
+  function MyForm() {
+    const [name, setName] = useState('');
+    function handleSubmit(e) {
+      e.preventDefault();
+      alert(name);
+    }
+    return (
+      <form onSubmit={handleSubmit}>
+        <input value={name} onChange={e => setName(e.target.value)} />
+        <button type="submit">Yuborish</button>
+      </form>
+    );
+  }
+
+Form kutubxonalari:
+- Formik, React Hook Form (katta ilovalar uchun tavsiya qilinadi)
+
+Mashq:
+1) Registration form: ism, email, parol — email format va minimal parol uzunligini tekshirish.
+2) Form yuborilganda submit tugmasi o'chishi (disabled) va loader ko'rinishi.

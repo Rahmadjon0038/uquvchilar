@@ -1,0 +1,26 @@
+Dars 3 — JSX va renderlash
+
+Maqsadlar:
+- JSX sintaksisini tushunish
+- JSX ichida JavaScript ifodalaridan foydalanish
+- Elementlarni renderlash (ReactDOM)
+
+Asosiy punktlar:
+- JSX — JavaScript ob'ekti sifatida elementlarni yozish imkonini beradi.
+- Bitta parent elementi bo'lishi kerak; bu Fragment <>...</> orqali hal qilinadi.
+- Class nomi uchun "className" ishlatiladi, HTML xususiyatlari camelCase bo'ladi (onClick, tabIndex).
+
+Misol (oddiy):
+- App.jsx ichida:
+  function App() {
+    const name = 'Ali';
+    return (
+      <div>
+        <h1>Salom, {name}!</h1>
+      </div>
+    );
+  }
+
+Mashq:
+1) JSX ichida shartli render yozing: agar isLogged true bo'lsa "Xush kelibsiz", aks holda "Kirish".
+2) Ro'yxatni renderlash — massividagi 5 ismni <li> orqali chiqarish va key sifatida index emas, noyob id ishlatish.

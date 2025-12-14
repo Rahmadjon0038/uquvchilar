@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.card {
+    border: 2px solid blue;
+    border-radius: 10px;
+    margin: 10px;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* object-position: -195px; */
+
+}
+
+
+
+.card1 {
+    border: 2px solid red;
+    border-radius: 10px;
+    margin: 10px;
+    width: 500px;
+    height: 300px;
+    padding: 10px;
+
+
+    background-image: url('https://wallpapers.com/images/high/chevy-malibu-70qcm1pqno6iyiz9.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card2 {
+    border: 2px solid red;
+    border-radius: 10px;
+    margin: 10px;
+    width: 500px;
+    height: 300px;
+    padding: 10px;
+
+    background-color: #ef4d08;
+    background-image: url("https://www.transparenttextures.com/patterns/buried.png");
+
+
+    background-size: cover;
+    background-position: center;
+}

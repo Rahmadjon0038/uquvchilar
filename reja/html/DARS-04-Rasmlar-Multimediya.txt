@@ -1,0 +1,306 @@
+===============================================
+        4-DARS: RASMLAR VA MULTIMEDIYA
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Veb-sahifaga rasm qo'shishni o'rgatish
+- Audio va video elementlar bilan ishlashni o'rgatish
+- Responsive rasmlar yaratishni o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Ro'yxatlar va havolalar
+
+2. RASMLAR BILAN ISHLASH (40 daqiqa)
+   - img elementi va asosiy atributlari
+   - Rasm o'lchamlari va responsive design
+   - Figure va figcaption elementlari
+
+3. AUDIO VA VIDEO (30 daqiqa)
+   - Audio elementi
+   - Video elementi
+   - Multimediya atributlari
+
+4. AMALIY MASHQ (10 daqiqa)
+   - Galereya yaratish
+
+NAZARIY MATERIAL:
+================
+
+RASMLAR (IMG ELEMENTI):
+======================
+
+ASOSIY SINTAKSIS:
+---------------
+<img src="rasm.jpg" alt="Rasm tavsifi">
+
+MAJBURIY ATRIBUTLAR:
+- src  - Rasm manzili (fayl yo'li yoki URL)
+- alt  - Rasm tavsifi (accessibility uchun muhim)
+
+QOSHIMCHA ATRIBUTLAR:
+-------------------
+<img src="rasm.jpg" 
+     alt="Rasm tavsifi"
+     width="300"
+     height="200"
+     title="Hover vaqtida ko'rinadigan matn">
+
+RASM FORMATLARI:
+---------------
+- JPEG (.jpg, .jpeg) - Fotografiya uchun
+- PNG (.png) - Shaffof fon bilan
+- GIF (.gif) - Animatsiya uchun
+- SVG (.svg) - Vektor grafikalar uchun
+- WebP (.webp) - Zamonaviy format (kichik hajm)
+
+RESPONSIVE RASMLAR:
+==================
+
+1. CSS ORQALI:
+-------------
+<img src="rasm.jpg" alt="Tavsif" style="max-width: 100%; height: auto;">
+
+2. SRCSET ATRIBUTI:
+------------------
+<img src="kichik.jpg"
+     srcset="kichik.jpg 300w,
+             o'rta.jpg 600w,
+             katta.jpg 900w"
+     sizes="(max-width: 300px) 300px,
+            (max-width: 600px) 600px,
+            900px"
+     alt="Responsive rasm">
+
+3. PICTURE ELEMENTI:
+-------------------
+<picture>
+    <source media="(max-width: 300px)" srcset="mobil.jpg">
+    <source media="(max-width: 600px)" srcset="planshet.jpg">
+    <img src="desktop.jpg" alt="Asosiy rasm">
+</picture>
+
+FIGURE VA FIGCAPTION:
+====================
+<figure>
+    <img src="rasm.jpg" alt="Tabiiy manzara">
+    <figcaption>O'zbekistonning go'zal tabiat manzarasi</figcaption>
+</figure>
+
+AUDIO ELEMENTI:
+==============
+
+ASOSIY SINTAKSIS:
+---------------
+<audio controls>
+    <source src="musiqa.mp3" type="audio/mpeg">
+    <source src="musiqa.ogg" type="audio/ogg">
+    Brauzeringiz audio ni qo'llab-quvvatlamaydi.
+</audio>
+
+AUDIO ATRIBUTLARI:
+-----------------
+- controls - Boshqaruv tugmalari
+- autoplay - Avtomatik boshlash (tavsiya etilmaydi)
+- loop     - Takrorlash
+- muted    - Ovoz o'chirilgan holda boshlash
+- preload  - Yuklab olish strategiyasi
+
+AUDIO FORMATLARI:
+----------------
+- MP3 (.mp3) - Eng keng tarqalgan
+- OGG (.ogg) - Ochiq kodli format
+- WAV (.wav) - Yuqori sifat
+
+VIDEO ELEMENTI:
+==============
+
+ASOSIY SINTAKSIS:
+---------------
+<video controls width="640" height="360">
+    <source src="video.mp4" type="video/mp4">
+    <source src="video.webm" type="video/webm">
+    <source src="video.ogg" type="video/ogg">
+    Brauzeringiz video ni qo'llab-quvvatlamaydi.
+</video>
+
+VIDEO ATRIBUTLARI:
+-----------------
+- controls - Boshqaruv tugmalari
+- width, height - O'lchamlar
+- poster   - Video yuklangunga qadar ko'rinadigan rasm
+- autoplay - Avtomatik boshlash
+- loop     - Takrorlash
+- muted    - Ovoz o'chirilgan holda
+
+VIDEO FORMATLARI:
+----------------
+- MP4 (.mp4) - Eng keng tarqalgan
+- WebM (.webm) - Google tomonidan yaratilgan
+- OGG (.ogg) - Ochiq kodli format
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: Oddiy rasm galereya
+---------------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Rasm galereya</title>
+    <style>
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .gallery img {
+            max-width: 300px;
+            height: auto;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mening rasm galereya</h1>
+    
+    <div class="gallery">
+        <figure>
+            <img src="rasm1.jpg" alt="Birinchi rasm">
+            <figcaption>Birinchi rasm tavsifi</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="rasm2.jpg" alt="Ikkinchi rasm">
+            <figcaption>Ikkinchi rasm tavsifi</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="rasm3.jpg" alt="Uchinchi rasm">
+            <figcaption>Uchinchi rasm tavsifi</figcaption>
+        </figure>
+    </div>
+</body>
+</html>
+
+MASHQ 2: Multimediya sahifa
+--------------------------
+<h1>Multimediya namunalari</h1>
+
+<h2>Audio</h2>
+<audio controls>
+    <source src="musiqa.mp3" type="audio/mpeg">
+    <source src="musiqa.ogg" type="audio/ogg">
+    Brauzeringiz audio ni qo'llab-quvvatlamaydi.
+</audio>
+
+<h2>Video</h2>
+<video controls width="640" height="360" poster="video-poster.jpg">
+    <source src="video.mp4" type="video/mp4">
+    <source src="video.webm" type="video/webm">
+    Brauzeringiz video ni qo'llab-quvvatlamaydi.
+</video>
+
+<h2>Responsive rasm</h2>
+<img src="responsive.jpg" 
+     alt="Responsive rasm"
+     style="max-width: 100%; height: auto;">
+
+MASHQ 3: Portfolio sahifa
+------------------------
+<header>
+    <h1>Mening portfolio</h1>
+    <img src="profil.jpg" alt="Profil rasmi" width="150" height="150">
+</header>
+
+<section>
+    <h2>Mening ishlari</h2>
+    
+    <article>
+        <h3>Web dizayn loyihasi</h3>
+        <figure>
+            <img src="loyiha1.jpg" alt="Web dizayn loyihasi">
+            <figcaption>Zamonaviy web sayt dizayni</figcaption>
+        </figure>
+        <p>Bu loyihada men zamonaviy dizayn printsiplariga amal qildim.</p>
+    </article>
+    
+    <article>
+        <h3>Video montaj</h3>
+        <video controls width="400" height="300">
+            <source src="montaj.mp4" type="video/mp4">
+            Video yuklanmadi.
+        </video>
+        <p>Professional video montaj namunasi.</p>
+    </article>
+</section>
+
+UYGA VAZIFA:
+===========
+"Mening sevimli joylarim" mavzusida sahifa yarating:
+
+1. Asosiy sarlavha va qisqa kirish
+2. 5 ta joy haqida bo'lim:
+   - Har joy uchun:
+     - Joy nomi (h2)
+     - Joy rasmi (figure/figcaption bilan)
+     - Joy haqida tavsif (2-3 paragraf)
+3. Qo'shimcha materiallar:
+   - Joylardan biriga oid video
+   - Audio fayl (masalan, tabiiy tovushlar)
+4. Texnik talablar:
+   - Responsive rasmlar
+   - Alt matnlari
+   - To'g'ri formatlar
+
+XATOLAR VA MASLAHATLAR:
+======================
+
+KENG TARQALGAN XATOLAR:
+----------------------
+1. alt atributini bo'sh qoldirish yoki unutish
+2. Katta hajmli rasmlarni optimallashtirmaslik
+3. Video/audio uchun fallback matn qo'ymaslik
+4. Noto'g'ri fayl formatlarini ishlatish
+5. Responsive dizaynni e'tiborga olmaslik
+
+FOYDALI MASLAHATLAR:
+-------------------
+1. Rasmlarni web uchun optimallashtiring (TinyPNG, ImageOptim)
+2. Alt matnni tushunarli va qisqa yozing
+3. Lazy loading qo'llang (loading="lazy")
+4. WebP formatidan foydalaning (agar imkon bo'lsa)
+5. Video uchun poster qo'ying
+6. Autoplay dan saqlanig (foydalanuvchi tajribasi uchun)
+
+ACCESSIBILITY (Imkoniyatlarga moslash):
+=====================================
+1. Alt matnni har doim yozing
+2. Figcaption dan foydalaning
+3. Video uchun subtitle qo'shing
+4. Rang kontrastiga e'tibor bering
+5. Keyboard navigation qo'llab-quvvatlang
+
+NAZORAT SAVOLLARI:
+=================
+1. img elementining qaysi atributlari majburiy?
+2. Responsive rasm qanday yaratiladi?
+3. Figure va figcaption nima uchun ishlatiladi?
+4. Video va audio uchun fallback nima?
+5. Poster atributi nima uchun kerak?
+
+KEYINGI DARS:
+=============
+Jadvallar yaratish - table, tr, td, th elementlari bilan ishlash
+
+QOSHIMCHA RESURSLAR:
+===================
+- Unsplash.com - Bepul rasmlar
+- Pixabay.com - Bepul rasmlar va videolar
+- TinyPNG.com - Rasm optimizatsiya
+- Can I Use - Brauzerlarda qo'llab-quvvatlash

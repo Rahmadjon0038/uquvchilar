@@ -1,0 +1,19 @@
+Dars 12 — Qo'shimcha resurslar va maslahatlar
+
+Foydali manbalar:
+- Rasmiy dokumentatsiya: https://reactjs.org/
+- React Router: https://reactrouter.com/
+- React Testing Library: https://testing-library.com/docs/react-testing-library/intro
+- Vite: https://vitejs.dev/
+- Free kurslar va tutoriallar: freeCodeCamp, Scrimba, Frontend Masters (bepul va pullik)
+
+Tavsiya qilingan kitoblar va videolar:
+- "The Road to React" (Robin Wieruch)
+- Kent C. Dodds videolari va blogi
+
+Maslahatlar:
+- Avval oddiy komponentlarni yaxshi tushunish: props, state, lifecycle
+- Kichik amaliy loyihalar bilan mashq qiling — har bir darsdan keyin mini-mashq bo'lsin
+- Git va GitHub bilan ishlashni dars rejasiga qo'shing (versiya nazorati muhim)
+
+Qo'shimcha: agar xohlasangiz, men bu .txt fayllarni markdown ga aylantirib, GitHub Actions uchun deploy workflow ham qo'shib bera olaman.

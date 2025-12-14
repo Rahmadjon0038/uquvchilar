@@ -1,0 +1,519 @@
+===============================================
+        9-DARS: RESPONSIVE HTML VA META TAGLAR
+        Dars davomiyligi: 90 daqiqa
+===============================================
+
+DARS MAQSADI:
+- Responsive veb-dizayn asoslarini o'rgatish
+- Meta taglar va ularning ahamiyatini tushuntirish
+- Mobil-friendly sahifalar yaratishni o'rgatish
+
+DARS REJASI:
+============
+
+1. TAKRORLASH (10 daqiqa)
+   - Semantik elementlar takrori
+
+2. META TAGLAR (30 daqiqa)
+   - Head bo'limidagi meta ma'lumotlar
+   - SEO uchun muhim meta taglar
+   - Social media meta taglar
+
+3. RESPONSIVE HTML (35 daqiqa)
+   - Viewport meta tag
+   - Responsive images
+   - Mobile-first approach
+
+4. AMALIY MASHQ (15 daqiqa)
+   - To'liq responsive sahifa yaratish
+
+NAZARIY MATERIAL:
+================
+
+META TAGLAR NIMA?
+=================
+Meta taglar - HTML hujjati haqida ma'lumot beruvchi taglar.
+Ular head bo'limida joylashadi va sahifada ko'rinmaydi, lekin brauzer va qidiruv tizimlari uchun muhimdir.
+
+ASOSIY META TAGLAR:
+==================
+
+1. CHARSET:
+----------
+<meta charset="UTF-8">
+- Matn kodlashini belgilaydi
+- UTF-8 - barcha tillarni qo'llab-quvvatlaydi
+- Har doim birinchi meta tag bo'lishi kerak
+
+2. VIEWPORT:
+-----------
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+- Mobil qurilmalarda to'g'ri ko'rinish uchun
+- width=device-width - qurilma kengligiga moslashtiradi
+- initial-scale=1.0 - boshlang'ich zoom darajasi
+
+3. DESCRIPTION:
+--------------
+<meta name="description" content="Sayt haqida qisqacha tavsif (155 belgigacha)">
+- Qidiruv natijalarida ko'rinadigan tavsif
+- 150-160 belgi optimal uzunlik
+- SEO uchun juda muhim
+
+4. KEYWORDS:
+-----------
+<meta name="keywords" content="html, css, javascript, veb-dasturlash">
+- Kalit so'zlar (hozirda kam ishlatiladi)
+- Google uchun muhim emas, lekin boshqa qidiruv tizimlari ishlatishi mumkin
+
+5. AUTHOR:
+----------
+<meta name="author" content="Ali Valiyev">
+- Sahifa muallifi haqida ma'lumot
+
+6. ROBOTS:
+----------
+<meta name="robots" content="index, follow">
+- Qidiruv robotlari uchun ko'rsatmalar
+- index - sahifani indekslash
+- follow - havolalarni kuzatish
+- noindex, nofollow - teskari ta'sir
+
+SOCIAL MEDIA META TAGLAR:
+========================
+
+OPEN GRAPH (Facebook):
+---------------------
+<meta property="og:title" content="Sahifa sarlavhasi">
+<meta property="og:description" content="Sahifa tavsifi">
+<meta property="og:image" content="https://example.com/image.jpg">
+<meta property="og:url" content="https://example.com/page">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sayt nomi">
+
+TWITTER CARDS:
+-------------
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sahifa sarlavhasi">
+<meta name="twitter:description" content="Sahifa tavsifi">
+<meta name="twitter:image" content="https://example.com/image.jpg">
+<meta name="twitter:creator" content="@username">
+
+RESPONSIVE HTML:
+===============
+
+VIEWPORT META TAG TAFSILOTI:
+---------------------------
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+- width=device-width: Qurilma kengligiga moslashtirish
+- initial-scale=1.0: Boshlang'ich zoom 100%
+- maximum-scale=1.0: Maksimal zoom darajasi
+- user-scalable=no: Foydalanuvchi zoom qila olmaydi (tavsiya etilmaydi)
+
+RESPONSIVE IMAGES:
+=================
+
+1. CSS ORQALI:
+-------------
+<img src="image.jpg" alt="Tasvir" style="max-width: 100%; height: auto;">
+
+2. SRCSET ATRIBUTI:
+------------------
+<img src="small.jpg" 
+     srcset="small.jpg 300w, 
+             medium.jpg 600w, 
+             large.jpg 900w"
+     sizes="(max-width: 300px) 300px,
+            (max-width: 600px) 600px,
+            900px"
+     alt="Responsive rasm">
+
+3. PICTURE ELEMENTI:
+-------------------
+<picture>
+    <source media="(max-width: 480px)" srcset="mobile.jpg">
+    <source media="(max-width: 768px)" srcset="tablet.jpg">
+    <img src="desktop.jpg" alt="Responsive rasm">
+</picture>
+
+MOBILE-FIRST APPROACH:
+=====================
+CSS kodini kichik ekranlardan boshlab yozish:
+
+/* Mobile styles (default) */
+.container {
+    width: 100%;
+    padding: 10px;
+}
+
+/* Tablet styles */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+        margin: 0 auto;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1024px) {
+    .container {
+        width: 1000px;
+    }
+}
+
+QOSHIMCHA META TAGLAR:
+=====================
+
+THEME COLOR:
+-----------
+<meta name="theme-color" content="#007bff">
+- Android brauzerlarda address bar rangi
+
+MANIFEST:
+--------
+<link rel="manifest" href="/manifest.json">
+- Progressive Web App uchun
+
+CANONICAL URL:
+-------------
+<link rel="canonical" href="https://example.com/page">
+- Sahifaning asosiy URL manzili
+
+PRELOAD/PREFETCH:
+----------------
+<link rel="preload" href="style.css" as="style">
+<link rel="prefetch" href="next-page.html">
+
+AMALIY MASHQLAR:
+===============
+
+MASHQ 1: To'liq meta ma'lumotlar bilan sahifa
+--------------------------------------------
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <!-- Asosiy meta taglar -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO meta taglar -->
+    <title>HTML va CSS o'rganish - Bepul onlayn kurslar</title>
+    <meta name="description" content="HTML va CSS o'rganish uchun bepul onlayn kurslar. Boshlang'ich darajadan professional darajagacha. Video darslar, amaliy mashqlar va loyihalar.">
+    <meta name="keywords" content="HTML, CSS, JavaScript, veb-dasturlash, onlayn kurslar, o'zbek tilida">
+    <meta name="author" content="Texno Academy">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph meta taglar (Facebook) -->
+    <meta property="og:title" content="HTML va CSS o'rganish - Bepul onlayn kurslar">
+    <meta property="og:description" content="HTML va CSS o'rganish uchun bepul onlayn kurslar. Video darslar va amaliy loyihalar bilan.">
+    <meta property="og:image" content="https://example.com/course-image.jpg">
+    <meta property="og:url" content="https://example.com/html-css-course">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Texno Academy">
+    <meta property="og:locale" content="uz_UZ">
+    
+    <!-- Twitter Card meta taglar -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HTML va CSS o'rganish - Bepul onlayn kurslar">
+    <meta name="twitter:description" content="HTML va CSS o'rganish uchun bepul onlayn kurslar. Video darslar va amaliy loyihalar bilan.">
+    <meta name="twitter:image" content="https://example.com/course-image.jpg">
+    <meta name="twitter:creator" content="@texno_academy">
+    
+    <!-- Qo'shimcha meta taglar -->
+    <meta name="theme-color" content="#007bff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Texno Academy">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://example.com/html-css-course">
+    
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            width: 100%;
+            padding: 0 15px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .course-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+        
+        .course-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .course-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        /* Tablet styles */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 750px;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .course-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        /* Desktop styles */
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 1000px;
+            }
+            
+            .course-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Texno Academy</h1>
+            <p>Professional veb-dasturlash kurslari</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>HTML va CSS ni mukammal o'rganing</h1>
+                <p>Zamonaviy veb-dasturlash ko'nikmalarini egallang</p>
+                <a href="#courses" class="btn">Kurslarni ko'rish</a>
+            </div>
+        </section>
+
+        <section id="courses" style="padding: 2rem 0; background-color: #f8f9fa;">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Bizning kurslarimiz</h2>
+                
+                <div class="course-grid">
+                    <article class="course-card">
+                        <picture>
+                            <source media="(max-width: 480px)" srcset="html-mobile.jpg">
+                            <source media="(max-width: 768px)" srcset="html-tablet.jpg">
+                            <img src="html-desktop.jpg" alt="HTML kursi" class="course-image">
+                        </picture>
+                        <h3>HTML Asoslari</h3>
+                        <p>HTML ni noldan o'rganing. 20 soatlik video darslar va amaliy mashqlar.</p>
+                        <a href="/html-course" class="btn">Kursni boshlash</a>
+                    </article>
+
+                    <article class="course-card">
+                        <picture>
+                            <source media="(max-width: 480px)" srcset="css-mobile.jpg">
+                            <source media="(max-width: 768px)" srcset="css-tablet.jpg">
+                            <img src="css-desktop.jpg" alt="CSS kursi" class="course-image">
+                        </picture>
+                        <h3>CSS va Dizayn</h3>
+                        <p>Chiroyli va responsive veb-sahifalar yaratishni o'rganing.</p>
+                        <a href="/css-course" class="btn">Kursni boshlash</a>
+                    </article>
+
+                    <article class="course-card">
+                        <picture>
+                            <source media="(max-width: 480px)" srcset="js-mobile.jpg">
+                            <source media="(max-width: 768px)" srcset="js-tablet.jpg">
+                            <img src="js-desktop.jpg" alt="JavaScript kursi" class="course-image">
+                        </picture>
+                        <h3>JavaScript Dasturlash</h3>
+                        <p>Interaktiv veb-sahifalar yaratish uchun JavaScript o'rganing.</p>
+                        <a href="/javascript-course" class="btn">Kursni boshlash</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Texno Academy. Barcha huquqlar himoyalangan.</p>
+            <p>Email: <a href="mailto:info@texnoacademy.uz" style="color: #ccc;">info@texnoacademy.uz</a></p>
+        </div>
+    </footer>
+</body>
+</html>
+
+MASHQ 2: Responsive blog card
+----------------------------
+<article class="blog-card">
+    <picture>
+        <source media="(max-width: 480px)" 
+                srcset="blog-mobile-300.jpg 300w,
+                        blog-mobile-600.jpg 600w"
+                sizes="100vw">
+        <source media="(max-width: 768px)" 
+                srcset="blog-tablet-400.jpg 400w,
+                        blog-tablet-800.jpg 800w"
+                sizes="50vw">
+        <img src="blog-desktop.jpg" 
+             srcset="blog-desktop-600.jpg 600w,
+                     blog-desktop-1200.jpg 1200w"
+             sizes="33vw"
+             alt="Blog maqolasi rasmi"
+             loading="lazy">
+    </picture>
+    
+    <div class="blog-content">
+        <header>
+            <h3>Responsive Web Design</h3>
+            <time datetime="2024-03-15">15 mart, 2024</time>
+        </header>
+        <p>Zamonaviy veb-dizaynda responsive yondashuv...</p>
+        <a href="/blog/responsive-design" class="read-more">To'liq o'qish</a>
+    </div>
+</article>
+
+UYGA VAZIFA:
+===========
+"Portfolio sahifasi" yarating:
+
+TEXNIK TALABLAR:
+1. To'liq meta ma'lumotlar:
+   - SEO optimizatsiya
+   - Social media meta taglar
+   - Viewport va theme-color
+
+2. Responsive dizayn:
+   - Mobile-first CSS
+   - Responsive images (picture/srcset)
+   - 3 breakpoint: mobile, tablet, desktop
+
+3. Tuzilma:
+   - Header (ism, photo, navigation)
+   - Hero section (qisqa tavsif)
+   - Skills section (grid layout)
+   - Projects section (responsive cards)
+   - Contact section
+   - Footer
+
+4. Performance optimizatsiya:
+   - Lazy loading images
+   - Preload muhim resourcelar
+   - Minified CSS
+
+RESPONSIVE BREAKPOINTS:
+======================
+Keng ishlatiladigan breakpointlar:
+
+- Mobile: 0-767px
+- Tablet: 768-1023px  
+- Desktop: 1024px+
+
+YOKI:
+
+- Small: 0-575px
+- Medium: 576-767px
+- Large: 768-991px
+- Extra Large: 992px+
+
+PERFORMANCE MASLAHATLAR:
+=======================
+1. Rasmlarni optimallashtiring
+2. Lazy loading ishlatilgan
+3. Critical CSS ni inline qiling
+4. Unnecessary meta taglardan qoching
+5. Gzip compression yoqing
+
+KENG TARQALGAN XATOLAR:
+======================
+1. Viewport meta tagini unutish
+2. Description juda uzun yoki qisqa
+3. Image alt atributlarini unutish
+4. Mobile-first yondashuvni qo'llamaslik
+5. Social media meta taglarni noto'g'ri yozish
+
+NAZORAT SAVOLLARI:
+=================
+1. Viewport meta tag nima uchun kerak?
+2. Open Graph meta taglari qaysi platforma uchun?
+3. Responsive images qanday yaratiladi?
+4. Mobile-first approach nima?
+5. SEO uchun qaysi meta taglar muhim?
+
+KEYINGI DARS:
+=============
+Loyiha yaratish va takrorlash - to'liq veb-sayt loyihasi
+
+FOYDALI VOSITALAR:
+==================
+- Google PageSpeed Insights
+- GTmetrix performance test
+- HTML5 Validator
+- Social media debugging tools
+- Responsive design checker

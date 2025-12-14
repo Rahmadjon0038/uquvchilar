@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    background-image: url("https://www.transparenttextures.com/patterns/crissxcross.png");
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    color: white;
+    background-color: #1c1b1b;
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+.result {
+    background-color: #585656;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+    border: none;
+    text-align: right;
+}
+
+.grid-container {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.grid-container .btn {
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #3f3d3d;
+    color: white;
+
+    
+    cursor: pointer;
+}
+.grid-container .teng {
+    grid-column: span 2;
+    background-color: green;
+}
+.grid-container .clear{
+    background-color: red;
+}
+
+.grid-container .math{
+    background-color: orange;
+}
+.grid-container .btn:active{
+    transform: scale(0.95);
+}
+
+.errormsg{
+    color: red;
+    margin-top: 10px;
+}

@@ -1,0 +1,322 @@
+JAVASCRIPT OBJEKTLARI
+=========================================
+
+1. OBJECT NIMA?
+===============
+Object - bu JavaScript-da ma'lumotlarni saqlash va tartibga solishning asosiy usuli.
+Object key-value juftliklaridan iborat bo'ladi.
+
+Misol:
+let talaba = {
+    ism: "Ali",
+    yosh: 20,
+    kurs: 2
+};
+
+2. OBJECT YARATISH USULLARI
+===========================
+
+2.1 Object Literal (Eng ko'p ishlatiladigan)
+---------------------------------------------
+let mashina = {
+    rang: "qizil",
+    model: "Toyota",
+    yil: 2020,
+    ishlamoqda: true
+};
+
+2.2 new Object() constructor
+----------------------------
+let kitob = new Object();
+kitob.nom = "JavaScript darsligi";
+kitob.muallif = "John Doe";
+kitob.sahifalar = 300;
+
+2.3 Object.create() metodi
+--------------------------
+let prototype = {
+    tur: "hayvon"
+};
+let mushuk = Object.create(prototype);
+mushuk.nom = "Murka";
+
+3. OBJECT XUSUSIYATLARIGA MUROJAAT QILISH
+=========================================
+
+3.1 Dot notation (nuqta belgisi)
+--------------------------------
+console.log(talaba.ism);        // "Ali"
+console.log(mashina.rang);      // "qizil"
+
+3.2 Bracket notation (qavs belgisi)
+-----------------------------------
+console.log(talaba["ism"]);     // "Ali"
+console.log(mashina["rang"]);   // "qizil"
+
+// Dinamik xususiyat nomi uchun foydali:
+let xususiyat = "yosh";
+console.log(talaba[xususiyat]); // 20
+
+4. OBJECT XUSUSIYATLARINI O'ZGARTIRISH
+=====================================
+
+4.1 Mavjud xususiyatni o'zgartirish
+
+-----------------------------------
+talaba.yosh = 21;
+mashina["rang"] = "ko'k";
+
+4.2 Yangi xususiyat qo'shish
+----------------------------
+talaba.fakultet = "IT";
+mashina.narx = 25000;
+
+4.3 Xususiyatni o'chirish
+-------------------------
+delete talaba.kurs;
+delete mashina.yil;
+
+5. OBJECT METODLARI
+===================
+Object ichida funksiyalar ham bo'lishi mumkin - bular metodlar deyiladi.
+
+let hisoblash = {
+    a: 10,
+    b: 5,
+    qo'shish: function() {
+        return this.a + this.b;
+    },
+    ko'paytirish: function() {
+        return this.a * this.b;
+    },
+    // ES6 qisqa yozuv:
+    ayirish() {
+        return this.a - this.b;
+    }
+};
+
+console.log(hisoblash.qo'shish());     // 15
+console.log(hisoblash.ko'paytirish()); // 50
+console.log(hisoblash.ayirish());      // 5
+
+6. "this" KALIT SO'ZI
+=====================
+"this" - objektning o'ziga ishora qiladi.
+
+let odam = {
+    ism: "Vali",
+    yosh: 25,
+    tanishish: function() {
+        return "Salom, mening ismim " + this.ism + ", yoshim " + this.yosh;
+    }
+};
+
+console.log(odam.tanishish()); // "Salom, mening ismim Vali, yoshim 25"
+
+7. CONSTRUCTOR FUNCTION
+=======================
+Bir xil turdagi ko'plab objektlar yaratish uchun:
+
+function Talaba(ism, yosh, fakultet) {
+    this.ism = ism;
+    this.yosh = yosh;
+    this.fakultet = fakultet;
+    this.tanishish = function() {
+        return `Men ${this.ism}, ${this.fakultet} fakultetida o'qiyman`;
+    };
+}
+
+let talaba1 = new Talaba("Ali", 20, "IT");
+let talaba2 = new Talaba("Sara", 19, "Matematika");
+
+8. ES6 CLASS SINTAKSISI
+=======================
+class Avtomobil {
+    constructor(model, rang, yil) {
+        this.model = model;
+        this.rang = rang;
+        this.yil = yil;
+    }
+    
+    malumot() {
+        return `${this.rang} ${this.model}, ${this.yil}-yil`;
+    }
+    
+    yurish() {
+        return "Avtomobil harakatlanmoqda...";
+    }
+}
+
+let mening_mashinam = new Avtomobil("Nexia", "oq", 2018);
+console.log(mening_mashinam.malumot()); // "oq Nexia, 2018-yil"
+
+9. OBJECT BILAN ISHLASH METODLARI
+=================================
+
+9.1 Object.keys() - barcha kalitlarni olish
+-------------------------------------------
+let talaba = {ism: "Ali", yosh: 20, kurs: 2};
+console.log(Object.keys(talaba)); // ["ism", "yosh", "kurs"]
+
+9.2 Object.values() - barcha qiymatlarni olish
+----------------------------------------------
+console.log(Object.values(talaba)); // ["Ali", 20, 2]
+
+9.3 Object.entries() - kalit-qiymat juftliklarini olish
+-------------------------------------------------------
+console.log(Object.entries(talaba)); 
+// [["ism", "Ali"], ["yosh", 20], ["kurs", 2]]
+
+9.4 Object.assign() - objektlarni birlashtirish
+-----------------------------------------------
+let obj1 = {a: 1, b: 2};
+let obj2 = {c: 3, d: 4};
+let birlashgan = Object.assign({}, obj1, obj2);
+console.log(birlashgan); // {a: 1, b: 2, c: 3, d: 4}
+
+9.5 hasOwnProperty() - xususiyat mavjudligini tekshirish
+-------------------------------------------------------
+console.log(talaba.hasOwnProperty('ism')); // true
+console.log(talaba.hasOwnProperty('maosh')); // false
+
+10. AMALIY MISOLLAR
+===================
+
+10.1 Mahsulot katalogi
+----------------------
+let mahsulotlar = [
+    {
+        id: 1,
+        nom: "Laptop",
+        narx: 1200,
+        mavjud: true,
+        kategoriya: "Elektronika"
+    },
+    {
+        id: 2,
+        nom: "Telefon",
+        narx: 800,
+        mavjud: false,
+        kategoriya: "Elektronika"
+    }
+];
+
+// Mavjud mahsulotlarni topish:
+let mavjudMahsulotlar = mahsulotlar.filter(mahsulot => mahsulot.mavjud);
+
+10.2 Bank hisobi simulyatsiyasi
+-------------------------------
+let bankHisobi = {
+    egasi: "Akmal Karimov",
+    balans: 50000,
+    
+    pul_olish: function(miqdor) {
+        if (miqdor <= this.balans) {
+            this.balans -= miqdor;
+            return `${miqdor} so'm olindi. Qolgan balans: ${this.balans}`;
+        } else {
+            return "Hisobingizda yetarli mablag' yo'q!";
+        }
+    },
+    
+    pul_qo'yish: function(miqdor) {
+        this.balans += miqdor;
+        return `${miqdor} so'm qo'shildi. Yangi balans: ${this.balans}`;
+    },
+    
+    balans_tekshirish: function() {
+        return `Sizning balansingiz: ${this.balans} so'm`;
+    }
+};
+
+console.log(bankHisobi.pul_qo'yish(10000));  // "10000 so'm qo'shildi..."
+console.log(bankHisobi.pul_olish(5000));     // "5000 so'm olindi..."
+
+11. OBJECT DESTRUCTURING (ES6)
+==============================
+let talaba = {ism: "Zara", yosh: 22, fakultet: "Fizika"};
+
+// Eski usul:
+let ism = talaba.ism;
+let yosh = talaba.yosh;
+
+// Yangi usul (destructuring):
+let {ism, yosh, fakultet} = talaba;
+console.log(ism, yosh, fakultet); // "Zara" 22 "Fizika"
+
+// Boshqa nom bilan:
+let {ism: talaba_ismi, yosh: talaba_yoshi} = talaba;
+
+12. NESTED OBJECTS (Ichma-ich objektlar)
+========================================
+let maktab = {
+    nom: "1-maktab",
+    manzil: {
+        shahar: "Toshkent",
+        tuman: "Chilonzor",
+        ko'cha: "Bobur ko'chasi"
+    },
+    sinflar: [
+        {
+            sinf: "10-A",
+            o'quvchilar: 25,
+            sinf_rahbari: "Olima Karimova"
+        },
+        {
+            sinf: "10-B", 
+            o'quvchilar: 23,
+            sinf_rahbari: "Sardor Aliyev"
+        }
+    ]
+};
+
+console.log(maktab.manzil.shahar);              // "Toshkent"
+console.log(maktab.sinflar[0].sinf_rahbari);    // "Olima Karimova"
+
+13. JSON BILAN ISHLASH
+======================
+JavaScript Object Notation - ma'lumot almashish formati.
+
+// Object -> JSON string
+let obj = {ism: "Ali", yosh: 25};
+let jsonString = JSON.stringify(obj);
+console.log(jsonString); // '{"ism":"Ali","yosh":25}'
+
+// JSON string -> Object
+let yangiObj = JSON.parse(jsonString);
+console.log(yangiObj.ism); // "Ali"
+
+14. MUHIM QOIDALAR VA MASLAHATLAR
+=================================
+
+1. Object kalitlari har doim string yoki Symbol bo'ladi
+2. Qiymatlar har qanday turdagi ma'lumot bo'lishi mumkin
+3. Objects o'zgaruvchan (mutable) - ya'ni o'zgartirilishi mumkin
+4. === operatori objektlar uchun reference ni solishtiradi, content ni emas
+5. for...in sikli bilan objektning barcha xususiyatlarini ko'rib chiqish mumkin
+
+for...in sikli misoli:
+let talaba = {ism: "Jasur", yosh: 21, kurs: 3};
+for (let kalit in talaba) {
+    console.log(kalit + ": " + talaba[kalit]);
+}
+
+15. KENG TARQALGAN XATOLAR
+==========================
+
+1. undefined xususiyatga murojaat:
+   let obj = {a: 1};
+   console.log(obj.b); // undefined (xato emas, lekin ehtiyot bo'ling)
+    
+2. Metodlarda this ni yo'qotish:
+   let obj = {
+       nom: "Test",
+       salom: function() { return "Salom " + this.nom; }
+   };
+   let fn = obj.salom;
+   console.log(fn()); // "Salom undefined" - this yo'qoldi
+
+3. Object vs Array aralashtirib yuborish:
+   Objects - tartibsiz key-value juftliklari
+   Arrays - tartiblangan elementlar ro'yxati
+

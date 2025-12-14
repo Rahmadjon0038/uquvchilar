@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    border-radius: 10px;
+    width: 100%;
+    margin: 0 100px;
+    padding: 20px;
+    display: flex;
+    gap: 100px;
+}
+.container .card{
+    padding: 10px;
+}
+.card1{
+    width: 40%;
+    padding: 50px 100px;
+}
+
+.card1 h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.card2{
+    flex: 1;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 16px;
+}
+.list span{
+    width: 16px;
+    height: 16px;
+    display: block;
+    border-radius: 50%;
+    background-color: aqua;
+}
+.card1 button{
+    padding: 14px 20px;
+    border-radius: 10px;
+    background-color: rgb(59, 211, 211);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+
+}
+
+.card2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.card2 .images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.card2 .image{
+    width: 200px;
+    margin: 0 auto;
+    height: 180px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card2 .image .position{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgb(199, 191, 189);
+    width: 70%;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+.card2 .image .position button{
+    border: none;
+    color: white;
+    background: transparent;
+    padding: 4px;
+    border-radius: 10px;
+}
+.card2 .image .position .posi1{
+    background-color: rgb(55, 147, 255);
+}
+
+.images .buttons{
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+.images .buttons button{
+    width: 100%;
+    padding: 8px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    color: white;
+    border-radius: 30px;
+}
+
+.buttons button:nth-child(1){
+    background-color: rgb(19, 19, 216);
+}
+.buttons button:nth-child(2){
+    background-color: rgb(231, 53, 95);
+}
+
+
+.adam{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.adam .images2{
+    width: 100%;
+    height: 100%;
+}
+
+.big1{
+    transform: scale(1.2) translate(16px,-13px);
+}
+.big2{
+    transform: scale(1.5) translate(30px ,30px);
+  
+}

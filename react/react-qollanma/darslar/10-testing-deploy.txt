@@ -1,0 +1,25 @@
+Dars 10 — Testlash va joylash (Deployment)
+
+Maqsadlar:
+- React komponentlarini oddiy testlash (Jest + React Testing Library)
+- Loyiha build qilib hostingga joylash (Vercel, Netlify, GitHub Pages)
+
+Test o'rnatish (Vite bilan):
+  npm install --save-dev vitest @testing-library/react @testing-library/jest-dom
+
+Oddiy test misol:
+  import { render, screen } from '@testing-library/react';
+  import App from './App';
+  test('renders welcome', () => {
+    render(<App />);
+    expect(screen.getByText(/Salom/i)).toBeInTheDocument();
+  });
+
+Deployment:
+- `npm run build` — production build yaratadi
+- Vercel: GitHub bilan bog'lab avtomatik deploy
+- Netlify: build buyruq va publish papka (dist yoki build)
+
+Mashq:
+1) App uchun bitta unit test yozing (render va tugma bosilganda o'zgarishni tekshirish).
+2) GitHub repo yaratib, Vercel orqali loyihani joylang (yordam kerak bo'lsa o'qituvchi qo'llab-quvvatlasin).

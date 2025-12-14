@@ -1,0 +1,15 @@
+.search{
+    width: 40%;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 30px;
+    margin: 0 auto;
+    display: block;
+}
+.usersbox{
+    width: 50%;
+    border: 1px solid blue;
+    margin: 30px auto;
+    padding: 20px;
+    font-size: 18px;
+}

@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #212327;
+    padding: 80px 100px;
+}
+.container{
+    background-color: #13161D;
+}
+
+nav{
+    background-color: #019789;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+ion-icon{
+    color: white;
+    font-size: 30px;
+}
+.nav-item1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+nav span{
+    font-size: 14px;
+}
+
+.kinolar{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    color: white;
+    grid-auto-rows: 400px;
+    gap: 10px;
+}
+
+.kino{
+    border: 1px solid white;
+    padding: 10px;
+}

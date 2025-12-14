@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px ;
+    align-items: center;
+    border-bottom: 1px solid #afaaaa;
+
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo .menu{
+    font-size: 24px;
+}
+.logo p{
+    font-size: 24px;
+}
+.logo img{
+    width: 64px;
+}
+
+
+.search{
+    width: 60%;
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: rgb(234, 234, 234);
+    border-radius: 30px;
+}
+
+
+.navigate{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.navigate .query, .setting{
+    font-size: 24px;
+    color: #464141;
+
+}
+.grid{
+    width: 36px;
+}
+.user{
+    width: 40px;
+    border-radius: 50%;
+}
